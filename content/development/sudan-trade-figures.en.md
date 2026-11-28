@@ -1,6 +1,6 @@
 ---
 title: What Sudan’s Trade Figures Don’t Tell Us
-date: '2026-11-22'
+date: '2026-11-28T18:38:58.263898+00:00'
 author: Kandaka
 category: Development
 description: Why trade records disagree, what a deficit cannot prove, and how better
@@ -9,7 +9,7 @@ tags:
 - Sudan
 - trade
 - statistics
-draft: true
+draft: false
 cover:
   image: /images/uploads/port-sudan-nct-2013.jpg
   alt: Cranes and containers at Port Sudan container terminal in June 2013.

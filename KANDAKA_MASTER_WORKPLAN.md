@@ -2815,3 +2815,12 @@ Release 16edeb7bc936a0c6b4acdedf809200585d60875d; matching ready Netlify 6b036b2
 ## 22 November 2026 — Digital payments bilingual review shown
 
 Owner requested full next article and images before approval. Full EN/AR payments drafts shown in chat with historical Omdurman2009 Petr Adam Dohnálek photograph, CC BY-SA3.0CZ, and original bilingual service-standards graphics. Market photograph does not prove digital usage. World Bank summary paragraph moved into evidence section; Arabic typo corrected. NOT APPROVED; existing publication automation must hold this item. Current provider complaint procedures remain a final check; no provider interviewed or service tested.
+
+
+## 28 November 2026 — Approved trade release prepared
+
+Owner explicitly requested proceeding with final checks and publication of the individually approved trade feature. Exact reviewed EN/AR narrative and three approved image hashes preserved. Only draft flags and article dates changed. Pinned Hugo 0.160.0 production build passed (1390 EN / 4436 AR pages, 13.890 seconds); cover audit passed 5016 Markdown files. Both rendered editions passed cover/graphic uniqueness, five reference anchors, language links and Arabic RTL checks; payments remains excluded. CBOS half-year preliminary totals and C&F/FOB/shared-Comtrade methodology, UN bilateral-asymmetry guidance, GFI historical scope and Commons photo provenance rechecked. Latest substantive article release remains hair on 22 November; minimum48h gate satisfied. Publication/deployment remains pending verification.
+
+Payments remains individually approved but must wait at least48h after actual verified trade release and any later substantive article release. Existing cadence task was not exposed by this session's automation lookup; no duplicate created. Other commissioned features retain approval holds.
+
+أُكمل فحص مقال التجارة المعتمد باللغتين مع حفظ النصوص والصور المعتمدة. نجح البناء وفحص النسختين والمراجع. لا يثبت هذا التحضير النشر الحي؛ ينتظر مقال المدفوعات٤٨ساعة على الأقل بعد النشر الفعلي والتحقق منه.

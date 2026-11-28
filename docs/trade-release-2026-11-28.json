@@ -1,0 +1,30 @@
+{
+  "state": "prepared-not-yet-live",
+  "base_commit": "474da5b60a5d13ad77bedc21f9886181e419a79d",
+  "build": "Hugo0.160.0 production passed 1390EN/4436AR in13890ms",
+  "cover_audit": "5016 Markdown files passed",
+  "checks": {
+    "en": {
+      "body_preserved": true,
+      "cover_once": true,
+      "graphic_once": true,
+      "five_reference_anchors": true,
+      "language_link": true,
+      "rtl": true,
+      "body_sha256": "74879d09f4f21cfdd3d2e527a6fc325ec12ed37d41e0390ff71a5e7e44a8b102",
+      "body_length": 9635
+    },
+    "ar": {
+      "body_preserved": true,
+      "cover_once": true,
+      "graphic_once": true,
+      "five_reference_anchors": true,
+      "language_link": true,
+      "rtl": true,
+      "body_sha256": "249bcea18b22154bb86b05477f02943676e6c38d5646c6bbc54c4530b4016b07",
+      "body_length": 7182
+    }
+  },
+  "source_check": "CBOS pp3-4;UN2019/2021;GFI2020 landing page;Commons photo record checked",
+  "next": "verify matching production deployment and both full live bodies; record actual publication timestamp"
+}

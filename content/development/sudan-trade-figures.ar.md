@@ -1,6 +1,6 @@
 ---
 title: ما الذي لا تخبرنا به أرقام تجارة السودان؟
-date: '2026-11-22'
+date: '2026-11-28T18:38:58.264411+00:00'
 author: كنداكة
 category: Development
 description: لماذا تختلف سجلات التجارة، وما الذي تحتاجه القرارات الإنتاجية والمساءلة
@@ -9,7 +9,7 @@ tags:
 - Sudan
 - trade
 - statistics
-draft: true
+draft: false
 cover:
   image: /images/uploads/port-sudan-nct-2013.jpg
   alt: رافعات وحاويات بمحطة الحاويات في بورتسودان في يونيو ٢٠١٣.
