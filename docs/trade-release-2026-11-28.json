@@ -1,30 +1,50 @@
 {
-  "state": "prepared-not-yet-live",
-  "base_commit": "474da5b60a5d13ad77bedc21f9886181e419a79d",
-  "build": "Hugo0.160.0 production passed 1390EN/4436AR in13890ms",
-  "cover_audit": "5016 Markdown files passed",
+  "state": "verified-live",
+  "release_commit": "a4f203dc49e4bad0e221eed0bdb65ecf5413ab3e",
+  "deployment": "6b0b20129729cc8ed41312f0",
+  "published_at": "2026-11-28T18:41:26.048Z",
+  "verified_at": "2026-11-28T18:42:24.577776+00:00",
+  "payments_earliest": "2026-11-30T18:41:26.048Z",
   "checks": {
     "en": {
-      "body_preserved": true,
+      "url": "https://kandaka.com/development/sudan-trade-figures/",
+      "http": 200,
+      "full_body_matches": true,
+      "body_sha256": "74879d09f4f21cfdd3d2e527a6fc325ec12ed37d41e0390ff71a5e7e44a8b102",
+      "text_characters": 9635,
       "cover_once": true,
       "graphic_once": true,
-      "five_reference_anchors": true,
+      "references": 5,
       "language_link": true,
-      "rtl": true,
-      "body_sha256": "74879d09f4f21cfdd3d2e527a6fc325ec12ed37d41e0390ff71a5e7e44a8b102",
-      "body_length": 9635
+      "direction": "ltr"
     },
     "ar": {
-      "body_preserved": true,
+      "url": "https://kandaka.com/ar/development/sudan-trade-figures/",
+      "http": 200,
+      "full_body_matches": true,
+      "body_sha256": "249bcea18b22154bb86b05477f02943676e6c38d5646c6bbc54c4530b4016b07",
+      "text_characters": 7182,
       "cover_once": true,
       "graphic_once": true,
-      "five_reference_anchors": true,
+      "references": 5,
       "language_link": true,
-      "rtl": true,
-      "body_sha256": "249bcea18b22154bb86b05477f02943676e6c38d5646c6bbc54c4530b4016b07",
-      "body_length": 7182
-    }
-  },
-  "source_check": "CBOS pp3-4;UN2019/2021;GFI2020 landing page;Commons photo record checked",
-  "next": "verify matching production deployment and both full live bodies; record actual publication timestamp"
+      "direction": "rtl"
+    },
+    "port-sudan-nct-2013.jpg": {
+      "public_sha256": "50c3d871ba4314781189c27a841415ea9f54552b84c7bcddaee3c6d0ada946af",
+      "matches_approved_original": true
+    },
+    "trade-values-en.png": {
+      "public_sha256": "e9ee8f0b26b8509dd5235e859f22b5010d15ea703dd32241b3f3e94323d48bfb",
+      "matches_approved_original": true
+    },
+    "trade-values-ar.png": {
+      "public_sha256": "e1f0c3882af86a5f8f632368fc6740ecbde0707422cccb3fdde293b66071bb1b",
+      "matches_approved_original": true
+    },
+    "listing:": true,
+    "listing:ar/": true,
+    "listing:development/": true,
+    "listing:ar/development/": true
+  }
 }

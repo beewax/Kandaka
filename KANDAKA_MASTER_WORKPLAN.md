@@ -2824,3 +2824,15 @@ Owner explicitly requested proceeding with final checks and publication of the i
 Payments remains individually approved but must wait at least48h after actual verified trade release and any later substantive article release. Existing cadence task was not exposed by this session's automation lookup; no duplicate created. Other commissioned features retain approval holds.
 
 أُكمل فحص مقال التجارة المعتمد باللغتين مع حفظ النصوص والصور المعتمدة. نجح البناء وفحص النسختين والمراجع. لا يثبت هذا التحضير النشر الحي؛ ينتظر مقال المدفوعات٤٨ساعة على الأقل بعد النشر الفعلي والتحقق منه.
+
+
+## 28 November 2026 — Trade feature VERIFIED LIVE, English and Arabic
+
+Published approved What Sudan’s Trade Figures Don’t Tell Us / ما الذي لا تخبرنا به أرقام تجارة السودان؟. Release a4f203dc49e4bad0e221eed0bdb65ecf5413ab3e; matching ready Netlify deployment6b0b20129729cc8ed41312f0, error null. Actual publication2026-11-28T18:41:26.048Z /28November2026 12:41:26.048CST. Independent checks: HTTP200 both complete articles; full rendered text exactly matches checked normal production build (9635EN/7182AR normalized characters); five reference anchors each, language links, Arabic RTL, approved cover once and localized diagram once per article. All three public asset bytes/SHA256 match approved originals. Both homepages and Development listings show article. Approved narrative bodies preserved.
+
+English: https://kandaka.com/development/sudan-trade-figures/
+Arabic: https://kandaka.com/ar/development/sudan-trade-figures/
+
+Digital payments remains approved and draft-protected. Earliest eligible release2026-11-30T18:41:26.048Z /30November2026 12:41:26.048CST, subject to final checks and48h after any later substantive article release. This is an eligibility gate, not confirmation of an active automatic job. Existing cadence task was not exposed through this session's available automation lookup; no duplicate created. Next editorial action: final refresh of approved payments package and gated release. Innovation, Wad Ban Naqa and hotels still require individual review/approval. Evidence docs/trade-release-2026-11-28.json.
+
+نُشر مقال التجارة المعتمد باللغتين وتحقق تطابق النصين والصور مع البناء المفحوص، وظهوره في صفحتي البداية وقسمي التنمية. أقرب وقت مسموح لمقال المدفوعات هو٣٠نوفمبر الساعة١٢:٤١:٢٦ظهراً بتوقيت شيكاغو، بعد الفحص النهائي ومراعاة أي إصدار لاحق. هذا حد زمني لا إثبات لوجود مهمة نشر تلقائية.
