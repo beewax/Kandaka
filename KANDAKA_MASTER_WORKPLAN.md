@@ -2842,3 +2842,7 @@ Digital payments remains approved and draft-protected. Earliest eligible release
 The owner selected the private Leonardo rocket variant for the Innovation article. The illustration shows the engineer holding a miniature civilian satellite launcher against the Nile backdrop. This selection is for the cover. The bilingual manuscripts remain pending individual publication approval.
 
 [Selected Leonardo cover](https://app.leonardo.ai/generation/image/replace-miniature-airplane-woman-s-hands-sleek-9edfb7a1-f47b-4737-90a9-3049d0f045c6)
+
+## 28 November 2026 — Innovation article approved for publication
+
+After confirming the rocket cover, the owner said to go ahead in response to the outstanding publication approval for the English and Arabic Innovation drafts. Approval applies to the reviewed bilingual texts and selected Leonardo cover. Obtain the exact approved image and verify the bilingual release package. Release Innovation in sequence, at least 48 hours after the verified Digital Payments publication and any later substantive article release. Digital Payments is currently queued for 30 November at 12:42 p.m. Houston time. Wad Ban Naqa and Historic Hotels remain pending individual approval.
