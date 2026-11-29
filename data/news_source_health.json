@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T06:44:23.525764+00:00",
+  "updated": "2026-11-29T20:14:37.921325+00:00",
   "sources": [
     {
       "id": "dabanga-en",
@@ -75,8 +75,8 @@
       "id": "bbc-ar",
       "language": "ar",
       "status": "ok",
-      "items": 25,
-      "accepted": 1
+      "items": 24,
+      "accepted": 0
     },
     {
       "id": "france24-ar",
@@ -89,8 +89,8 @@
       "id": "alaraby-ar",
       "language": "ar",
       "status": "ok",
-      "items": 131,
-      "accepted": 1
+      "items": 141,
+      "accepted": 3
     },
     {
       "id": "un-news-ar",
@@ -139,7 +139,7 @@
       "language": "en",
       "status": "ok",
       "items": 20,
-      "accepted": 9
+      "accepted": 10
     },
     {
       "id": "sudan-transparency",
