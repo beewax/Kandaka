@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:47:21.289837+00:00",
+  "updated": "2026-11-29T06:44:23.525764+00:00",
   "sources": [
     {
       "id": "dabanga-en",
@@ -26,7 +26,7 @@
       "id": "bbc-africa",
       "language": "en",
       "status": "ok",
-      "items": 32,
+      "items": 33,
       "accepted": 2
     },
     {
@@ -89,8 +89,8 @@
       "id": "alaraby-ar",
       "language": "ar",
       "status": "ok",
-      "items": 125,
-      "accepted": 4
+      "items": 131,
+      "accepted": 1
     },
     {
       "id": "un-news-ar",
@@ -111,7 +111,7 @@
       "language": "ar",
       "status": "ok",
       "items": 24,
-      "accepted": 19
+      "accepted": 18
     },
     {
       "id": "ayin-ar",
@@ -153,7 +153,7 @@
       "language": "en",
       "status": "ok",
       "items": 12,
-      "accepted": 0
+      "accepted": 1
     },
     {
       "id": "tamazuj-ar",
