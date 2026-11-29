@@ -2836,3 +2836,9 @@ Arabic: https://kandaka.com/ar/development/sudan-trade-figures/
 Digital payments remains approved and draft-protected. Earliest eligible release2026-11-30T18:41:26.048Z /30November2026 12:41:26.048CST, subject to final checks and48h after any later substantive article release. This is an eligibility gate, not confirmation of an active automatic job. Existing cadence task was not exposed through this session's available automation lookup; no duplicate created. Next editorial action: final refresh of approved payments package and gated release. Innovation, Wad Ban Naqa and hotels still require individual review/approval. Evidence docs/trade-release-2026-11-28.json.
 
 نُشر مقال التجارة المعتمد باللغتين وتحقق تطابق النصين والصور مع البناء المفحوص، وظهوره في صفحتي البداية وقسمي التنمية. أقرب وقت مسموح لمقال المدفوعات هو٣٠نوفمبر الساعة١٢:٤١:٢٦ظهراً بتوقيت شيكاغو، بعد الفحص النهائي ومراعاة أي إصدار لاحق. هذا حد زمني لا إثبات لوجود مهمة نشر تلقائية.
+
+## 28 November 2026 — Innovation cover selection
+
+The owner selected the private Leonardo rocket variant for the Innovation article. The illustration shows the engineer holding a miniature civilian satellite launcher against the Nile backdrop. This selection is for the cover. The bilingual manuscripts remain pending individual publication approval.
+
+[Selected Leonardo cover](https://app.leonardo.ai/generation/image/replace-miniature-airplane-woman-s-hands-sleek-9edfb7a1-f47b-4737-90a9-3049d0f045c6)
