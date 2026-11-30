@@ -1,0 +1,41 @@
+{
+  "en": {
+    "approved_paragraphs_and_headings_preserved": 21,
+    "article_images": 3,
+    "footnotes": 5,
+    "draft_protected": true
+  },
+  "ar": {
+    "approved_paragraphs_and_headings_preserved": 21,
+    "article_images": 3,
+    "footnotes": 5,
+    "draft_protected": true
+  },
+  "source_links": [
+    {
+      "url": "https://www.aegyptisches-museum-berlin-verein.de/c33.php",
+      "status": 200,
+      "content_type": "text/html"
+    },
+    {
+      "url": "https://publikace.nm.cz/file/9e587797ca2ee33eb173a84763856648/30018/ANNALS_42-2-2021_08_Onderka.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://www.sudarchrs.org.uk/wp-content/uploads/2019/03/SARS_SN18_Onderka.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://publikace.nm.cz/file/4343f43f8e574ee16e46a55cb2d5b0aa/47919/Annals_2024_2_web_Honzl_Vrtal.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://publikace.nm.cz/file/1a4833105897b127406e9f7eaf6f5b6b/37269/ANNALS_43-02-2022_Blok_onderka_vrtal.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    }
+  ]
+}
