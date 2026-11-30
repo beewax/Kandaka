@@ -1,0 +1,8 @@
+
+## 30 November 2026 — Payments schedule corrected by owner request
+
+Owner requested correction of the existing schedule so the approved English and Arabic Digital Payments article publishes today after the 48-hour gate, with notification after both live pages are independently verified. Updated existing heartbeat kandaka-approved-bilingual-publication-cadence through the app tool; confirmed ACTIVE and daily eligibility check at 18:42 UTC /12:42 p.m. Chicago CST. Daily checking does NOT authorize daily releases: minimum 48 hours between actual successful article publications remains mandatory. No duplicate automation or changes to other schedules. Absolute payments gate remains 2026-11-30T18:41:27Z, based on verified trade release 2026-11-28T18:41:26.048Z. Build/deployment completion will be later than the trigger; trigger is not evidence of publication.
+
+Latest main checked at 4a1e395. Both protected draft hashes and all three approved image hashes match docs/payments-approval-preflight-2026-11-22.md exactly. No prose, images, dates or draft flags changed. Release runner must refresh primary sources, perform normal production/cover checks and independently verify matching deployment, full EN/AR pages and images before reporting live. Library deployment on30November does not reset the article interval. Innovation follows at least48h after actual payments publication; remaining individual approval boundaries unchanged.
+
+صُحح موعد مهمة النشر القائمة لفحص الأهلية الساعة١٢:٤٢ظهراً بتوقيت شيكاغو اليوم، مع الإبقاء على فاصل٤٨ساعة على الأقل بين النشرات الفعلية. النصان والصور مطابقون للحزمة المعتمدة؛ ما زالا مسودتين محميتين حتى موعد النشر والفحص النهائي. لا يُعد تشغيل المهمة أو حفظ التعديل دليلاً على النشر؛ يأتي الإشعار بعد التحقق من الصفحتين الحيتين.
