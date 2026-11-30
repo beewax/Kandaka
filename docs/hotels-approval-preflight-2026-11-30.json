@@ -79,7 +79,7 @@
   ],
   "draft_sha256": {
     "en": "829d1e3ab88247a70840e97791abfeacf76c196329b53f40fea2a3af79b08a46",
-    "ar": "0d7250fcb59f993fa4c74616cb7a8a94fec65bc65f22882c2d40e9c80206a3ac"
+    "ar": "9e8176cbc2266c9c0114285589104f6b796473ec17d17da31998b3a7aa18ca1d"
   },
   "render_checks": {
     "en": {
@@ -98,5 +98,17 @@
       "html_dir": "rtl",
       "existing_book_promotion_excluded_from_editorial_count": true
     }
+  },
+  "draft_sha256_lf_normalized": {
+    "en": "60fdddf1e9cfed581e14cafaa30180215c05e01faa2303947861f9016f69dd09",
+    "ar": "0d7250fcb59f993fa4c74616cb7a8a94fec65bc65f22882c2d40e9c80206a3ac"
+  },
+  "production_build": {
+    "passed": true,
+    "hugo": "0.160.0",
+    "en_pages": 1403,
+    "ar_pages": 4483,
+    "protected_pair_excluded": true,
+    "cover_audit_markdown_files": 5073
   }
 }
