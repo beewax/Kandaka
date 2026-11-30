@@ -144,24 +144,94 @@
   },
   {
     "slug": "hotels",
-    "image": "grand-hotel-courtyard.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Grand_Hotel_Khartoum_Sudan.jpg",
-    "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "caption_en": "Grand Hotel courtyard, Khartoum. Grandhotelsudan, CC BY-SA 4.0. Capture date unconfirmed; uploaded 26 March 2023. An earlier view, not evidence of present conditions or visitor access. Unmodified.",
-    "caption_ar": "فناء الفندق الكبير بالخرطوم. Grandhotelsudan، CC BY-SA 4.0. تاريخ الالتقاط غير مؤكد؛ رُفعت الصورة في ٢٦ مارس ٢٠٢٣. منظر سابق لا يثبت الحالة الحالية أو إمكان الزيارة. دون تعديل.",
-    "sha256": "868f5c80e3dfe0e899d9a039a073a9a6ce4f44c29ef2e72f6791e739a73b2cec",
-    "image_status": "proposed, requires owner review",
+    "image": "hotels-grand-1906.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Hotel,_Khartoum_(1906)_-_TIMEA.jpg",
+    "licence": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "caption_en": "Grand Hotel, Khartoum, published in 1906; exact capture date unknown. M. Venieris, New Egypt p.248, TIMEA/Rice University. CC BY-SA 2.5 as supplied by Commons; existing border crop by HerrAdams, no further alteration.",
+    "caption_ar": "الفندق الكبير بالخرطوم، صورة نُشرت عام ١٩٠٦؛ تاريخ الالتقاط الدقيق غير معلوم. م. فينييريس، «مصر الجديدة»، ص٢٤٨، أرشيف TIMEA/جامعة رايس. CC BY-SA 2.5 وفق المصدر؛ قص سابق للإطار أجراه HerrAdams، دون تعديل إضافي.",
+    "sha256": "c129900e9f670e30dfbca91999d82ddf043dac36ca944f14167eb2a187753da9",
+    "image_status": "Six images proposed for owner review; not approved",
     "editions": {
       "en": {
-        "words": 1001,
-        "paragraphs": 24,
-        "title": "Sudan’s Historic Hotels: Buildings, Visitors and Changing Cities"
+        "words": 1196,
+        "paragraphs": 28,
+        "title": "Sudan’s Historic Hotels: Along the Nile, the Railway and the Red Sea"
       },
       "ar": {
-        "words": 750,
-        "paragraphs": 24,
-        "title": "فنادق السودان التاريخية: مبانٍ وزوار ومدن تتغير"
+        "words": 1023,
+        "paragraphs": 28,
+        "title": "فنادق السودان التاريخية: على النيل والسكة الحديد والبحر الأحمر"
       }
-    }
+    },
+    "images": [
+      {
+        "image": "hotels-grand-1906.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Grand_Hotel,_Khartoum_(1906)_-_TIMEA.jpg",
+        "licence": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "caption_en": "Grand Hotel, Khartoum, published in 1906; exact capture date unknown. M. Venieris, New Egypt p.248, TIMEA/Rice University. CC BY-SA 2.5 as supplied by Commons; existing border crop by HerrAdams, no further alteration.",
+        "caption_ar": "الفندق الكبير بالخرطوم، صورة نُشرت عام ١٩٠٦؛ تاريخ الالتقاط الدقيق غير معلوم. م. فينييريس، «مصر الجديدة»، ص٢٤٨، أرشيف TIMEA/جامعة رايس. CC BY-SA 2.5 وفق المصدر؛ قص سابق للإطار أجراه HerrAdams، دون تعديل إضافي.",
+        "alt_en": "Long Grand Hotel facade with a shaded upper veranda in an early photograph.",
+        "alt_ar": "واجهة طويلة للفندق الكبير وشرفة علوية مظللة في صورة قديمة.",
+        "sha256": "c129900e9f670e30dfbca91999d82ddf043dac36ca944f14167eb2a187753da9",
+        "status": "visually inspected; proposed for owner review; not approved or deployed"
+      },
+      {
+        "image": "hotels-grand-front.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Grand_Hotel_Sudan.jpg",
+        "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "caption_en": "Grand Hotel entrance and facade. Grandhotelsudan, CC BY-SA 4.0. Capture date unconfirmed; uploaded March 2023. Historical view, not current condition. Unmodified.",
+        "caption_ar": "مدخل الفندق الكبير وواجهته. Grandhotelsudan، CC BY-SA 4.0. تاريخ الالتقاط غير مؤكد؛ رُفعت الصورة في مارس ٢٠٢٣. منظر سابق لا يصف الحالة الراهنة. دون تعديل.",
+        "alt_en": "Grand Hotel entrance with arches, a green roof and palm trees.",
+        "alt_ar": "مدخل الفندق الكبير بأقواس وسقف أخضر ونخيل.",
+        "sha256": "ee13ec3a0ca57cede4acb512c0051fc71cf81baa88e0c9b9f3fdb8dc020b5afd",
+        "status": "visually inspected; proposed for owner review; not approved or deployed"
+      },
+      {
+        "image": "grand-hotel-courtyard.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Grand_Hotel_Khartoum_Sudan.jpg",
+        "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "caption_en": "Grand Hotel pool courtyard—not the Nile. Grandhotelsudan, CC BY-SA 4.0. Capture date unconfirmed; uploaded 26 March 2023. Historical view; unmodified.",
+        "caption_ar": "فناء حوض السباحة بالفندق الكبير، وليس النيل. Grandhotelsudan، CC BY-SA 4.0. تاريخ الالتقاط غير مؤكد؛ رُفعت في ٢٦ مارس ٢٠٢٣. منظر سابق؛ دون تعديل.",
+        "alt_en": "Swimming pool and surrounding hotel balconies.",
+        "alt_ar": "حوض سباحة تحيط به شرفات الفندق.",
+        "sha256": "868f5c80e3dfe0e899d9a039a073a9a6ce4f44c29ef2e72f6791e739a73b2cec",
+        "status": "visually inspected; proposed for owner review; not approved or deployed"
+      },
+      {
+        "image": "hotels-nile-boats-1956.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Photo_Characteristic_Nile_boats_at_the_confluence_point_of_the_White_Nile_and_the_Blue_Nile_near_Khartoum_1956_-_Touring_Club_Italiano_BBT_114.jpg",
+        "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "caption_en": "Boats in the confluence area near Khartoum, 1956, according to the Touring Club Italiano collection (BBT 114). Photographer unrecorded; CC BY-SA 4.0. Geographic context, not a view taken from the hotel. Unmodified.",
+        "caption_ar": "مراكب بمنطقة التقاء النيلين قرب الخرطوم، ١٩٥٦، وفق مجموعة Touring Club Italiano (BBT 114). المصور غير مسجل؛ CC BY-SA 4.0. سياق جغرافي، وليست صورة ملتقطة من الفندق. دون تعديل.",
+        "alt_en": "Moored Nile sailing boats with the opposite bank beyond.",
+        "alt_ar": "مراكب شراعية راسية على النيل وتظهر خلفها الضفة المقابلة.",
+        "sha256": "5b4691d4fd91b2a3ae3e062cb388585eea7b16aa5f9fd6ac57501a896a0d2141",
+        "status": "visually inspected; proposed for owner review; not approved or deployed"
+      },
+      {
+        "image": "hotels-halfa-garden-1936.jpg",
+        "source": "https://hdl.loc.gov/loc.pnp/matpc.00291",
+        "licence": "https://www.loc.gov/rr/print/res/258_mats.html",
+        "caption_en": "Railway hotel, old Wadi Halfa, c.1936. Matson Photo Service / Library of Congress, matpc.00291. No known restrictions on publication. Original library JPEG, unmodified.",
+        "caption_ar": "فندق السكة الحديد، وادي حلفا القديمة، نحو ١٩٣٦. خدمة ماتسون للتصوير/مكتبة الكونغرس، matpc.00291. لا قيود معروفة على النشر. ملف المكتبة دون تعديل.",
+        "alt_en": "Hotel viewed through palms and garden planting.",
+        "alt_ar": "الفندق خلف نخيل ونباتات الحديقة.",
+        "sha256": "402def839f98e72a201d401a32851eb174f4c49e0b7a12f7d9f9682388be86fc",
+        "status": "visually inspected; proposed for owner review; not approved or deployed"
+      },
+      {
+        "image": "hotels-halfa-air-1936.jpg",
+        "source": "https://hdl.loc.gov/loc.pnp/matpc.17276",
+        "licence": "https://www.loc.gov/rr/print/res/258_mats.html",
+        "caption_en": "Aerial view of the railway hotel and Nile, old Wadi Halfa, catalogued 1936. Matson collection / Library of Congress, matpc.17276. No known restrictions on publication. Original library JPEG, unmodified.",
+        "caption_ar": "منظر جوي لفندق السكة الحديد والنيل في وادي حلفا القديمة، مؤرخ في الفهرس بعام ١٩٣٦. مجموعة ماتسون/مكتبة الكونغرس، matpc.17276. لا قيود معروفة على النشر. ملف المكتبة دون تعديل.",
+        "alt_en": "Hotel and its grounds beside the Nile, seen from the air.",
+        "alt_ar": "الفندق وأرضه بجوار النيل في منظر جوي.",
+        "sha256": "6f131d1c27ed256646685bdc9794f918a8900f3f916c5eab695dd97d8aff9d89",
+        "status": "visually inspected; proposed for owner review; not approved or deployed"
+      }
+    ],
+    "research_updated": "2026-11-30",
+    "publication_status": "DRAFT — OWNER REVIEW REQUIRED"
   }
 ]

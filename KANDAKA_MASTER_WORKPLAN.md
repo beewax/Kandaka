@@ -2906,3 +2906,14 @@ Order remains Innovation THEN Wad Ban Naqa. Innovation is planned 2 December 202
 
 Wad preflight completion: normal Hugo 0.160.0 production build passed (1,403 EN /4,483 AR pages), with Wad excluded as draft. Separate pair-only production-template check passed with three approved images and five references in each language, and all 21 reviewed paragraphs/headings preserved. Cover audit passed (5,071 Markdown files); source refresh returned HTTP200 for all five references. Preparation package commit 0d7f5f6 pushed; no live publication. Release-time source/build/live checks still required after the schedule gate.
 
+
+
+## 30 November 2026 — Historic hotels expanded bilingual review, NOT APPROVED
+
+Owner requested deeper regional research, verified photos and full EN/AR review before publication. Revised docs/five-series-review/hotels.{en,ar}.{txt,html} now covers Grand Hotel1906/1909, Wadi Halfa railway hotel photos, Port Sudan Red Sea railway-strike recollection and Olympia Park1977 hospitality, Atbara/Kosti rest houses, Erkowit seasonal camp, Sennar rest house and Acropole. Eight source references; six proposed matched bilingual images. See docs/hotels-expanded-review-2026-11-30.md and image ledger.
+
+Grand Hotel faces Blue Nile/Nile Avenue, not the actual Al-Mogran confluence.1906 image found; two initially suspected river photos proved pool views and were rejected as river evidence. Exact remembered two Nile views not identified.1956 confluence-area image explicitly contextual, not from hotel. LOC image server accessible; some catalogue pages403, metadata corroborated with collection reproductions. Original1949almanac pp118–119 visually read.
+
+Local bilingual desktop/mobile preview checks passed: six images load, all localized alt/captions, Arabic RTL, no overflow. Draft/owner-review status only, no production content, release date, deployment or schedule change. Other queued article approvals unchanged.
+
+وُسعت مسودة الفنادق باللغتين لتشمل قصصاً موثقة من بورتسودان ووادي حلفا، مع التمييز بين الفنادق والاستراحات والمخيم الموسمي. أضيفت ست صور مقترحة ببيانات عربية وإنجليزية وثمانية مراجع. الفندق الكبير على النيل الأزرق وليس عند نقطة التقاء النيلين نفسها. عُثر على صورة١٩٠٦، ولم تُحدد صورتا النيل اللتان يتذكرهما صاحب الموقع. الحالة مراجعة فقط، ولم يُنشر المقال أو تتغير الموافقات والمواعيد الأخرى.
