@@ -1,6 +1,6 @@
 ---
 title: 'When a Transfer Fails: Making Digital Payments Work in Sudan'
-date: '2026-11-22'
+date: '2026-11-30T18:44:37+00:00'
 author: Kandaka
 category: Development
 description: Useful digital payments need usable money, clear charges and recourse
@@ -9,7 +9,7 @@ tags:
 - Sudan
 - digital payments
 - financial inclusion
-draft: true
+draft: false
 cover:
   image: /images/uploads/omdurman-livelihoods-2009.jpg
   alt: Omdurman market on 14 August 2009; historical commercial context, not evidence
