@@ -1,0 +1,69 @@
+{
+  "editions": {
+    "en": {
+      "title": "Wad Ban Naqa: A Royal City Beyond the Familiar Pyramids",
+      "words": 979,
+      "sha256": "bd298529cd38d504b25a4669e75d34147cdbece496dda22401a02d05ed814e9e",
+      "images": 3,
+      "sources": 5,
+      "direction": "ltr"
+    },
+    "ar": {
+      "title": "ود بانقا: مدينة ملكية وراء الصورة المألوفة للأهرام",
+      "words": 788,
+      "sha256": "3a2ffa192302138f34c371c3aca27595521d935f00a8dcfae90278736f9d546f",
+      "images": 3,
+      "sources": 5,
+      "direction": "rtl"
+    }
+  },
+  "images": [
+    {
+      "file": "wad-ban-naqa-barque-full-2023.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Base_for_a_barque_of_the_royal_couple_Natakamani_and_Amanitore,_1-25_AD,_sandstone,_from_Wad_Ban_Naga,_%C3%84M_7261,_in_the_%C3%84gyptisches_Museum_Berlin_(02).jpg",
+      "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "caption_en": "Sandstone stand from Wad Ban Naqa, ÄM 7261, now displayed in Berlin. Photograph: Neoclassicism Enthusiast, 5 July 2023; CC0 1.0. Unmodified museum photograph, not a present-day site view.",
+      "caption_ar": "قاعدة من الحجر الرملي من ود بانقا، رقم ÄM 7261، معروضة اليوم في برلين. تصوير: Neoclassicism Enthusiast، ٥ يوليو ٢٠٢٣؛ CC0 1.0. صورة متحفية دون تعديل، وليست منظراً حالياً للموقع.",
+      "alt_en": "Full view of the carved sandstone stand displayed in a Berlin museum.",
+      "alt_ar": "منظر كامل لقاعدة من الحجر الرملي بنقوش بارزة، معروضة في متحف ببرلين.",
+      "sha256": "ae3dc8f4457db8d16c39b01c60c8cb14c4108f33c9f18bebc12b23134edeb6a4",
+      "dimensions": [
+        2856,
+        3904
+      ],
+      "status": "Source record and pixels checked; proposed for owner review"
+    },
+    {
+      "file": "wad-ban-naqa-barque-detail-2023.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Base_for_a_barque_of_the_royal_couple_Natakamani_and_Amanitore,_1-25_AD,_sandstone,_from_Wad_Ban_Naga,_%C3%84M_7261,_in_the_%C3%84gyptisches_Museum_Berlin_(03).jpg",
+      "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "caption_en": "Detail of the upper carving on the same stand, including a winged disc and stars. Photograph: Neoclassicism Enthusiast, Berlin, 5 July 2023; CC0 1.0. Unmodified.",
+      "caption_ar": "تفصيل من نقوش أعلى القاعدة نفسها، يشمل قرصاً مجنحاً ونجوماً. تصوير: Neoclassicism Enthusiast، برلين، ٥ يوليو ٢٠٢٣؛ CC0 1.0. دون تعديل.",
+      "alt_en": "Close view of the stand’s carved upper decoration.",
+      "alt_ar": "لقطة قريبة للزخارف المنحوتة في أعلى القاعدة.",
+      "sha256": "4ac9ef7edfdf0fe354b149732d59fee77b8f21f6a6e45c081c171837cea06ead",
+      "dimensions": [
+        3951,
+        2997
+      ],
+      "status": "Source record and pixels checked; proposed for owner review"
+    },
+    {
+      "file": "wad-ban-naqa-historical-view.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lepsius-Projekt_tw_1-2-139_a.jpg",
+      "licence": "https://commons.wikimedia.org/wiki/File:Lepsius-Projekt_tw_1-2-139_a.jpg",
+      "caption_en": "Historical view of the temple ruins at Ben-Naga, from Karl Richard Lepsius’s Denkmäler, section I, plate 139 (upper view). Nineteenth-century illustration, public domain; existing crop uploaded by JMCC1 in 2011. This is not a photograph or a modern reconstruction.",
+      "caption_ar": "منظر تاريخي لخرائب المعبد في بن ناقا، من مؤلف كارل ريتشارد لبسيوس «آثار مصر وإثيوبيا»، القسم الأول، اللوحة ١٣٩، المنظر العلوي. رسم من القرن التاسع عشر في الملك العام؛ رفع JMCC1 هذا الاقتطاع في ٢٠١١. ليس صورة فوتوغرافية أو إعادة بناء حديثة.",
+      "alt_en": "Historical illustration of two surviving columns among temple ruins.",
+      "alt_ar": "رسم تاريخي لعمودين باقيين بين أطلال المعبد.",
+      "sha256": "65f48417071bddbc2bbe148288b0e76a4d696fda80beb44701543de351b0c73b",
+      "dimensions": [
+        1467,
+        978
+      ],
+      "status": "Source record and pixels checked; proposed for owner review"
+    }
+  ],
+  "publication": "Not published; review documents only",
+  "checks": "Image decoding, dimensions, SHA256, three matching localized captions and five sources in both editions; complete text and bilingual meaning reviewed"
+}
