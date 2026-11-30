@@ -2846,3 +2846,10 @@ The owner selected the private Leonardo rocket variant for the Innovation articl
 ## 28 November 2026 — Innovation article approved for publication
 
 After confirming the rocket cover, the owner said to go ahead in response to the outstanding publication approval for the English and Arabic Innovation drafts. Approval applies to the reviewed bilingual texts and selected Leonardo cover. Obtain the exact approved image and verify the bilingual release package. Release Innovation in sequence, at least 48 hours after the verified Digital Payments publication and any later substantive article release. Digital Payments is currently queued for 30 November at 12:42 p.m. Houston time. Wad Ban Naqa and Historic Hotels remain pending individual approval.
+
+
+## 30 November 2026 — Two approved source-linked Library additions
+
+Owner approved the two recommendations from the weekly review: IFPRI Sudan SSP Policy Note 13 (August2026; handle10568/184964) and World Bank appraisal PIDIA01647/P514272 (prepared7November2026). Added complete English/Arabic titles, authors, original summaries and source links. Catalogue593→595; existing593 entries preserved. No new PDFs or media stored. Selected source sections reviewed, not full-source or impact audit. Institutional overview is not independent evaluation; appraisal document is not evidence of approval, disbursement or results. November23 recommendations remain outside this specific two-item authorization. No article bodies, draft flags, approvals or schedules changed. Local preparation only until deployment and both language pages are independently verified.
+
+أُضيف المصدران المعتمدان بملخصات وعناوين وأسماء مؤلفين وروابط أصلية باللغتين، مع حفظ السجلات السابقة. العدد المعدّ٥٩٥؛ لم تُرفع ملفات أو تُنشر مقالات. يميّز الفهرس العرض المؤسسي ووثيقة المشروع المقترح عن نتائج التنفيذ. يُسجّل التحقق من النشر الحي بصورة مستقلة.

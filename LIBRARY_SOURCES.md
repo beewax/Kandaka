@@ -482,3 +482,10 @@ Live catalog, central CATALOG and active Calibre read-only DOI/title checks foun
 Release 16edeb7bc936a0c6b4acdedf809200585d60875d; matching ready Netlify 6b036b29b531788a80757b3c, published 2026-11-22T16:23:40.139000-06:00 America/Chicago (CST). Independently fetched production pages returned HTTP200 and593 cards each, with both complete localized descriptions and exact original source links; Arabic RTL confirmed. Two new bibliographic records, zero new public PDFs; all591 earlier records preserved. Agrivoltaic Canva scope and water-energy original-PDF retrieval remain open; Cambridge pending, no inferred permissions or new correspondence. No article/editorial/automation changes. Receipt: docs/library-followup-2026-11-22-publication.json.
 
 **العربية:** تحقق النشر الحي للمصدرين وملخصيهما وروابطهما بالعربية والإنجليزية؛ الفهرس٥٩٣ سجلاً. لم تُضف ملفات عامة لعدم اكتمال حقوق المادة المعاد استخدامها أو التحقق من الأصل.
+
+
+## 30 November 2026 — Two approved source-linked Library additions
+
+Owner approved the two recommendations from the weekly review: IFPRI Sudan SSP Policy Note 13 (August2026; handle10568/184964) and World Bank appraisal PIDIA01647/P514272 (prepared7November2026). Added complete English/Arabic titles, authors, original summaries and source links. Catalogue593→595; existing593 entries preserved. No new PDFs or media stored. Selected source sections reviewed, not full-source or impact audit. Institutional overview is not independent evaluation; appraisal document is not evidence of approval, disbursement or results. November23 recommendations remain outside this specific two-item authorization. No article bodies, draft flags, approvals or schedules changed. Local preparation only until deployment and both language pages are independently verified.
+
+أُضيف المصدران المعتمدان بملخصات وعناوين وأسماء مؤلفين وروابط أصلية باللغتين، مع حفظ السجلات السابقة. العدد المعدّ٥٩٥؛ لم تُرفع ملفات أو تُنشر مقالات. يميّز الفهرس العرض المؤسسي ووثيقة المشروع المقترح عن نتائج التنفيذ. يُسجّل التحقق من النشر الحي بصورة مستقلة.
