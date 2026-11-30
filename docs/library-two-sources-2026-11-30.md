@@ -12,4 +12,11 @@ Sources:
 
 No matching title/handle/project identity in current main or either live Library at preflight. Publisher original links reviewed in weekly report immediately before owner authorization.
 
-Validation: cover audit passed 5068 Markdown files. Both rendered Library editions contain 595 cards and two complete matching localized titles/authors/summaries/source links. Production build completion pending.
+Validation: cover audit passed 5068 Markdown files. Both rendered Library editions contain 595 cards and two complete matching localized titles/authors/summaries/source links. Normal local production build completed successfully: 1398 English / 4478 Arabic pages. Netlify production build also passed.
+
+
+## 30 November 2026 — Two Library records VERIFIED LIVE
+
+IFPRI Policy Note13 and World Bank PIDIA01647/P514272 published as source-linked bilingual records. Release7da778b43b2431d8e56db73d7e70cb07e3c78d03; matching successful Netlify6b0da75d5b2d29ea3c989493; actual publication2026-11-30T16:43:40.560Z /10:43:40.560CST. Independently fetched https://kandaka.com/library/ and https://kandaka.com/ar/library/:595 cards each, both new localized titles/authors/descriptions match catalogue exactly, original-source links present once per new record. Existing593 records preserved; no PDFs uploaded or article approvals/schedules changed. Local cover audit and normal production build passed; rendered and live bilingual checks passed. Evidence docs/library-two-sources-2026-11-30-live.json.
+
+نُشر المصدران المعتمدان وتحققنا من صفحتي المكتبة الحيتين:٥٩٥ سجلاً في كل لغة، مع تطابق العناوين والمؤلفين والملخصات وروابط المصادر. لم تُرفع ملفات PDF ولم تتغير المقالات أو جداولها.

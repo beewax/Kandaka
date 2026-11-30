@@ -1,0 +1,22 @@
+{
+  "release_commit": "7da778b43b2431d8e56db73d7e70cb07e3c78d03",
+  "deployment": "6b0da75d5b2d29ea3c989493",
+  "published_at": "2026-11-30T16:43:40.560Z",
+  "verification_recorded_at": "2026-11-30T16:45:28.598183+00:00",
+  "checks": {
+    "en": {
+      "cards": 595,
+      "complete_new_records": 2,
+      "localized_fields_match": true
+    },
+    "ar": {
+      "cards": 595,
+      "complete_new_records": 2,
+      "localized_fields_match": true
+    }
+  },
+  "urls": [
+    "https://kandaka.com/library/",
+    "https://kandaka.com/ar/library/"
+  ]
+}
