@@ -1,0 +1,20 @@
+{
+  "status": "protected draft; not deployed",
+  "images": {
+    "sudan-animation-studio-concept.png": "3aae32296b31d30cc875cc06976d733263482fbaecc8c0c549ff6188ddd39ba2",
+    "animation-sintel-character.jpg": "d3dbb671a03afe0cc90f0124c50906dc0aa479c4c558ae37af205c02b90c5e47",
+    "animation-sintel-environment.jpg": "ec5f3a368953a8b62b0f37bf1e043ddd169f01d8bc7afcab42d46e8793931bcb"
+  },
+  "editions": {
+    "en": {
+      "draft_sha256_lf": "264f2c3808a87d456df1ab09f17e9cc1d89e847d530f5e01aa29b8a4c24049d8",
+      "body_sha256_lf": "90591181c5112ec62174b91de908eb7a5d60b49f4ddd535e2c3d5a8bfe8e96f8",
+      "render": "8 sections; 3 unique images; localized alt; reciprocal links"
+    },
+    "ar": {
+      "draft_sha256_lf": "2d8d5c76a46031774996d35a7ebeb1dd8937ca08722cbe1d3e3bc543da3c441e",
+      "body_sha256_lf": "cbf56770fce7899603287157e2878021c13a3b567f3c10ec955074a633a442e6",
+      "render": "8 sections; 3 unique images; localized alt; reciprocal links"
+    }
+  }
+}

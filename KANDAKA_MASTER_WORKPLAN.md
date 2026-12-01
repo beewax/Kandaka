@@ -2968,3 +2968,21 @@ Preserve two-day cadence and existing Innovation → Wad Ban Naqa → Historic H
 
 
 Final preparation passed on 1 December: normal Hugo0.160.0 production build (1410EN/4505AR), cover audit5104files, protected pair excluded. Isolated pair render: seven sections, three approved images, localized alt/captions and reciprocal language links in both editions; Arabic RTL checked. Same reviewed image bytes/hashes. Existing cadence ACTIVE and extended after Hotels, conditional8December13:30CST and >=48h after prior actual release. No deployment or live publication.
+
+## 1 December 2026 — Animation article commissioned for bilingual review
+
+Owner requests animation-studio article next, English/Arabic, with examples and images, shown before publishing. Status DRAFT FOR REVIEW; no publication approval or queue slot. Examine viable small studio plus transparent public commissions/paid training/shared infrastructure rather than presuppose state-owned monopoly. TV/schools first, film after demonstrated delivery and finance. Case sources: Tartar Studio's own channel (historical self-description, current scale unverified); Tanzania Ubongo evaluation DOI10.3390/ijerph19105884 (411 children, associations in voluntary screenings, not randomized proof); Malaysia MDEC DCG (policy design, not causal success claim); Canada's NFB Hothouse (paid mentorship, not comparable Sudan budget); Blender/Sintel open production learning.
+
+Proposed technical illustrations: two unmodified David Revoy Sintel concept artworks, CC BY4.0 per artist page, clearly foreign production examples, not Sudanese imagery or approved cover. No Tartar/Ubongo stills copied without permissions. User's Tony White reference-library text selectively consulted on timing/animatics; not full book reading or verified edition/page. Review package docs/animation-review-2026-12-01/. No website production changes or automation changes.
+
+كُلّف إعداد مقال الرسوم المتحركة بالعربية والإنجليزية مع أمثلة وصور للمراجعة قبل النشر. لا موافقة على النشر ولا موعد. تُفصل مقترحات كنداكة عن النتائج المثبتة، وتُعرض صور الإنتاج الأجنبية بصفتها أمثلة تقنية لا صوراً سودانية.
+
+### Animation individually APPROVED — 1 December 2026
+
+Owner reviewed the full bilingual draft and two technical images and approved final checks, a Sudan-focused cover, and publication two days after Games. This supersedes all preceding animation review-only/IDEA labels. Protected pair content/development/sudan-animation-industry.{en,ar}.md; single original OpenAI Omdurman-inspired studio concept cover sudan-animation-studio-concept.png, explicitly disclosed as AI illustration, not an actual studio. Two unchanged David Revoy/Sintel technical examples retained with localized CC BY4.0/source credits and foreign-production descriptions. See docs/animation-approved-2026-12-01.md and docs/animation-preflight-2026-12-01.json for exact bodies/images and release gates.
+
+Existing ACTIVE cadence extended, not duplicated: Innovation → Wad Ban Naqa → Historic Hotels → Games → Animation. Conditional animation target 10 December 2026 around13:30CST, always >=48h after Games' actual verified successful release and latest prior article. Delay successors if necessary. No early publication. Preparation is protected draft work, not deployment or live publication. Source checks preserve approved thesis and evidence limitations; no substantive findings added or claimed as revisions.
+
+اعتمد صاحب الموقع النص الكامل بالعربية والإنجليزية والصورتين التقنيتين، وطلب غلافاً سودانياً والنشر بعد مقال الألعاب بيومين. أُضيف غلاف تخيلي مولّد بالذكاء الاصطناعي لاستوديو مستوحى من أم درمان، مع الإفصاح بالعربية والإنجليزية. الموعد التخطيطي ١٠ ديسمبر، بشرط مرور ٤٨ ساعة على النشر الفعلي المتحقق منه لمقال الألعاب. النسختان محميتان حتى الموعد، ولم تُنشرا بعد.
+
+Animation preparation checks passed: normal production build1410EN/4505AR, cover audit5106files, protected routes excluded; isolated pair eight sections/three images/RTL/reciprocal links verified. Approved prose retained. Cadence extension ACTIVE. Commit is preparation only, not publication.
