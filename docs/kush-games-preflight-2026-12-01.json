@@ -1,0 +1,120 @@
+{
+  "status": "APPROVED protected drafts; not published",
+  "date": "2026-12-01",
+  "category": "development",
+  "body_changes": "No substantive edits to approved chat text. Headings formatted; source links added to approved image captions; localized alt/front matter added.",
+  "sources_limitations": [
+    "GW studio page direct fetch timeout, indexed statement only",
+    "Education evaluation publisher-indexed summary, full text inaccessible"
+  ],
+  "editions": {
+    "en": {
+      "sha256_lf": "3fe5791faafb9ea1f78e3ce24146ee56e75bc4cde2bcde658f5a15841a4f05a8",
+      "body_sha256_lf": "2fd05f484558ecfc84f621fc4ff823a434f06e7f67b906ab1e07bd0829fe8262",
+      "heading_count": 7,
+      "source_urls": [
+        "https://ahmedelnour.com/",
+        "https://ahmedelnour.com/cv/game-developer.pdf",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://doi.org/10.1080/19439342.2020.1829000",
+        "https://gwstudio-s.com/en/our-news/",
+        "https://kirooworld.com/?nextLocale=en",
+        "https://play0ad.com/3-gathering-resources/",
+        "https://play0ad.com/download/",
+        "https://play0ad.com/es/press/",
+        "https://play0ad.com/new-release-0-a-d-alpha-23-ken-wood/",
+        "https://store.steampowered.com/app/2587410/",
+        "https://whc.unesco.org/en/list/1336/",
+        "https://www.togeproductions.com/",
+        "https://www.togeproductions.com/tgfi/",
+        "https://www.unicef.org/sudan/stories/sudan-cant-wait-learn",
+        "https://www.unrealengine.com/spotlights/meet-indie-game-developer-shruti-ghosh-co-creator-of-raji-an-ancient-epic"
+      ],
+      "inline_images": 2,
+      "cover": 1
+    },
+    "ar": {
+      "sha256_lf": "cd960dd259f65c5e543030813957d72658cb1f44e8aa5811948dd2cc410f1ccb",
+      "body_sha256_lf": "49fa44b07992b95a7faa3a464cac7712ffb9bbbda7cee36f0801915ee749ad10",
+      "heading_count": 7,
+      "source_urls": [
+        "https://ahmedelnour.com/",
+        "https://ahmedelnour.com/cv/game-developer.pdf",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://doi.org/10.1080/19439342.2020.1829000",
+        "https://gwstudio-s.com/en/our-news/",
+        "https://kirooworld.com/?nextLocale=en",
+        "https://play0ad.com/3-gathering-resources/",
+        "https://play0ad.com/download/",
+        "https://play0ad.com/es/press/",
+        "https://play0ad.com/new-release-0-a-d-alpha-23-ken-wood/",
+        "https://store.steampowered.com/app/2587410/",
+        "https://whc.unesco.org/en/list/1336/",
+        "https://www.togeproductions.com/",
+        "https://www.togeproductions.com/tgfi/",
+        "https://www.unicef.org/sudan/stories/sudan-cant-wait-learn",
+        "https://www.unrealengine.com/spotlights/meet-indie-game-developer-shruti-ghosh-co-creator-of-raji-an-ancient-epic"
+      ],
+      "inline_images": 2,
+      "cover": 1
+    }
+  },
+  "images": {
+    "kush-games-city-wildfire.jpg": {
+      "sha256": "f0a3e450f67e08febe6885455106f8db4e04dc59e68aa96dfe015165a19fb66d",
+      "source": "https://play0ad.com/wp-content/uploads/2018/05/Kushcitycenter1.jpg",
+      "credit": "Wildfire Games",
+      "licence": "CC BY-SA 3.0",
+      "modified": false
+    },
+    "kush-games-settlement-wildfire.jpg": {
+      "sha256": "e9f223a11db966870b583a4848abfa5eff26cd171729b691d3f234a9a7dadbcb",
+      "source": "https://play0ad.com/wp-content/uploads/2018/05/Kushcitycenter2.jpg",
+      "credit": "Wildfire Games",
+      "licence": "CC BY-SA 3.0",
+      "modified": false
+    },
+    "kush-games-characters-wildfire.jpg": {
+      "sha256": "1b4154947821738a58e482dccc64d959e2b967bb8c5369335496378f2aa243c5",
+      "source": "https://play0ad.com/wp-content/uploads/2018/05/kushites.jpg",
+      "credit": "Wildfire Games",
+      "licence": "CC BY-SA 3.0",
+      "modified": false
+    }
+  },
+  "render": {
+    "en": {
+      "passed": true,
+      "images": 3,
+      "headings": 7,
+      "lang": "en",
+      "dir": "ltr",
+      "language_link": true,
+      "localized_alt": true
+    },
+    "ar": {
+      "passed": true,
+      "images": 3,
+      "headings": 7,
+      "lang": "ar",
+      "dir": "rtl",
+      "language_link": true,
+      "localized_alt": true
+    }
+  },
+  "production_build": {
+    "passed": true,
+    "hugo": "0.160.0",
+    "en_pages": 1410,
+    "ar_pages": 4505,
+    "protected_pair_excluded": true,
+    "cover_audit_markdown_files": 5104
+  },
+  "schedule": {
+    "after": "Historic Hotels",
+    "conditional_target": "2026-12-08T19:30:00Z",
+    "minimum_hours_after_actual_previous_release": 48,
+    "automation": "kandaka-approved-bilingual-publication-cadence",
+    "status": "ACTIVE"
+  }
+}
