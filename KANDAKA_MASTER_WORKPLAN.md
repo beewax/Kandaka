@@ -2986,3 +2986,18 @@ Existing ACTIVE cadence extended, not duplicated: Innovation → Wad Ban Naqa �
 اعتمد صاحب الموقع النص الكامل بالعربية والإنجليزية والصورتين التقنيتين، وطلب غلافاً سودانياً والنشر بعد مقال الألعاب بيومين. أُضيف غلاف تخيلي مولّد بالذكاء الاصطناعي لاستوديو مستوحى من أم درمان، مع الإفصاح بالعربية والإنجليزية. الموعد التخطيطي ١٠ ديسمبر، بشرط مرور ٤٨ ساعة على النشر الفعلي المتحقق منه لمقال الألعاب. النسختان محميتان حتى الموعد، ولم تُنشرا بعد.
 
 Animation preparation checks passed: normal production build1410EN/4505AR, cover audit5106files, protected routes excluded; isolated pair eight sections/three images/RTL/reciprocal links verified. Approved prose retained. Cadence extension ACTIVE. Commit is preparation only, not publication.
+
+
+## 2 December 2026 — Innovation verified live in English and Arabic
+
+Published the individually approved **Does Sudan Need a Ministry of Innovation—or Better Support for Inventors?** via a single guarded, non-forced update to `main`. Owner approval is recorded in `9026a86acfeabd25c4655487af5a45c4bc402db7`. Release commit `222f05efa970387f913233407e66ff42a6df07cd` matched Netlify production deploy `6b1071f43f2157852ff1a51f`. Netlify published the article at 2026-12-02T19:32:31.835Z (2 December, 1:32:31.835 p.m. CST). Digital Payments was live in both languages, and its actual production timestamp was 48 hours, 44 minutes and 34.811 seconds earlier. Review of intervening main changes and the production deployment sequence found no later substantive article release. Both Innovation routes returned HTTP 404 before the update.
+
+- [English](https://kandaka.com/development/sudan-innovation-support/)
+- [العربية](https://kandaka.com/ar/development/sudan-innovation-support/)
+- [Netlify production receipt](https://app.netlify.com/sites/7b3b219d-135d-4dc8-a000-0d041eca1e08/deploys/6b1071f43f2157852ff1a51f)
+
+Both live article bodies match the pinned Hugo 0.160.0 production build and the 17 reviewed paragraphs per language. The reviewed files in `docs/five-series-review` were preserved. The cover audit passed across 5,147 Markdown files. The public and immutable deployment URLs passed checks for the full texts, reciprocal language links, four linked references per language, LTR and RTL direction, and each locale’s homepage, Development and All Articles listings. All cited destinations returned HTTP 200. The live 1344 × 768 cover matched the approved private Leonardo export byte-for-byte (SHA-256 `c34e69cb95369bb9cf6c8d0733095e113921a6cff9cb1f04c2ecc63e8adadde9`). Its localized figcaption credits Leonardo.Ai and identifies it as an AI-generated editorial illustration. Each edition has localized alt text. The authorized original download had no privacy change.
+
+**Next editorial status.** Wad Ban Naqa remains the next individually approved article in the queue. Its earliest eligible release is 2026-12-04T19:32:31.835Z (4 December, 1:32:31.835 p.m. CST), subject to any later substantive release and its own release checks. Keep the established order and recalculate downstream dates from verified publication times.
+
+نُشر مقال الابتكار المعتمد باللغتين في ٢ ديسمبر ٢٠٢٦ عند الساعة ١:٣٢:٣١ بعد الظهر بتوقيت شيكاغو. تحققنا من النصين الكاملين والمراجع والربط بين اللغتين واتجاه العربية وظهور المقال في القوائم. تطابقت صورة الغلاف مع ملف ليوناردو المعتمد، ووُصفت باللغتين بأنها رسم تحريري مولّد بالذكاء الاصطناعي. ود بانقا هو التالي في ترتيب النشر، وأقرب وقت مؤهل له ٤ ديسمبر بعد الساعة ١:٣٢:٣١ ظهراً، رهناً بالفحوص وأي إصدار لاحق.
