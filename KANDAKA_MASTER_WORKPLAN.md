@@ -3020,3 +3020,8 @@ Owner replied yes to the exact two pictured candidates and their English/Arabic 
 
 ## VERIFIED LIVE — 5 December 2026
 Release7c1bc6a1bb1e6fad96f50e9256341ccc8a1b5997 matches successful Netlify6b143c3eb13fbf20d69cd01f. Actual hosted publication2026-12-05T16:32:23.250Z /10:32:23CST. Independent verification completed 2026-12-05T16:33:15.288949+00:00. Both galleries and both homepages HTTP200; eight actual Chrome desktop/mobile checks passed full localized titles/maker/date/genre/descriptions/credits/rights/alt, visible uncropped loaded images, ArabicRTL and no horizontal overflow. Both live image SHA256 match approved originals. English desktop and Arabic mobile screenshots inspected. Internal review/rotation timestamps absent. Final normal build1445EN/4607AR passed. Gallery EN https://kandaka.com/images/#artwork-heading ; AR https://kandaka.com/ar/images/#artwork-heading . Two approved works now live and immediately homepage-visible under168h rule; no article release/approval/date or other automation changed.
+
+
+## 5 December 2026 — November 21 Faras cup and beads approved for publication
+
+The owner individually approved the exact November 21 review images and bilingual descriptions for Cup with geometric decoration (Met 552298, 13.125.37) and String of beads (Met 561733, 13.125.54). Release both to the English and Arabic galleries with the reviewed, unmodified Met Open Access images, full localized descriptions and credits. Both works qualify for the existing seven-day homepage feature. Approved release preparation and homepage eligibility timestamp: `2026-12-05T23:50:37.427432Z`. Hosted publication and verification are recorded separately.
