@@ -3008,3 +3008,11 @@ English https://kandaka.com/history/wad-ban-naqa/
 Arabic https://kandaka.com/ar/history/wad-ban-naqa/
 Next ONLY Historic Hotels, no earlier than2026-12-07T01:42:12Z /6December19:42:12CST, then Games and Animation each >=48h after prior actual verified release. Earlier afternoon targets are superseded by actual spacing. All remain individually approved; other drafts/ideas not authorized.
 نُشر ود بانقا بالعربية والإنجليزية في٤ديسمبر الساعة٧:٤٢مساءً بتوقيت شيكاغو. تحقق النصان والصور الثلاث. التالي فنادق السودان التاريخية، بعد٤٨ساعة على الأقل من النشر الفعلي؛ لا يُعاد نشر ود بانقا.
+
+
+## 5 December 2026 — Two Faras metalwork candidates, LOCAL OWNER REVIEW ONLY
+Prepared pictured bilingual package docs/artwork-review-2026-12-05/REVIEW.html with proposed data/artworks.json and source-keyed artworks_ar.json in that review directory only. Met objects561742 (pair of bracelets or anklets) and561743 (pair of earrings), both Faras Cemetery1 Grave489,270BCE–320CE, makers unrecorded, copper alloy. Exact original Met public-domain photographs inspected; CC0, dimensions and hashes retained in receipt.json. Arabic titles explicitly editorial translations. No duplicate catalogue/source identity or photo-stream object accession found. Contemporary Sudan Art Archive checked; no blanket image republication permission established. Each candidate awaits owner visual approval under24October rule. No production data edits, commit, deployment or publication; homepage_since intentionally absent until approved actual release. Article queue, photo stream and automations unchanged.
+أُعدت صورتان لحُلي مروية من فرس مع بيانات عربية وإنجليزية للمراجعة فقط. يلزم اعتماد كل عمل قبل النشر؛ لم تتغير المجموعة المنشورة أو مواعيد المقالات.
+
+## 5 December 2026 — Faras jewellery individually APPROVED
+Owner replied yes to the exact two pictured candidates and their English/Arabic descriptions. Met561742 and561743 approved for gallery and seven-day homepage display. Original unmodified images, CC0 and complete localized credits retained. Approval completed2026-12-05T16:19:31.802315Z; homepage_since records this real approved-release preparation time, hosted publication recorded separately. Production build and verification pending; no publication claim.
