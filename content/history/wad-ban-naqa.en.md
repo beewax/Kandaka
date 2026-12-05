@@ -1,12 +1,12 @@
 ---
 title: "Wad Ban Naqa: A Royal City Beyond the Familiar Pyramids"
-date: "2026-11-30T15:30:00-06:00"
+date: "2026-12-05T01:36:02.322351+00:00"
 author: "Kandaka"
 category: "History"
 description: "Royal inscriptions, altered temple entrances and pottery deposits reveal the discoveries behind Wad Ban Naqa’s history."
 translationKey: "wad-ban-naqa"
 tags: ["Sudan", "Wad Ban Naqa", "archaeology", "Kush"]
-draft: true
+draft: false
 cover:
   image: "/images/uploads/wad-ban-naqa-barque-full-2023.jpg"
   alt: "Full view of the carved sandstone stand displayed in a Berlin museum."

@@ -1,12 +1,12 @@
 ---
 title: "ود بانقا: مدينة ملكية وراء الصورة المألوفة للأهرام"
-date: "2026-11-30T15:30:00-06:00"
+date: "2026-12-05T01:36:02.322351+00:00"
 author: "Kandaka"
 category: "تاريخ"
 description: "تكشف النقوش الملكية ومداخل المعابد المتغيرة ورواسب الفخار عن الاكتشافات التي تبني معرفتنا بتاريخ ود بانقا."
 translationKey: "wad-ban-naqa"
 tags: ["Sudan", "Wad Ban Naqa", "archaeology", "Kush"]
-draft: true
+draft: false
 cover:
   image: "/images/uploads/wad-ban-naqa-barque-full-2023.jpg"
   alt: "منظر كامل لقاعدة من الحجر الرملي بنقوش بارزة، معروضة في متحف ببرلين."
