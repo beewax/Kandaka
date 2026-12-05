@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:17:17.765250+00:00",
+  "updated": "2026-12-05T06:59:27.436223+00:00",
   "sources": [
     {
       "id": "dabanga-en",
@@ -11,9 +11,9 @@
     {
       "id": "sudan-tribune-ar",
       "language": "ar",
-      "status": "ok",
-      "items": 10,
-      "accepted": 8
+      "status": "invalid_feed",
+      "items": 0,
+      "accepted": 0
     },
     {
       "id": "ayin-en",
@@ -26,7 +26,7 @@
       "id": "bbc-africa",
       "language": "en",
       "status": "ok",
-      "items": 32,
+      "items": 34,
       "accepted": 2
     },
     {
@@ -69,14 +69,14 @@
       "language": "ar",
       "status": "ok",
       "items": 12,
-      "accepted": 5
+      "accepted": 6
     },
     {
       "id": "bbc-ar",
       "language": "ar",
       "status": "ok",
       "items": 23,
-      "accepted": 0
+      "accepted": 1
     },
     {
       "id": "france24-ar",
@@ -89,8 +89,8 @@
       "id": "alaraby-ar",
       "language": "ar",
       "status": "ok",
-      "items": 153,
-      "accepted": 0
+      "items": 144,
+      "accepted": 1
     },
     {
       "id": "un-news-ar",
@@ -111,7 +111,7 @@
       "language": "ar",
       "status": "ok",
       "items": 24,
-      "accepted": 18
+      "accepted": 19
     },
     {
       "id": "ayin-ar",
@@ -130,16 +130,16 @@
     {
       "id": "beam-ar",
       "language": "ar",
-      "status": "ok",
-      "items": 10,
-      "accepted": 8
+      "status": "invalid_feed",
+      "items": 0,
+      "accepted": 0
     },
     {
       "id": "sudan-war-monitor",
       "language": "en",
       "status": "ok",
       "items": 20,
-      "accepted": 11
+      "accepted": 10
     },
     {
       "id": "sudan-transparency",
@@ -160,7 +160,7 @@
       "language": "ar",
       "status": "ok",
       "items": 12,
-      "accepted": 5
+      "accepted": 6
     }
   ]
 }
