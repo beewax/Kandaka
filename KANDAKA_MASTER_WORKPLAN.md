@@ -3016,3 +3016,7 @@ Prepared pictured bilingual package docs/artwork-review-2026-12-05/REVIEW.html w
 
 ## 5 December 2026 — Faras jewellery individually APPROVED
 Owner replied yes to the exact two pictured candidates and their English/Arabic descriptions. Met561742 and561743 approved for gallery and seven-day homepage display. Original unmodified images, CC0 and complete localized credits retained. Approval completed2026-12-05T16:19:31.802315Z; homepage_since records this real approved-release preparation time, hosted publication recorded separately. Production build and verification pending; no publication claim.
+
+
+## VERIFIED LIVE — 5 December 2026
+Release7c1bc6a1bb1e6fad96f50e9256341ccc8a1b5997 matches successful Netlify6b143c3eb13fbf20d69cd01f. Actual hosted publication2026-12-05T16:32:23.250Z /10:32:23CST. Independent verification completed 2026-12-05T16:33:15.288949+00:00. Both galleries and both homepages HTTP200; eight actual Chrome desktop/mobile checks passed full localized titles/maker/date/genre/descriptions/credits/rights/alt, visible uncropped loaded images, ArabicRTL and no horizontal overflow. Both live image SHA256 match approved originals. English desktop and Arabic mobile screenshots inspected. Internal review/rotation timestamps absent. Final normal build1445EN/4607AR passed. Gallery EN https://kandaka.com/images/#artwork-heading ; AR https://kandaka.com/ar/images/#artwork-heading . Two approved works now live and immediately homepage-visible under168h rule; no article release/approval/date or other automation changed.
