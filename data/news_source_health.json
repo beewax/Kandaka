@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T06:51:00.225751+00:00",
+  "updated": "2026-12-06T20:12:24.186241+00:00",
   "sources": [
     {
       "id": "dabanga-en",
@@ -60,9 +60,9 @@
     {
       "id": "un-news-en",
       "language": "en",
-      "status": "ok",
-      "items": 30,
-      "accepted": 7
+      "status": "invalid_feed",
+      "items": 0,
+      "accepted": 0
     },
     {
       "id": "dabanga-ar",
@@ -75,22 +75,22 @@
       "id": "bbc-ar",
       "language": "ar",
       "status": "ok",
-      "items": 23,
+      "items": 24,
       "accepted": 1
     },
     {
       "id": "france24-ar",
       "language": "ar",
-      "status": "ok",
-      "items": 24,
-      "accepted": 1
+      "status": "fetch_failed",
+      "items": 0,
+      "accepted": 0
     },
     {
       "id": "alaraby-ar",
       "language": "ar",
       "status": "ok",
-      "items": 134,
-      "accepted": 1
+      "items": 143,
+      "accepted": 4
     },
     {
       "id": "un-news-ar",
@@ -153,7 +153,7 @@
       "language": "en",
       "status": "ok",
       "items": 12,
-      "accepted": 3
+      "accepted": 4
     },
     {
       "id": "tamazuj-ar",
