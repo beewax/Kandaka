@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:10:46.397830+00:00",
+  "updated": "2026-12-06T06:51:00.225751+00:00",
   "sources": [
     {
       "id": "dabanga-en",
@@ -11,9 +11,9 @@
     {
       "id": "sudan-tribune-ar",
       "language": "ar",
-      "status": "invalid_feed",
-      "items": 0,
-      "accepted": 0
+      "status": "ok",
+      "items": 10,
+      "accepted": 8
     },
     {
       "id": "ayin-en",
@@ -60,9 +60,9 @@
     {
       "id": "un-news-en",
       "language": "en",
-      "status": "invalid_feed",
-      "items": 0,
-      "accepted": 0
+      "status": "ok",
+      "items": 30,
+      "accepted": 7
     },
     {
       "id": "dabanga-ar",
@@ -89,7 +89,7 @@
       "id": "alaraby-ar",
       "language": "ar",
       "status": "ok",
-      "items": 128,
+      "items": 134,
       "accepted": 1
     },
     {
@@ -123,9 +123,9 @@
     {
       "id": "sudanile-ar",
       "language": "ar",
-      "status": "fetch_failed",
-      "items": 0,
-      "accepted": 0
+      "status": "ok",
+      "items": 40,
+      "accepted": 20
     },
     {
       "id": "beam-ar",
@@ -139,7 +139,7 @@
       "language": "en",
       "status": "ok",
       "items": 20,
-      "accepted": 10
+      "accepted": 11
     },
     {
       "id": "sudan-transparency",
