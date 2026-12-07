@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:12:24.186241+00:00",
+  "updated": "2026-12-07T07:22:17.387154+00:00",
   "sources": [
     {
       "id": "dabanga-en",
@@ -41,14 +41,14 @@
       "language": "en",
       "status": "ok",
       "items": 20,
-      "accepted": 17
+      "accepted": 16
     },
     {
       "id": "france24-africa",
       "language": "en",
       "status": "ok",
       "items": 30,
-      "accepted": 0
+      "accepted": 1
     },
     {
       "id": "african-arguments",
@@ -60,9 +60,9 @@
     {
       "id": "un-news-en",
       "language": "en",
-      "status": "invalid_feed",
-      "items": 0,
-      "accepted": 0
+      "status": "ok",
+      "items": 30,
+      "accepted": 7
     },
     {
       "id": "dabanga-ar",
@@ -81,23 +81,23 @@
     {
       "id": "france24-ar",
       "language": "ar",
-      "status": "fetch_failed",
-      "items": 0,
-      "accepted": 0
+      "status": "ok",
+      "items": 24,
+      "accepted": 1
     },
     {
       "id": "alaraby-ar",
       "language": "ar",
       "status": "ok",
-      "items": 143,
+      "items": 145,
       "accepted": 4
     },
     {
       "id": "un-news-ar",
       "language": "ar",
-      "status": "ok",
-      "items": 30,
-      "accepted": 4
+      "status": "invalid_feed",
+      "items": 0,
+      "accepted": 0
     },
     {
       "id": "altaghyeer-en",
@@ -153,7 +153,7 @@
       "language": "en",
       "status": "ok",
       "items": 12,
-      "accepted": 4
+      "accepted": 5
     },
     {
       "id": "tamazuj-ar",
