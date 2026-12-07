@@ -1,12 +1,12 @@
 ---
 title: "Sudan’s Historic Hotels: Along the Nile, the Railway and the Red Sea"
-date: "2026-11-30T16:00:00-06:00"
+date: "2026-12-07T01:42:24.043641+00:00"
 author: "Kandaka"
 category: "History"
 description: "Hotels, railway journeys and remembered hospitality connect Khartoum, Wadi Halfa and Port Sudan."
 translationKey: "sudan-historic-hotels"
 tags: ["Sudan", "hotels", "history"]
-draft: true
+draft: false
 cover:
   image: "/images/uploads/hotels-grand-1906.jpg"
   alt: "Long Grand Hotel facade with a shaded upper veranda in an early photograph."

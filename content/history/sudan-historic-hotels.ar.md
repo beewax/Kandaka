@@ -1,12 +1,12 @@
 ---
 title: "فنادق السودان التاريخية: على النيل والسكة الحديد والبحر الأحمر"
-date: "2026-11-30T16:00:00-06:00"
+date: "2026-12-07T01:42:24.043641+00:00"
 author: "Kandaka"
 category: "تاريخ"
 description: "تربط حكايات الفنادق ورحلات السكة الحديد والضيافة بين الخرطوم ووادي حلفا وبورتسودان."
 translationKey: "sudan-historic-hotels"
 tags: ["Sudan", "hotels", "history"]
-draft: true
+draft: false
 cover:
   image: "/images/uploads/hotels-grand-1906.jpg"
   alt: "واجهة طويلة للفندق الكبير وشرفة علوية مظللة في صورة قديمة."
