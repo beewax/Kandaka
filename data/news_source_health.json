@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:41:22.017946+00:00",
+  "updated": "2026-12-08T23:23:35.580957+00:00",
   "sources": [
     {
       "id": "dabanga-en",
@@ -34,7 +34,7 @@
       "language": "en",
       "status": "ok",
       "items": 25,
-      "accepted": 1
+      "accepted": 0
     },
     {
       "id": "guardian-world",
@@ -62,20 +62,20 @@
       "language": "en",
       "status": "ok",
       "items": 30,
-      "accepted": 7
+      "accepted": 6
     },
     {
       "id": "dabanga-ar",
       "language": "ar",
       "status": "ok",
       "items": 12,
-      "accepted": 8
+      "accepted": 6
     },
     {
       "id": "bbc-ar",
       "language": "ar",
       "status": "ok",
-      "items": 23,
+      "items": 25,
       "accepted": 1
     },
     {
@@ -83,21 +83,21 @@
       "language": "ar",
       "status": "ok",
       "items": 24,
-      "accepted": 1
+      "accepted": 0
     },
     {
       "id": "alaraby-ar",
       "language": "ar",
       "status": "ok",
-      "items": 164,
-      "accepted": 2
+      "items": 177,
+      "accepted": 1
     },
     {
       "id": "un-news-ar",
       "language": "ar",
       "status": "ok",
       "items": 30,
-      "accepted": 3
+      "accepted": 2
     },
     {
       "id": "altaghyeer-en",
@@ -139,7 +139,7 @@
       "language": "en",
       "status": "ok",
       "items": 20,
-      "accepted": 10
+      "accepted": 11
     },
     {
       "id": "sudan-transparency",
@@ -160,7 +160,7 @@
       "language": "ar",
       "status": "ok",
       "items": 12,
-      "accepted": 6
+      "accepted": 4
     }
   ]
 }
