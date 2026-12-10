@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T10:41:28.787517+00:00",
+  "updated": "2026-12-10T02:43:51.967152+00:00",
   "sources": [
     {
       "id": "dabanga-en",
@@ -26,7 +26,7 @@
       "id": "bbc-africa",
       "language": "en",
       "status": "ok",
-      "items": 38,
+      "items": 40,
       "accepted": 2
     },
     {
@@ -34,7 +34,7 @@
       "language": "en",
       "status": "ok",
       "items": 25,
-      "accepted": 0
+      "accepted": 1
     },
     {
       "id": "guardian-world",
@@ -55,21 +55,21 @@
       "language": "en",
       "status": "ok",
       "items": 10,
-      "accepted": 0
+      "accepted": 1
     },
     {
       "id": "un-news-en",
       "language": "en",
-      "status": "ok",
-      "items": 30,
-      "accepted": 6
+      "status": "invalid_feed",
+      "items": 0,
+      "accepted": 0
     },
     {
       "id": "dabanga-ar",
       "language": "ar",
       "status": "ok",
       "items": 12,
-      "accepted": 5
+      "accepted": 8
     },
     {
       "id": "bbc-ar",
@@ -89,29 +89,29 @@
       "id": "alaraby-ar",
       "language": "ar",
       "status": "ok",
-      "items": 174,
-      "accepted": 1
+      "items": 171,
+      "accepted": 2
     },
     {
       "id": "un-news-ar",
       "language": "ar",
-      "status": "invalid_feed",
-      "items": 0,
-      "accepted": 0
+      "status": "ok",
+      "items": 30,
+      "accepted": 3
     },
     {
       "id": "altaghyeer-en",
       "language": "en",
-      "status": "ok",
-      "items": 24,
-      "accepted": 14
+      "status": "fetch_failed",
+      "items": 0,
+      "accepted": 0
     },
     {
       "id": "altaghyeer-ar",
       "language": "ar",
-      "status": "ok",
-      "items": 24,
-      "accepted": 17
+      "status": "fetch_failed",
+      "items": 0,
+      "accepted": 0
     },
     {
       "id": "ayin-ar",
@@ -132,14 +132,14 @@
       "language": "ar",
       "status": "ok",
       "items": 10,
-      "accepted": 8
+      "accepted": 9
     },
     {
       "id": "sudan-war-monitor",
       "language": "en",
       "status": "ok",
       "items": 20,
-      "accepted": 13
+      "accepted": 12
     },
     {
       "id": "sudan-transparency",
@@ -153,14 +153,14 @@
       "language": "en",
       "status": "ok",
       "items": 12,
-      "accepted": 6
+      "accepted": 7
     },
     {
       "id": "tamazuj-ar",
       "language": "ar",
       "status": "ok",
       "items": 12,
-      "accepted": 4
+      "accepted": 8
     }
   ]
 }
