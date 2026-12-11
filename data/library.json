@@ -1,6 +1,74 @@
 {
   "books": [
     {
+      "title": "Co-Creating Reform Roadmap to Enable Scaling Irrigation Innovation in Nigeria: A Workshop Synthesis",
+      "title_ar": "خارطة طريق لتوسيع الابتكار في الري في نيجيريا",
+      "author": "IWMI",
+      "author_ar": "المعهد الدولي لإدارة المياه",
+      "year": "2026",
+      "publication_date": "2026-12-07",
+      "tags": [
+        "Water",
+        "Development"
+      ],
+      "source": "https://cgspace.cgiar.org/server/api/core/bitstreams/1e1a517f-debb-466e-9b4d-edc7b6bc39b9/content",
+      "desc": "A workshop and desk review across six selected states identify repair, finance and tenure barriers. The proposed reforms have no measured impact yet.",
+      "desc_ar": "تحدد مراجعة وورشة عمل في ست ولايات مختارة عوائق الإصلاح والتمويل وحيازة الأراضي. ولم يُقَس أثر الإصلاحات المقترحة.",
+      "access_type": "external_article",
+      "rights_note": "Original source linked only."
+    },
+    {
+      "title": "El Niño threatens more hunger in Sudan",
+      "title_ar": "النينيو يهدد بتفاقم الجوع في السودان",
+      "author": "UNDP",
+      "author_ar": "برنامج الأمم المتحدة الإنمائي",
+      "year": "2026",
+      "publication_date": "2026-12-10",
+      "tags": [
+        "Water",
+        "Development"
+      ],
+      "source": "https://www.undp.org/stories/el-nino-threatens-more-hunger-sudan",
+      "desc": "Kassala examples describe shared solar irrigation and a women-led cooperative. The implementer does not independently measure costs, yields or groundwater effects.",
+      "desc_ar": "يعرض التقرير أمثلة من كسلا على الري الشمسي المشترك وتعاونية تقودها نساء، دون قياس مستقل للتكاليف أو الغلال أو الآثار على المياه الجوفية.",
+      "access_type": "external_article",
+      "rights_note": "Original source linked only."
+    },
+    {
+      "title": "Unexploded munitions threaten millions across Sudan as teams race to clear areas before people return",
+      "title_ar": "الذخائر غير المنفجرة تهدد الملايين في السودان",
+      "author": "UNDP",
+      "author_ar": "برنامج الأمم المتحدة الإنمائي",
+      "year": "2026",
+      "publication_date": "2026-12-06",
+      "tags": [
+        "Water",
+        "Development"
+      ],
+      "source": "https://www.undp.org/arab-states/stories/unexploded-munitions-threaten-millions-across-sudan-teams-race-clear-areas-people-return",
+      "desc": "Selected cases illustrate professional clearance before hospitals and agricultural infrastructure can safely return to use. The report does not measure nationwide clearance or service restoration.",
+      "desc_ar": "توضح أمثلة مختارة أهمية التطهير المهني قبل إعادة استخدام المستشفيات والبنية الزراعية بأمان. ولا يقيس التقرير حجم التطهير أو استعادة الخدمات على مستوى البلاد.",
+      "access_type": "external_article",
+      "rights_note": "Original source linked only."
+    },
+    {
+      "title": "West Africa reaches historic milestone: first groundwater agreement in the region signed at UN Water Conference",
+      "title_ar": "توقيع أول اتفاق إقليمي للمياه الجوفية في غرب أفريقيا",
+      "author": "UNECE",
+      "author_ar": "لجنة الأمم المتحدة الاقتصادية لأوروبا",
+      "year": "2026",
+      "publication_date": "2026-12-10",
+      "tags": [
+        "Water",
+        "Development"
+      ],
+      "source": "https://unece.org/media/press/419171",
+      "desc": "Four countries signed a joint aquifer governance framework. It offers a comparison for Sudan, but outcomes for water access and depletion remain unmeasured.",
+      "desc_ar": "وقعت أربع دول إطاراً مشتركاً لإدارة حوض جوفي. ويتيح الاتفاق المقارنة مع السودان، لكن أثره على إتاحة المياه واستنزافها لم يُقَس بعد.",
+      "access_type": "external_article",
+      "rights_note": "Original source linked only."
+    },
+    {
       "title": "Fuel, Fertilizer, and Food Prices in Sudan amid the Iran War: Implications for Food Value Chains",
       "title_ar": "أسعار الوقود والأسمدة والغذاء في السودان في ظل الحرب في إيران: التداعيات على سلاسل القيمة الغذائية",
       "author": "Gotada Suliman; Tarig Rakhy; Khalid Siddig; Hala Abushama",
