@@ -496,3 +496,10 @@ Owner approved the two recommendations from the weekly review: IFPRI Sudan SSP P
 IFPRI Policy Note13 and World Bank PIDIA01647/P514272 published as source-linked bilingual records. Release7da778b43b2431d8e56db73d7e70cb07e3c78d03; matching successful Netlify6b0da75d5b2d29ea3c989493; actual publication2026-11-30T16:43:40.560Z /10:43:40.560CST. Independently fetched https://kandaka.com/library/ and https://kandaka.com/ar/library/:595 cards each, both new localized titles/authors/descriptions match catalogue exactly, original-source links present once per new record. Existing593 records preserved; no PDFs uploaded or article approvals/schedules changed. Local cover audit and normal production build passed; rendered and live bilingual checks passed. Evidence docs/library-two-sources-2026-11-30-live.json.
 
 نُشر المصدران المعتمدان وتحققنا من صفحتي المكتبة الحيتين:٥٩٥ سجلاً في كل لغة، مع تطابق العناوين والمؤلفين والملخصات وروابط المصادر. لم تُرفع ملفات PDF ولم تتغير المقالات أو جداولها.
+
+## Approved additions from the 11 December 2026 brief / إضافات معتمدة من موجز ١١ ديسمبر ٢٠٢٦
+
+- [IFPRI Sudan SSP Policy Note 14](https://hdl.handle.net/10568/186832) — December 2026. Original PDF findings and methods reviewed. Descriptive price analysis. Open access; redistribution licence unverified.
+- [UNEP Dinder assessment](https://wedocs.unep.org/items/3b1c9e0d-3da1-41f7-8622-9d1f7e347a9d) — 22 October 2026. Original PDF executive summary and methods reviewed. Qualitative risk assessment. Repository lists CC BY-NC-ND 3.0 IGO.
+
+Both bilingual records link to original sources. Catalogue commit: `5991ca738ace37182c8cf723f441e5fcf79123c1`.
