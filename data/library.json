@@ -1,6 +1,56 @@
 {
   "books": [
     {
+      "title": "Fuel, Fertilizer, and Food Prices in Sudan amid the Iran War: Implications for Food Value Chains",
+      "title_ar": "أسعار الوقود والأسمدة والغذاء في السودان في ظل الحرب في إيران: التداعيات على سلاسل القيمة الغذائية",
+      "author": "Gotada Suliman; Tarig Rakhy; Khalid Siddig; Hala Abushama",
+      "author_ar": "قتادة سليمان؛ طارق رخي؛ خالد صديق؛ هالة أبوشامة",
+      "publication_date": "2026-12",
+      "citation": "Suliman, G., Rakhy, T., Siddig, K., and Abushama, H. (2026). Sudan SSP Policy Note 14. IFPRI. https://hdl.handle.net/10568/186832",
+      "source": "https://cgspace.cgiar.org/server/api/core/bitstreams/638afc6e-2fd9-4ed5-b5b0-92e6c9da5e98/content",
+      "reference_url": "https://hdl.handle.net/10568/186832",
+      "tags": [
+        "Economy",
+        "Agriculture",
+        "Energy"
+      ],
+      "desc": "Sudanese market data show diesel prices roughly doubling from February to September 2026, while DAP fertilizer rose about 70% and urea 56%. These figures help stress-test farm, transport and infrastructure operating budgets. The descriptive analysis does not isolate the effect of the Iran war from Sudan’s conflict, currency depreciation and domestic supply disruptions. Policy responses are recommendations.",
+      "desc_ar": "تُظهر بيانات الأسواق السودانية أن أسعار الديزل تضاعفت تقريباً بين فبراير وسبتمبر ٢٠٢٦، فيما ارتفع سعر سماد فوسفات ثنائي الأمونيوم بنحو ٧٠٪ واليوريا بنحو ٥٦٪. وتفيد الأرقام في اختبار قدرة موازنات الزراعة والنقل وتشغيل البنية التحتية على تحمّل الصدمات. ولا يعزل التحليل الوصفي أثر الحرب في إيران عن آثار الحرب في السودان وتراجع قيمة العملة واضطراب الإمدادات المحلية. والاستجابات الواردة توصيات لم يُقيَّم أثرها.",
+      "license": "Open access at publisher; redistribution licence not verified",
+      "year": "2026",
+      "review_level": "Original PDF, selected findings and methods reviewed",
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original source linked."
+    },
+    {
+      "title": "Conflict, Climate and Gender Assessment in and around the Dinder National Park, Sudan",
+      "title_ar": "تقييم النزاع والمناخ والنوع الاجتماعي في محمية الدندر الوطنية ومحيطها في السودان",
+      "author": "United Nations Environment Programme",
+      "author_ar": "برنامج الأمم المتحدة للبيئة",
+      "publication_date": "2026-10-22",
+      "citation": "UNEP (2026). Conflict, Climate and Gender Assessment in and around the Dinder National Park, Sudan. Nairobi. https://doi.org/10.59117/20.500.11822/50059",
+      "source": "https://wedocs.unep.org/items/3b1c9e0d-3da1-41f7-8622-9d1f7e347a9d",
+      "tags": [
+        "Environment",
+        "Climate",
+        "Agriculture",
+        "Development"
+      ],
+      "desc": "Examines pressures on land, grazing routes and water in Blue Nile, Sennar and Gedaref. The assessment links agricultural expansion, displacement and insecure land tenure to resource competition. It proposes community resource management and broader participation. Ten online interviews, document review and validation workshops inform the assessment. Women, displaced people and nomadic pastoralists were underrepresented. This is a risk assessment, with effects of proposed interventions yet to be evaluated.",
+      "desc_ar": "يتناول التقييم الضغوط على الأراضي ومسارات الرعي والمياه في النيل الأزرق وسنار والقضارف، ويبيّن كيف يتداخل التوسع الزراعي والنزوح وعدم وضوح حقوق حيازة الأراضي مع التنافس على الموارد. ويقترح إدارة الموارد على مستوى المجتمعات المحلية وتوسيع المشاركة في صنع القرار. استند إلى عشر مقابلات عبر الإنترنت ومراجعة وثائق وورش للتحقق من النتائج. وكان تمثيل النساء والنازحين والرعاة الرحّل محدوداً. ويقيّم التقرير المخاطر، فيما يبقى أثر التدخلات المقترحة بحاجة إلى تقييم.",
+      "license": "Publisher repository lists CC BY-NC-ND 3.0 IGO",
+      "year": "2026",
+      "review_level": "Original PDF, selected findings and methods reviewed",
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original source linked."
+    },
+    {
       "title": "IFPRI-Sudan, Evidence and partnerships for resilient markets, rural livelihoods, and recovery in Sudan: Portfolio and partnership overview",
       "title_ar": "الأدلة والشراكات لتعزيز صمود الأسواق وسبل العيش الريفية والتعافي في السودان: عرض لمحفظة البحوث والشراكات",
       "author": "Khalid Siddig; Kibrom A. Abay; Hala Abushama; Tarig Rakhy; Shima Mohamed; Gotada Suliman; Isra Fagir; Nina Jovanovic; Halefom Yigzaw Nigus",
