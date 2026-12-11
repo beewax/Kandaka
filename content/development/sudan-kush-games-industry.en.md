@@ -4,8 +4,8 @@ author: Kandaka
 category: Development
 description: "Playable Kush, Sudan-connected developers and what games could offer education, culture and creative work."
 tags: [Sudan, games, Kush, culture, education, development]
-draft: true
-date: "2026-12-01T17:00:00Z"
+draft: false
+date: "2026-12-11T01:34:39.173757+00:00"
 cover:
   image: /images/uploads/kush-games-city-wildfire.jpg
   alt: "Painted temples, pyramids, market stalls and figures in a Kushite city scene from 0 A.D."
