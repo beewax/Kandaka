@@ -1,0 +1,25 @@
+---
+title: قتيل وخمسة جرحى في قصف مدفعي على الدلنج بجنوب كردفان
+date: '2026-12-11T15:57:50Z'
+description: الدلنج – 11 ديسمبر 2026 – راديو دبنقا قُتل شخص واحد على الأقل وأُصيب
+  5... The post قتيل وخمسة جرحى في قصف مدفعي على الدلنج بجنوب كردفان appeared first
+  on Dabanga Radio TV Online .
+source: راديو دبنقا
+source_id: dabanga-ar
+source_class: sudanese_journalism
+link: https://www.dabangasudan.org/ar/all-news/article/%d9%82%d8%aa%d9%8a%d9%84-%d9%88%d8%ae%d9%85%d8%b3%d8%a9-%d8%ac%d8%b1%d8%ad%d9%89-%d9%81%d9%8a-%d9%82%d8%b5%d9%81-%d9%85%d8%af%d9%81%d8%b9%d9%8a-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%af%d9%84%d9%86%d8%ac
+category: Sudan News
+geography:
+- Kordofan
+language: ar
+status: Reporting
+cluster_id: 4987f2b6bfa5
+corroboration_count: 1
+draft: false
+author: Dabanga Sudan
+clabel: أخبار السودان
+---
+
+الدلنج – 11 ديسمبر 2026 – راديو دبنقا قُتل شخص واحد على الأقل وأُصيب 5... The post قتيل وخمسة جرحى في قصف مدفعي على الدلنج بجنوب كردفان appeared first on Dabanga Radio TV Online .
+
+[راديو دبنقا →](https://www.dabangasudan.org/ar/all-news/article/%d9%82%d8%aa%d9%8a%d9%84-%d9%88%d8%ae%d9%85%d8%b3%d8%a9-%d8%ac%d8%b1%d8%ad%d9%89-%d9%81%d9%8a-%d9%82%d8%b5%d9%81-%d9%85%d8%af%d9%81%d8%b9%d9%8a-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%af%d9%84%d9%86%d8%ac)
