@@ -3038,3 +3038,15 @@ English: https://kandaka.com/development/sudan-kush-games-industry/
 Arabic: https://kandaka.com/ar/development/sudan-kush-games-industry/
 NEXT ONLY individually approved Animation, not before 2026-12-13T01:40:34+00:00 and at least48h after latest actual substantive release. Hotels with a View remains review-only; other automations/approvals unchanged.
 نُشر مقال الألعاب بالعربية والإنجليزية، وتحققت مطابقة النصين والصور الثلاث المعتمدة. التالي مقال الرسوم المتحركة بعد٤٨ساعة على الأقل من النشر الفعلي. مقال الفنادق ذات الإطلالة يبقى للمراجعة فقط.
+
+## Verified publication — Sudan on Screen, 13 December 2026
+
+Owner approved the bilingual Animation feature on 1 December and moved the release to 13 December at 10 a.m. Chicago on 12 December. Games went live 11 December at 01:40:33.750 UTC. Preparation 2026-12-13T16:00:13.851723+00:00 followed both timing requirements. Only date and draft flags changed. Approved text and three original asset hashes matched the preflight record.
+
+Release commit 57e9713cc315ac214eaaec01b68e16fcab96d3e2 matched Netlify production 6b1ec23859bb7d6ad6434cde. Actual publication 2026-12-13T16:06:28.304Z. Independent public verification 2026-12-13T16:06:58.029838+00:00 and immutable verification 2026-12-13T16:06:56.915846+00:00. Both full bodies, all eight sections, reciprocal links, Arabic direction, localized alt text, credits, source links, one cover and two inline images checked against production.
+
+English https://kandaka.com/development/sudan-animation-industry/
+Arabic https://kandaka.com/ar/development/sudan-animation-industry/
+
+This completes the approved queue. Hotels with a View remains for owner review only.
+نُشر مقال «السودان على الشاشة» باللغتين وتحققنا من النصين والصور الثلاث والروابط. اكتملت قائمة النشر المعتمدة، وبقي مقال الفنادق ذات الإطلالة للمراجعة فقط.
