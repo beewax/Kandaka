@@ -1,6 +1,88 @@
 {
   "books": [
     {
+      "title": "The Book of Khartoum: A City in Short Fiction",
+      "title_ar": "كتاب الخرطوم — مدينة في قصص قصيرة",
+      "author": "Raph Cormack and Max Shmookler (editors)",
+      "author_ar": "تحرير راف كورماك وماكس شموكلر",
+      "year": "2016",
+      "publication_date": "2016-04-28",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "desc": "Ten writers, including Rania Mamoun and Hammour Ziada, tell stories of life in Khartoum. This anthology brings their different perspectives on the city together in English translation.",
+      "desc_ar": "يروي عشرة كتّاب، منهم رانيا مأمون وحمور زيادة، قصصاً عن الحياة في الخرطوم. تجمع هذه المختارات المترجمة إلى الإنجليزية رؤى مختلفة للمدينة.",
+      "access_label_en": "View book at Comma Press",
+      "access_label_ar": "عرض الكتاب لدى الناشر",
+      "source": "https://commapress.co.uk/books/the-book-of-khartoum",
+      "access_type": "external_article",
+      "rights_note": "External record only. No files hosted.",
+      "verified_on": "2026-12-13",
+      "source_label_en": "View book at Comma Press",
+      "source_label_ar": "عرض الكتاب لدى الناشر"
+    },
+    {
+      "title": "Commodities at a Glance: Special Issue on Gum Arabic",
+      "title_ar": "السلع الأساسية في لمحة — عدد خاص بالصمغ العربي",
+      "author": "UNCTAD",
+      "author_ar": "مؤتمر الأمم المتحدة للتجارة والتنمية (الأونكتاد)",
+      "year": "2018",
+      "tags": [
+        "Agriculture",
+        "Economy & Development"
+      ],
+      "desc": "How does the price of gum arabic change between the producer and the trader? This report follows the trade across several countries, including a 2013 example from Hawata market in Gedaref State, Sudan.",
+      "desc_ar": "كيف يتغيّر سعر الصمغ العربي بين المنتج والتاجر؟ يتتبّع التقرير تجارته في عدة بلدان، ويعرض مثالاً من سوق الحواتة بولاية القضارف في السودان عام ٢٠١٣.",
+      "access_label_en": "Read the UNCTAD report",
+      "access_label_ar": "قراءة تقرير الأونكتاد",
+      "source": "https://unctad.org/publication/commodities-glance-special-issue-gum-arabic",
+      "access_type": "external_article",
+      "rights_note": "External record only. No files hosted.",
+      "verified_on": "2026-12-13",
+      "source_label_en": "Read the UNCTAD report",
+      "source_label_ar": "قراءة تقرير الأونكتاد"
+    },
+    {
+      "title": "Sudanese Film Group — Films by Suliman Elnour, Eltayeb Mahdi and Ibrahim Shaddad",
+      "title_ar": "جماعة الفيلم السوداني — أفلام سليمان النور والطيب مهدي وإبراهيم شداد",
+      "author": "Suliman Elnour, Eltayeb Mahdi and Ibrahim Shaddad",
+      "author_ar": "سليمان النور والطيب مهدي وإبراهيم شداد",
+      "year": "2020",
+      "publication_date": "2020-03-01",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "desc": "Arsenal’s DVD collection includes Eltayeb Mahdi’s The Station (1989). A 72-page booklet in Arabic and English accompanies the films by three Sudanese directors.",
+      "desc_ar": "تضم مجموعة أرسنال على أقراص دي في دي أفلاماً لثلاثة مخرجين سودانيين، منها «المحطة» للطيب مهدي (١٩٨٩). ويرافقها كتيّب من ٧٢ صفحة بالعربية والإنجليزية.",
+      "access_label_en": "View DVD and booklet details",
+      "access_label_ar": "تفاصيل الأقراص والكتيّب",
+      "source": "https://www.arsenal-berlin.de/en/campus/publications/dvds/sudanese-film-group/",
+      "access_type": "external_article",
+      "rights_note": "External record only. No files hosted.",
+      "verified_on": "2026-12-13",
+      "source_label_en": "View DVD and booklet details",
+      "source_label_ar": "تفاصيل الأقراص والكتيّب"
+    },
+    {
+      "title": "Sudan Art Archive",
+      "title_ar": "أرشيف الفن السوداني",
+      "author": "Sudan Art Archive",
+      "author_ar": "أرشيف الفن السوداني",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "desc": "Explore Sudanese art through the people who made it and the institutions that supported it. The digital archive documents artists, works and institutions active between 1975 and 2025.",
+      "desc_ar": "يوثّق الأرشيف الرقمي خمسين عاماً من النشاط الفني السوداني بين ١٩٧٥ و٢٠٢٥، ويجمع معلومات عن الفنانين وأعمالهم والمؤسسات التي أسهمت في الحياة الفنية.",
+      "access_label_en": "Visit the art archive",
+      "access_label_ar": "زيارة أرشيف الفن",
+      "source": "https://sudanartarchive.com/about/",
+      "access_type": "external_article",
+      "rights_note": "External record only. No files hosted.",
+      "verified_on": "2026-12-13",
+      "source_label_en": "Visit the art archive",
+      "source_label_ar": "زيارة أرشيف الفن"
+    },
+    {
       "title": "Co-Creating Reform Roadmap to Enable Scaling Irrigation Innovation in Nigeria: A Workshop Synthesis",
       "title_ar": "خارطة طريق لتوسيع الابتكار في الري في نيجيريا",
       "author": "IWMI",
