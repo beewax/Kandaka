@@ -4,8 +4,8 @@ author: "كنداكة"
 category: "Development"
 description: "كيف يمكن للتكليفات العامة والتدريب المدفوع والإنتاج المحلي أن تدعم الرسوم المتحركة للتعليم والتلفزيون والسينما في السودان."
 tags: ["Sudan", "animation", "culture", "education", "development"]
-draft: true
-date: "2026-12-01T17:40:00Z"
+draft: false
+date: "2026-12-13T16:00:13Z"
 cover:
   image: "/images/uploads/sudan-animation-studio-concept.png"
   alt: "رسم تخيلي لفنانين سودانيين يعملون على تصميم الشخصيات واللوحات القصصية في استوديو مستوحى من أم درمان"

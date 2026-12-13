@@ -4,8 +4,8 @@ author: "Kandaka"
 category: "Development"
 description: "How public commissions, paid training and local productions could support Sudanese animation for schools, television and film."
 tags: ["Sudan", "animation", "culture", "education", "development"]
-draft: true
-date: "2026-12-01T17:40:00Z"
+draft: false
+date: "2026-12-13T16:00:13Z"
 cover:
   image: "/images/uploads/sudan-animation-studio-concept.png"
   alt: "Concept illustration of Sudanese artists developing characters and storyboards in an Omdurman-inspired animation studio"
