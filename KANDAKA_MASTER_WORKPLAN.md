@@ -3050,3 +3050,13 @@ Arabic https://kandaka.com/ar/development/sudan-animation-industry/
 
 This completes the approved queue. Hotels with a View remains for owner review only.
 نُشر مقال «السودان على الشاشة» باللغتين وتحققنا من النصين والصور الثلاث والروابط. اكتملت قائمة النشر المعتمدة، وبقي مقال الفنادق ذات الإطلالة للمراجعة فقط.
+
+## Hotels with a View — editorial research
+
+Status: RESEARCH / English outline for owner review. Proposed framing: what a hotel or rest camp let guests see, and how riverfronts, ports and seasonal hill stations shaped hospitality. This is a separate follow-up to the published Historic Hotels article.
+
+- Khartoum: use the documented Grand Hotel frontage on the Blue Nile. Keep the 1906 street view in the proposed historical image pair. Seek a separately cleared later photo showing both the frontage and river or a documented guest vantage. The 1956 confluence photograph is geographic context.
+- Port Sudan: the 1949 Sudan Almanac (pp. 118–119) lists the railway-run Red Sea Hotel. The Marina (former Hilton/Coral) is a separate waterfront lead. Verify its exact photo location and guest vantage and establish any relationship between the properties from archival evidence before asserting one. https://humanities-collections.exeter.ac.uk/dame/files/original/932479bf1239fa14a41a13b4ffe4134c19094910.pdf#page=62 and https://lamha-sd.com/en/hotels/marina-hotel-port-sudan/
+- Hills and volcano: the same almanac records Erkowit as a seasonal railway rest camp. Sudan's UNESCO tentative-list submission documents the volcanic Deriba Caldera in Jebel Marra. The remembered hotel near the volcano remains unidentified. Require a named property, location and evidence of its view before treating it as a hotel case. https://whc.unesco.org/en/tentativelists/6519/
+
+Review images in historical and later pairs where evidence and rights permit. Confirm creator, permissions, date, location and viewpoint for each proposed photograph. No new images cleared in this research pass. No publication approval or date.
