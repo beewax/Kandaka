@@ -3060,3 +3060,7 @@ Status: RESEARCH / English outline for owner review. Proposed framing: what a ho
 - Hills and volcano: the same almanac records Erkowit as a seasonal railway rest camp. Sudan's UNESCO tentative-list submission documents the volcanic Deriba Caldera in Jebel Marra. The remembered hotel near the volcano remains unidentified. Require a named property, location and evidence of its view before treating it as a hotel case. https://whc.unesco.org/en/tentativelists/6519/
 
 Review images in historical and later pairs where evidence and rights permit. Confirm creator, permissions, date, location and viewpoint for each proposed photograph. No new images cleared in this research pass. No publication approval or date.
+
+### Hotels with a View — English draft for owner review
+
+[English review draft](docs/hotels-with-a-view-en-review.md) covers Khartoum, Port Sudan and Erkowit. Durham's Howie catalogue documents the December 1948 Red Sea Hotel reception and menu, and separate 1947 Erkowit hotel and Jebel el Sela prints. Durham's Acland catalogue documents the 1933 Erkowit rest-house verandah. Catalogue records inspected; original scans and publication terms pending. The 1949-postmarked Port Sudan postcard provides a facade lead; hotel sightline still open. No named hotel near Deriba was verified. Research: in progress; English draft: complete for review; review: awaiting owner; approved: no; published: no. Next: obtain archival previews and rights information, then present the proposed photograph pairs.
