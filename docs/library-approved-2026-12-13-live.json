@@ -1,0 +1,28 @@
+{
+  "release_commit": "a424aeaf3ed9261b452275397f4e8f1de3dab4a0",
+  "deploy_id": "6b1f3a14d613dda283e33e60",
+  "deploy_state": "ready",
+  "published_utc": "2026-12-14T00:37:50.404Z",
+  "published_america_chicago": "2026-12-13T18:37:50.404-06:00",
+  "verified_utc": "2026-12-14T00:39:45.508120+00:00",
+  "new_records": 2,
+  "catalog_records": 613,
+  "previous_records_preserved": 611,
+  "public_pdf_uploads": 0,
+  "live": {
+    "en": {
+      "http_status": 200,
+      "cards": 613,
+      "approved_titles_authors_full_summaries": true,
+      "two_original_links_once": true
+    },
+    "ar": {
+      "http_status": 200,
+      "cards": 613,
+      "approved_titles_authors_full_summaries": true,
+      "two_original_links_once": true,
+      "rtl": true
+    }
+  },
+  "article_files_changed": false
+}
