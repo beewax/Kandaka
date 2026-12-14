@@ -1,6 +1,60 @@
 {
   "books": [
     {
+      "title": "Uncertainty-Aware Groundwater Potential Mapping in Arid Basement Terrain Using AHP and Dirichlet-Based Monte Carlo Simulation: Evidence from the Sudanese Nubian Shield",
+      "title_ar": "رسم إمكانات المياه الجوفية مع احتساب عدم اليقين في الصخور القاعدية الجافة: دراسة من الدرع النوبي السوداني",
+      "author": "Mahmoud M. Kazem; Fadlelsaid A. Mohammed; Abazar M. A. Daoud; Tamás Buday",
+      "author_ar": "محمود م. كاظم؛ فضل السيد أ. محمد؛ أباذر م. أ. داود؛ تاماش بوداي",
+      "year": "2026",
+      "publication_date": "2026-04-09",
+      "doi": "10.3390/w18080901",
+      "citation": "Kazem, M. M.; Mohammed, F. A.; Daoud, A. M. A.; Buday, T. Water 2026,18(8),901. Published9April2026. https://doi.org/10.3390/w18080901",
+      "source": "https://www.mdpi.com/2073-4441/18/8/901",
+      "original_pdf_url": "https://mdpi-res.com/d_attachment/water/water-18-00901/article_deploy/water-18-00901.pdf",
+      "tags": [
+        "Water & Nile",
+        "Environment & Climate",
+        "Maps & Reference"
+      ],
+      "desc": "Wadi Arab study combines nine mapped factors, expert weighting and 500 uncertainty simulations. Validation against 61 wells gives moderate discrimination (AUC0.704). Useful for prioritizing field investigation, not guaranteeing yields or drinking-water safety. Selected methods, results and limitations reviewed. Coarse inputs, subjective weights and inconsistent well-test conditions limit interpretation; underlying institutional datasets have access restrictions. Published April2026, newly catalogued. CC BY4.0 original retained locally; no public mirror yet.",
+      "desc_ar": "تجمع دراسة وادي عرب تسع طبقات خرائطية وأوزان خبراء و٥٠٠ محاكاة لعدم اليقين. أعطت المقارنة مع ٦١ بئراً قدرة تمييز متوسطة، بمساحة تحت المنحنى ٠٫٧٠٤. تفيد في ترتيب الاستكشاف الميداني، ولا تضمن إنتاجية الآبار أو سلامة مياه الشرب. رُوجعت أقسام مختارة من المنهج والنتائج والحدود؛ وتقيّد التفسير دقة المدخلات والأوزان الذاتية واختلاف اختبارات الآبار. لبعض البيانات المؤسسية قيود وصول. نُشرت في أبريل ٢٠٢٦؛ حُفظ أصل مرخّص محلياً دون نشر نسخة عامة.",
+      "review_level": "Selected full-text methods, results, discussion limitations, conclusions, data statement and all11figure captions; first page visually inspected. No replication or underlying-data audit.",
+      "license": "CC BY 4.0 for published article; underlying institutional data separately restricted",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_note": "Individual original PDF contains CC BY4.0 and exact licence hyperlink; publisher rights page checked. Published map credits retained, including GRAS2018 source for Figure3 and derived map4. Data statement restricts underlying institutional geology/well datasets; no raw data extracted or relicensed. Unchanged local PDF only; no standalone figure licence asserted or public upload performed.",
+      "verified_on": "2026-12-13",
+      "pdf_stored": false,
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي"
+    },
+    {
+      "title": "Powering resilience: Solar irrigation helps refugees and host communities thrive in Sudan",
+      "title_ar": "تعزيز الصمود: الري بالطاقة الشمسية يدعم اللاجئين والمجتمعات المضيفة في السودان",
+      "author": "Antonia Vadala; UNHCR",
+      "author_ar": "أنطونيا فادالا؛ المفوضية السامية للأمم المتحدة لشؤون اللاجئين",
+      "year": "2026",
+      "publication_date": "2026-05-22",
+      "source": "https://www.unhcr.org/africa/news/stories/powering-resilience-solar-irrigation-helps-refugees-and-host-communities-thrive-sudan",
+      "citation": "Vadala, Antonia. UNHCR Africa,22May2026. Powering resilience: Solar irrigation helps refugees and host communities thrive in Sudan.",
+      "tags": [
+        "Agriculture",
+        "Energy",
+        "Water & Nile",
+        "Governance & Politics"
+      ],
+      "desc": "UNHCR account of Nile-fed solar irrigation and cooperative farming in White Nile State, reporting support for around10,000 refugees, displaced people and host-community members. Describes collective water/harvest decisions and daily pump maintenance. Full source story reviewed. Implementer reporting and participant testimony provide no independent yield, income, groundwater or cost-effectiveness evaluation. Useful operational example, not an impact estimate. Published May2026, newly catalogued; original link only, no photographs or PDF copied.",
+      "desc_ar": "عرض للمفوضية عن الري الشمسي من النيل والزراعة التعاونية بولاية النيل الأبيض، يذكر دعم نحو عشرة آلاف من اللاجئين والنازحين والمجتمعات المضيفة. يصف قرارات مشتركة للمياه والمحصول وصيانة يومية للمضخات. رُوجع الخبر كاملاً. تقرير الجهة المنفذة وشهادات المشاركين لا يقدمان تقييماً مستقلاً للإنتاجية أو الدخل أو المياه الجوفية أو جدوى التكلفة. مثال تشغيلي لا تقدير للأثر. نُشر في مايو ٢٠٢٦؛ رابط للأصل دون نسخ الصور أو إنشاء ملف PDF.",
+      "review_level": "Complete first-party story, including named author/date and participant accounts; no underlying programme evaluation reviewed.",
+      "license": "UNHCR terms restrict reproduction; no public-mirroring permission verified",
+      "rights_note": "UNHCR terms checked13December2026: personal/educational uses are limited and other reproduction requires written permission. No original PDF supplied by this story; no generated PDF substitute, photos, logo or text translation copied. Independent short English/Arabic catalog summaries with original link only.",
+      "verified_on": "2026-12-13",
+      "pdf_stored": false,
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي"
+    },
+    {
       "title": "Sudan Diagnostic Trade Integration Study — Update: Reducing Trade Costs to Increase Competitiveness and Resilience",
       "title_ar": "تحديث الدراسة التشخيصية للتكامل التجاري في السودان — خفض تكاليف التجارة لتعزيز القدرة التنافسية والصمود",
       "author": "World Bank Group",

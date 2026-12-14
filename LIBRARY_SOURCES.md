@@ -503,3 +503,10 @@ IFPRI Policy Note13 and World Bank PIDIA01647/P514272 published as source-linked
 - [UNEP Dinder assessment](https://wedocs.unep.org/items/3b1c9e0d-3da1-41f7-8622-9d1f7e347a9d) — 22 October 2026. Original PDF executive summary and methods reviewed. Qualitative risk assessment. Repository lists CC BY-NC-ND 3.0 IGO.
 
 Both bilingual records link to original sources. Catalogue commit: `5991ca738ace37182c8cf723f441e5fcf79123c1`.
+
+
+## 13 December 2026 — Two individually approved bilingual Library additions
+
+Owner explicitly approved both prepared entries for publication in Arabic and English. Added Wadi Arab groundwater uncertainty mapping (Kazem et al.,9April2026,DOI10.3390/w18080901) and Antonia Vadala/UNHCR White Nile solar-irrigation account (22May2026). Catalog611→613; all prior records preserved. Approved English/Arabic summaries unchanged. Both remain source-linked; zero public PDF uploads. Groundwater original retained locally only (31pages,2,824,740bytes,SHA256 b613166cca0b803945b790713a5a59d3d915284b1723cf67202747b1965efe4a). Underlying institutional data and individual maps not relicensed; UNHCR photo/content not mirrored. No new Cambridge check or correspondence; no presumed permission. No articles/editorial approvals/news/analytics/automations changed. Release via authenticated GitHub connector, no sandbox git push or dirty checkout changes. Inventory source-link rows added alongside catalog. Evidence docs/library-approved-2026-12-13.md. Production verification follows observed matching deploy.
+
+**العربية:** اعتمد المستخدم المصدرين وملخصيهما بالعربية والإنجليزية. أضيفا بروابط أصلية، فأصبح الفهرس٦١٣ مع حفظ كل السجلات السابقة. لم يُنشر PDF عام، وبقي أصل المياه الجوفية محفوظاً محلياً. لم تتغير المقالات أو الموافقات الأخرى.
