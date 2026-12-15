@@ -16,12 +16,9 @@ geography:
 language: ar
 status: Reporting
 cluster_id: 7846bead31ed
-corroboration_count: 2
+corroboration_count: 1
 draft: false
 author: صحيفة التغيير
-related_sources:
-- source: أخبار الأمم المتحدة
-  link: https://news.un.org/feed/view/ar/story/2026/12/1145840
 clabel: إنساني
 ---
 
