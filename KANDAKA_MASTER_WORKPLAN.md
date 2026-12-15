@@ -3078,3 +3078,8 @@ Owner explicitly approved both prepared entries for publication in Arabic and En
 Release a424aeaf3ed9261b452275397f4e8f1de3dab4a0; matching ready Netlify 6b1f3a14d613dda283e33e60; published13December2026 at18:37:50.404 America/Chicago(CST),14December00:37:50.404UTC. Independent production check00:39:45.508UTC: HTTP200 and613cards in both languages; exact approved titles, authors and full summaries; each original-source link once; Arabic RTL. Two new records, all611 prior records preserved. Zero public PDFs:31-page groundwater original remains local; UNHCR account source-linked only. No article/editorial/news/analytics/automation change. Explicit owner approval applied to these two entries only. Receipt docs/library-approved-2026-12-13-live.json.
 
 **العربية:** نُشر المصدران المعتمدان وملخصاهما وتحققنا من النصوص وروابط المصادر بالعربية والإنجليزية. الفهرس٦١٣ سجلاً؛ لا ملفات عامة جديدة ولا تغيير في المقالات.
+
+
+### Hotels with a View — illustrated review and scan enquiry
+
+Durham University Sudan Archive asked for previews, publication-quality scan quote, rights, credits and any third-party permissions for SAD.D60/1/116, SAD.D60/1/118, SAD.778/5/1–2 and SAD.D60/2/27–28, plus identification of any exterior/view in the Red Sea Hotel reception album. No charges authorized. Reply pending. The English review draft shows the 1906 Grand Hotel frontage beside a later façade image uploaded March 2023 (capture date unconfirmed) and adds a CC BY 3.0 Port Sudan harbour context photograph from 2008. Erkowit scans and permissions remain pending. Editorial review only.
