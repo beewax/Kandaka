@@ -3083,3 +3083,10 @@ Release a424aeaf3ed9261b452275397f4e8f1de3dab4a0; matching ready Netlify 6b1f3a1
 ### Hotels with a View — illustrated review and scan enquiry
 
 Durham University Sudan Archive asked for previews, publication-quality scan quote, rights, credits and any third-party permissions for SAD.D60/1/116, SAD.D60/1/118, SAD.778/5/1–2 and SAD.D60/2/27–28, plus identification of any exterior/view in the Red Sea Hotel reception album. No charges authorized. Reply pending. The English review draft shows the 1906 Grand Hotel frontage beside a later façade image uploaded March 2023 (capture date unconfirmed) and adds a CC BY 3.0 Port Sudan harbour context photograph from 2008. Erkowit scans and permissions remain pending. Editorial review only.
+
+## 2026-12-15 16:22:50 UTC — Codex — Hotels with a View verified live / نُشر مقال فنادق بإطلالة
+Owner approved immediate bilingual publication with the three available images. Supersedes prior hold. D:/Kandaka-builds/hotels-view-20261215 content/history/sudan-hotels-with-a-view.{en,ar}.md and static/images/uploads/port-sudan-harbour-2008.jpg. Arabic aligned to docs/hotels-with-a-view-en-review.md. Earlier local travel draft separate. Build and audit passed. Pushed f1486bfc65ff650613281a5ba284101cfcb9894c. Matching Netlify production 6b2168ea2ba5b0e2f4d46cee published 16:22:19.343 UTC. At 16:22:50 UTC both article texts matched production build. Both homepages and history listings linked the article. All three credited originals matched live bytes and appeared once per page. Port Sudan 2008 city view cover, Grand Hotel 1906 publication and later facade inline.
+https://kandaka.com/history/sudan-hotels-with-a-view/
+https://kandaka.com/ar/history/sudan-hotels-with-a-view/
+No Durham scans used. Future editor to use Durham form when available January 2027 if still needed, verify rights, caption and source before adding any images to both. No costs authorized. Local shared log and repo master updated separately.
+تحققنا من النصين والصور الثلاث في الموقع. لم تُستخدم صور أرشيف دُرَم. تُراجع الحقوق قبل إضافة أي صور لاحقاً.
