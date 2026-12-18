@@ -3110,3 +3110,8 @@ Published the owner-approved bilingual records for Seeing Beneath the Surface (K
 ## Approved Kordofan displacement and Sudan enterprise reports
 
 Added the approved English and Arabic summaries for IOM DTM Sudan Focused Flash Alert: Kordofan Region (9) and the IFPRI–UNDP report The Impact of Sudan’s Armed Conflict on Micro-, Small-, and Medium-sized Enterprises. Both link to their original publishers. Catalog 617 → 619. The joint report carries CC BY 4.0. Public archiving remains on hold because the cover photograph’s rights provenance could not be verified from the publisher copies reviewed.
+
+
+## Approved irrigation and Jebel Barkal field school entries
+
+Added the owner-approved English and Arabic summaries for the UNDP–Netherlands irrigation announcement of 16 December 2026 and Geoff Emberling’s Jebel Barkal field school report (Kelsey Museum Newsletter, Fall 2026, p. 6). Both link to their originals. Catalog 619 → 621. The irrigation entry describes planned work and projected output. The training entry reflects the complete one-page museum account.
