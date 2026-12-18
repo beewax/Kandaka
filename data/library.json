@@ -1,6 +1,46 @@
 {
   "books": [
     {
+      "title": "Sudan Crisis Response Plan 2027",
+      "title_ar": "خطة الاستجابة للأزمة في السودان لعام ٢٠٢٧",
+      "author": "International Organization for Migration",
+      "author_ar": "المنظمة الدولية للهجرة",
+      "year": "2026",
+      "citation": "Official plan last updated December 9, 2026.",
+      "source": "https://crisisresponse.iom.int/response/sudan-crisis-response-plan-2027",
+      "desc": "The International Organization for Migration’s 2027 Sudan plan requests US$154.4 million to reach 1,199,000 people. It pairs immediate shelter, water and sanitation, and protection services with longer-term work to repair services and housing in areas of return. It also describes how the Displacement Tracking Matrix will track population movements and needs, and how the Rapid Response Fund can support Sudanese organizations and Emergency Response Rooms. The plan gives readers a baseline against which to track later funding and delivery. Its figures are IOM’s funding request and intended reach. They do not establish how much funding was received, how many people were reached, or the scale of needs nationwide.",
+      "desc_ar": "تطلب المنظمة الدولية للهجرة في خطتها للسودان لعام ٢٠٢٧ تمويلاً قدره ١٥٤٫٤ مليون دولار أميركي للوصول إلى مليون و١٩٩ ألف شخص. وتجمع الخطة بين توفير المأوى والمياه والصرف الصحي وخدمات الحماية العاجلة، والعمل على إعادة تأهيل الخدمات والمساكن في مناطق العودة. كما توضّح كيف ستتابع مصفوفة تتبّع النزوح حركة السكان واحتياجاتهم، وكيف يمكن لصندوق الاستجابة السريعة دعم المنظمات السودانية وغرف الطوارئ. وتوفّر الخطة مرجعاً لمتابعة التمويل والتنفيذ لاحقاً. وتعبّر أرقامها عن التمويل المطلوب والفئات المستهدفة في خطة المنظمة، ولا تقيس التمويل الذي وصل فعلاً أو عدد المستفيدين أو حجم الاحتياجات على مستوى السودان.",
+      "tags": [
+        "Governance & Politics",
+        "Economy & Development"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original institutional source linked."
+    },
+    {
+      "title": "DTM Sudan — Natural Hazards Displacement Overview (2026)",
+      "title_ar": "مصفوفة تتبّع النزوح في السودان — نظرة عامة على النزوح بسبب الأخطار الطبيعية في ٢٠٢٦",
+      "author": "IOM Displacement Tracking Matrix Sudan",
+      "author_ar": "المنظمة الدولية للهجرة، مصفوفة تتبّع النزوح في السودان",
+      "year": "2026",
+      "citation": "December 2026. Coverage: January 1–November 30, 2026.",
+      "source": "https://dtm.iom.int/reports/dtm-sudan-natural-hazards-displacement-overview-2026",
+      "desc": "IOM’s Sudan monitoring team estimates that 36,641 people were displaced in 80 reported incidents across nine states from January through November 2026. Fires accounted for an estimated 26,926 displacements, heavy rain or floods for 7,235, and low rainfall or drought for 2,480. About 56 percent of those affected had already been displaced by conflict. The findings show how recurrent hazards can force families to move again and give emergency planners a reason to consider fire prevention alongside flood preparedness. The figures come from preliminary alerts for reported incidents of sudden displacement. Gradual moves linked to drought or deteriorating livelihoods are only partly captured, and the reporting period ends in November.",
+      "desc_ar": "يقدّر فريق مصفوفة تتبّع النزوح في السودان أن ٣٦٬٦٤١ شخصاً نزحوا إثر ٨٠ حادثة مُبلّغ عنها في تسع ولايات بين يناير ونوفمبر ٢٠٢٦. وتسبّبت الحرائق في نزوح نحو ٢٦٬٩٢٦ شخصاً، والأمطار الغزيرة أو الفيضانات في نزوح ٧٬٢٣٥، وشحّ الأمطار أو الجفاف في نزوح ٢٬٤٨٠. وكان نحو ٥٦٪ من المتضررين قد نزحوا من قبل بسبب النزاع. وتبيّن النتائج كيف تدفع الأخطار المتكررة الأسر إلى النزوح مرة أخرى، وتبرز أهمية الوقاية من الحرائق إلى جانب التأهّب للفيضانات. وتستند الأرقام إلى تقديرات أولية في بلاغات عن حوادث نزوح مفاجئ. ويغطي الرصد التنقّل التدريجي المرتبط بالجفاف أو بتدهور سبل العيش جزئياً، وتنتهي فترة التقرير في نوفمبر.",
+      "tags": [
+        "Governance & Politics",
+        "Economy & Development"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original institutional source linked."
+    },
+    {
       "title": "Sudan Multi-Sector Needs Assessment (MSNA) 2026",
       "title_ar": "التقييم متعدد القطاعات للاحتياجات في السودان لعام ٢٠٢٦",
       "author": "IOM Displacement Tracking Matrix",
