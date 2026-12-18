@@ -552,3 +552,9 @@ Added the approved English and Arabic summaries for the UNESCO Transitional Educ
 ## Approved IOM needs assessment and Federal Register notice
 
 Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Assessment (MSNA) 2026 and U.S. Federal Register document 2026-25758. Both link to their original institutional pages. Catalog 623 → 625. The Federal Register summary attributes its effective date to the published notice.
+
+## Friday research brief and library acquisition / قاعدة موجز الجمعة وإضافة المصادر
+
+For each Friday Kandaka research brief, add authoritative, materially useful and nonduplicate sources directly to the bilingual library catalogue in beewax/Kandaka. Include original links, citations, Arabic and English summaries, evidence limitations, and rights status. Verify the normal deployment and public library pages when accessible. Keep unverified claims, preliminary announcements and inaccessible reports as leads. Track research and source changes in this ledger. This authorization covers library entries and their related ledger only. Editorial articles and drafts require separate authorization. Link to originals by default.
+
+- [Siddig et al., Sudan rainfall variability](https://doi.org/10.1016/j.cliser.2026.100707) — December 2026 issue; publisher abstract and university record reviewed. Added as a bilingual source-linked record. The UNDP–IFPRI enterprise survey was already in the catalogue. DRIVE remains a project to track for implementation evidence.
