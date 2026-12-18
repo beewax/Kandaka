@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:50:01.602622+00:00",
+  "updated": "2026-12-18T04:48:01.769050+00:00",
   "sources": [
     {
       "id": "dabanga-en",
@@ -89,15 +89,15 @@
       "id": "alaraby-ar",
       "language": "ar",
       "status": "ok",
-      "items": 165,
-      "accepted": 0
+      "items": 158,
+      "accepted": 2
     },
     {
       "id": "un-news-ar",
       "language": "ar",
-      "status": "ok",
-      "items": 30,
-      "accepted": 6
+      "status": "invalid_feed",
+      "items": 0,
+      "accepted": 0
     },
     {
       "id": "altaghyeer-en",
@@ -111,7 +111,7 @@
       "language": "ar",
       "status": "ok",
       "items": 24,
-      "accepted": 20
+      "accepted": 18
     },
     {
       "id": "ayin-ar",
