@@ -542,3 +542,8 @@ Added the approved English and Arabic summaries for IOM DTM Sudan Focused Flash 
 ## Approved irrigation and Jebel Barkal field school entries
 
 Added the owner-approved English and Arabic summaries for the UNDP–Netherlands irrigation announcement of 16 December 2026 and Geoff Emberling’s Jebel Barkal field school report (Kelsey Museum Newsletter, Fall 2026, p. 6). Both link to their originals. Catalog 619 → 621. The irrigation entry describes planned work and projected output. The training entry reflects the complete one-page museum account.
+
+
+## Approved UNESCO education review and UNICEF Blue Nile update
+
+Added the approved English and Arabic summaries for the UNESCO Transitional Education Plan review (11 December 2026, updated 15 December) and the UNICEF Blue Nile operational update (14 December 2026). Both link to their original institutional pages. Catalog 621 → 623. UNESCO figures are reported programme figures. The UNICEF nutrition percentage describes the children screened at reception sites in November.
