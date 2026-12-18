@@ -1,6 +1,46 @@
 {
   "books": [
     {
+      "title": "Hunger Hotspots — FAO–WFP Early Warnings on Acute Food Insecurity, December 2026 to May 2027 Outlook",
+      "title_ar": "بؤر الجوع — الإنذار المبكر بشأن انعدام الأمن الغذائي الحاد، توقعات ديسمبر ٢٠٢٦ إلى مايو ٢٠٢٧",
+      "author": "FAO and WFP",
+      "author_ar": "منظمة الأغذية والزراعة للأمم المتحدة وبرنامج الأغذية العالمي",
+      "year": "2026",
+      "publication_date": "2026-11-27",
+      "source": "https://www.wfp.org/publications/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity",
+      "desc": "FAO and WFP rank Sudan among the places of highest concern in their December 2026–May 2027 outlook. The Sudan section draws on food security classifications, market and harvest evidence, and reporting on displacement and humanitarian access. It describes how fighting and restrictions on movement undermine access to food, while cereal shortfalls and high prices add pressure on households. The overview projects a risk of famine through January 2027 in parts of North Darfur and South Kordofan. The agencies call for urgent food and nutrition assistance and timely support for farming and livestock to keep households from losing productive assets during the dry season. The famine warning describes a risk under specified conditions and reflects the evidence available when the report was prepared.",
+      "desc_ar": "تضع منظمة الأغذية والزراعة وبرنامج الأغذية العالمي السودان ضمن المناطق الأشد إثارة للقلق في توقعاتهما للفترة من ديسمبر ٢٠٢٦ إلى مايو ٢٠٢٧. ويستند قسم السودان إلى تصنيفات الأمن الغذائي وبيانات الأسواق والحصاد وتقارير النزوح والوصول الإنساني. ويوضح كيف يحدّ القتال والقيود على الحركة من الوصول إلى الغذاء، فيما يزيد نقص إنتاج الحبوب وارتفاع الأسعار الضغوط على الأسر. وتشير الخلاصة إلى خطر المجاعة حتى يناير ٢٠٢٧ في أجزاء من شمال دارفور وجنوب كردفان. وتدعو الوكالتان إلى تقديم مساعدات غذائية وتغذوية عاجلة ودعم الزراعة والثروة الحيوانية في الوقت المناسب للحدّ من فقدان الأسر أصولها الإنتاجية خلال موسم الجفاف. ويعبّر التحذير عن خطر في ظل ظروف محددة، استناداً إلى الأدلة المتاحة وقت إعداد التقرير.",
+      "tags": [
+        "Food",
+        "Humanitarian"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Publisher link. The report’s CC BY 4.0 licence excludes FAO photos and third-party material."
+    },
+    {
+      "title": "Notice of OFAC Sanctions Actions — Azza Air Transport delisting",
+      "title_ar": "إشعار بإجراءات مكتب مراقبة الأصول الأجنبية — شطب شركة عزة للنقل الجوي من قائمة العقوبات",
+      "author": "U.S. Department of the Treasury, Office of Foreign Assets Control",
+      "author_ar": "وزارة الخزانة الأميركية، مكتب مراقبة الأصول الأجنبية",
+      "year": "2026",
+      "publication_date": "2026-12-15",
+      "citation": "Federal Register, 91 FR 82911–82914, document 2026-25450.",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25450.htm",
+      "desc": "In this multi-country notice, the U.S. Treasury’s Office of Foreign Assets Control records its December 7, 2026 decision to unblock property and interests in property subject to U.S. jurisdiction for listed persons and entities and remove them from the Specially Designated Nationals and Blocked Persons List. The entries in section A include Khartoum-based Azza Air Transport Company Ltd., listed under the Darfur sanctions program. The notice documents the action for the named company. It provides no company-specific explanation for the decision or assessment of the airline’s operations.",
+      "desc_ar": "يوثّق مكتب مراقبة الأصول الأجنبية بوزارة الخزانة الأميركية في هذا الإشعار، الذي يتناول عدة دول، قراره الصادر في ٧ ديسمبر ٢٠٢٦ برفع الحظر عن الممتلكات والحقوق فيها الخاضعة للولاية الأميركية للأشخاص والكيانات المذكورة، وشطبهم من قائمة الأشخاص المحددين خصيصاً والأشخاص المحظورين. وتشمل الأسماء الواردة في القسم «أ» شركة عزة للنقل الجوي المحدودة، ومقرها الخرطوم، التي كانت مدرجة ضمن برنامج العقوبات المتعلق بدارفور. ويوثّق الإشعار الإجراء الخاص بالشركة، ولا يورد أسباب القرار بشأنها أو يقيّم نشاطها التشغيلي.",
+      "tags": [
+        "Governance & Politics"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Official U.S. government notice linked."
+    },
+    {
       "title": "Sudan Crisis Response Plan 2027",
       "title_ar": "خطة الاستجابة للأزمة في السودان لعام ٢٠٢٧",
       "author": "International Organization for Migration",
