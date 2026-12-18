@@ -3095,3 +3095,8 @@ No Durham scans used. Future editor to use Durham form when available January 20
 ## 17 December 2026 — Two bilingual Library sources and Cambridge rights update
 
 Owner approved the leads for addition. Added the Jebel Barkal project’s 15 December announcement of the Napata article and FEWS NET’s 2 December special report, with original links and English and Arabic summaries. 613 → 615 records. The magazine full text and redistribution rights remain to be checked. The emailed Akwetey chapter remains a lead because the 11-page email listing and the related 2016 12-page record have not been reconciled. Cambridge’s 24 November reply on Pluriversal Pasts requests seven figure credits through Rights & Permissions. Publisher link retained pending clearance. No PDF mirrored or new correspondence submitted.
+
+
+## Napata access and Cambridge permissions follow-up
+
+The publisher lists Egyptian Archaeology 69 as a members’ issue. The Napata announcement entry now identifies that access limit and the related open PNAS study already cataloged at DOI 10.1073/pnas.2529986123. Magazine full text and PDF redistribution rights remain unverified. All seven Pluriversal Pasts figure credits were checked against Cambridge Core and sent in reply to permissions ticket 3792893. Figure clearance remains pending. Both entries retain their source links.
