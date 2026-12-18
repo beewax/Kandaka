@@ -1,6 +1,46 @@
 {
   "books": [
     {
+      "title": "Seeing Beneath the Surface: Remote Sensing at Jebel Barkal",
+      "title_ar": "ما تحت السطح: الاستشعار عن بُعد في جبل البركل",
+      "author": "Geoff Emberling, Mohamed A. Mohamed-Ali, Sami Elamin, Jan Peeters, Kate Rose and Pawel Wolf",
+      "author_ar": "جيف إمبرلينغ، محمد أ. محمد علي، سامي الأمين، يان بيترز، كيت روز، وبافل فولف",
+      "year": "2026",
+      "source": "https://lsa.umich.edu/content/dam/kelsey-assets/kelsey-publications/newsletters/jebel-barkal-articles/KMN-fall-2026_digital_jb_remote-sensing.pdf",
+      "desc": "The team combines laser mapping, drone photography, thermal and satellite imagery, and magnetic survey to investigate the layout of ancient Napata and its cemetery. A Sudanese team surveyed about 16.5 hectares by magnetometry. The authors identify patterns that may represent walls, ditches and other features, and explain where field checks are needed to establish what those patterns represent.",
+      "desc_ar": "يجمع الفريق بين المسح بالليزر والتصوير بالطائرات المسيّرة والصور الحرارية والفضائية والقياسات المغناطيسية لدراسة تخطيط نبتة القديمة ومقبرتها. ومسح فريق سوداني نحو ١٦٫٥ هكتاراً بالقياسات المغناطيسية. وقد تشير بعض الأنماط إلى جدران أو خنادق أو معالم أخرى، ويبيّن المؤلفون أين يلزم التحقق الميداني لتحديد طبيعتها.",
+      "tags": [
+        "Archaeology & Heritage",
+        "Kingdom of Kush"
+      ],
+      "citation": "Kelsey Museum of Archaeology Newsletter, Fall 2026, pp. 26–28.",
+      "access_type": "external_article",
+      "access_label_en": "Read original PDF",
+      "access_label_ar": "قراءة ملف PDF الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Publisher PDF includes credited imagery. Redistribution permission unverified."
+    },
+    {
+      "title": "Essential commodities prices, availability, and market actors’ perceptions: November 2026",
+      "title_ar": "أسعار السلع الأساسية وتوافرها وآراء المتعاملين في الأسواق: نوفمبر ٢٠٢٦",
+      "author": "Tarig Rakhy, Shima Mohamed, Hala Abushama and Gotada Suliman",
+      "author_ar": "طارق راخي، شيماء محمد، هالة أبو شامة، وغوتادا سليمان",
+      "year": "2026",
+      "source": "https://cgspace.cgiar.org/server/api/core/bitstreams/18c83cc7-1fa4-47af-95a3-0354068ebb4b/content",
+      "desc": "Prices for many staple foods and farm inputs rose in Sudan’s monitored markets in November, while fewer traders reported high availability of several staples. IFPRI surveyed 360 merchants. Of the 193 who commented on market conditions, 37 percent reported supply or logistics problems, versus 29 percent in October. The findings describe monitored markets and merchant responses.",
+      "desc_ar": "ارتفعت أسعار كثير من الأغذية الأساسية ومدخلات الزراعة في الأسواق السودانية التي شملها الرصد، بينما أبلغ عدد أقل من التجار عن توافر عدد من السلع الأساسية على نطاق واسع. وشمل المسح ٣٦٠ تاجراً. ومن بين ١٩٣ تاجراً علّقوا على ظروف السوق، أفاد ٣٧ بالمئة بوجود مشكلات في الإمداد أو الخدمات اللوجستية، مقابل ٢٩ بالمئة في أكتوبر. وتصف النتائج الأسواق المرصودة وإجابات التجار.",
+      "tags": [
+        "Economy & Development",
+        "Agriculture"
+      ],
+      "citation": "IFPRI Sudan Market Prices and Availability Report 22 (2026).",
+      "access_type": "external_article",
+      "access_label_en": "Read original PDF",
+      "access_label_ar": "قراءة ملف PDF الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original PDF reserves all rights."
+    },
+    {
       "title": "Beyond the Excavations: JBAP in Print and on Air",
       "title_ar": "ما وراء الحفريات: منشورات مشروع جبل البركل ومشاركاته الإعلامية",
       "author": "Jebel Barkal Archaeological Project",

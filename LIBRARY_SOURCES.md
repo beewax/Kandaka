@@ -527,3 +527,8 @@ Owner approved the leads for addition. Added the Jebel Barkal project’s 15 Dec
 ## Napata access and Cambridge permissions follow-up
 
 The publisher lists Egyptian Archaeology 69 as a members’ issue. The Napata announcement entry now identifies that access limit and the related open PNAS study already cataloged at DOI 10.1073/pnas.2529986123. Magazine full text and PDF redistribution rights remain unverified. All seven Pluriversal Pasts figure credits were checked against Cambridge Core and sent in reply to permissions ticket 3792893. Figure clearance remains pending. Both entries retain their source links.
+
+
+## Two approved Library additions
+
+Published the owner-approved bilingual records for Seeing Beneath the Surface (Kelsey Museum, Fall 2026, pp. 26–28) and IFPRI Sudan Market Prices and Availability Report 22 (November 2026 observations), with links to the publishers’ PDFs. Catalog 615 → 617. Review covered all three Kelsey article pages and selected IFPRI report sections. Both records link to the originals. The IFPRI report reserves all rights and redistribution permission for the Kelsey PDF remains unverified.
