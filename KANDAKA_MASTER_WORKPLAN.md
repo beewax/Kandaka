@@ -3105,3 +3105,8 @@ The publisher lists Egyptian Archaeology 69 as a members’ issue. The Napata an
 ## Two approved Library additions
 
 Published the owner-approved bilingual records for Seeing Beneath the Surface (Kelsey Museum, Fall 2026, pp. 26–28) and IFPRI Sudan Market Prices and Availability Report 22 (November 2026 observations), with links to the publishers’ PDFs. Catalog 615 → 617. Review covered all three Kelsey article pages and selected IFPRI report sections. Both records link to the originals. The IFPRI report reserves all rights and redistribution permission for the Kelsey PDF remains unverified.
+
+
+## Approved Kordofan displacement and Sudan enterprise reports
+
+Added the approved English and Arabic summaries for IOM DTM Sudan Focused Flash Alert: Kordofan Region (9) and the IFPRI–UNDP report The Impact of Sudan’s Armed Conflict on Micro-, Small-, and Medium-sized Enterprises. Both link to their original publishers. Catalog 617 → 619. The joint report carries CC BY 4.0. Public archiving remains on hold because the cover photograph’s rights provenance could not be verified from the publisher copies reviewed.

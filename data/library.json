@@ -1,6 +1,46 @@
 {
   "books": [
     {
+      "title": "DTM Sudan Focused Flash Alert: Kordofan Region (9)",
+      "title_ar": "تنبيه موجز من مصفوفة تتبّع النزوح في السودان حول إقليم كردفان، التحديث التاسع",
+      "author": "International Organization for Migration, Displacement Tracking Matrix",
+      "author_ar": "المنظمة الدولية للهجرة، مصفوفة تتبّع النزوح",
+      "year": "2026",
+      "publication_date": "2026-12-09",
+      "source": "https://dtm.iom.int/reports/dtm-sudan-focused-flash-alert-kordofan-region-9",
+      "desc": "IOM estimates that 439,791 people displaced from Kordofan during the reporting period were recorded in 17 Sudanese states. The destination table records about 40 percent in Khartoum State. The estimate tracks people displaced from Kordofan and recorded across Sudan. It describes that group separately from the population currently displaced inside Kordofan.",
+      "desc_ar": "تقدّر المنظمة الدولية للهجرة أنها رصدت ٤٣٩٬٧٩١ شخصاً نزحوا من كردفان خلال الفترة المشمولة بالتقرير، وتوزعوا على ١٧ ولاية سودانية. ويبيّن جدول الوجهات أن نحو ٤٠ بالمئة منهم رُصدوا في ولاية الخرطوم. يتتبّع التقدير النازحين من كردفان الذين رُصدوا في أنحاء السودان، وهي فئة تختلف عن إجمالي النازحين الموجودين داخل كردفان.",
+      "tags": [
+        "Governance & Politics"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original source linked. PDF redistribution terms unverified."
+    },
+    {
+      "title": "The Impact of Sudan’s Armed Conflict on Micro-, Small-, and Medium-sized Enterprises",
+      "title_ar": "أثر النزاع المسلح في السودان على المنشآت متناهية الصغر والصغيرة والمتوسطة",
+      "author": "IFPRI and UNDP",
+      "author_ar": "المعهد الدولي لبحوث السياسات الغذائية وبرنامج الأمم المتحدة الإنمائي",
+      "year": "2026",
+      "publication_date": "2026-11-30",
+      "source": "https://www.undp.org/sudan/publications/impact-sudans-armed-conflict-micro-small-and-medium-sized-enterprises",
+      "desc": "Based on telephone interviews across 13 Sudanese states in 2024, this joint report examines how armed conflict disrupted firms’ operations and employment and how businesses adapted. In the survey comparisons, permanent female employment fell most sharply in microenterprises. The report provides evidence for recovery discussions, with findings tied to the 2024 survey period.",
+      "desc_ar": "يستند التقرير المشترك إلى مقابلات هاتفية أُجريت في ١٣ ولاية سودانية عام ٢٠٢٤. ويبحث أثر النزاع في تشغيل المنشآت والعمالة وكيف تكيّفت الأعمال مع الاضطراب. وتُظهر مقارنات المسح أن العمالة النسائية الدائمة انخفضت بأكبر نسبة في المنشآت متناهية الصغر. وتفيد النتائج في مناقشة التعافي، مع مراعاة أنها تعكس فترة المسح في عام ٢٠٢٤.",
+      "tags": [
+        "Economy & Development"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "original_pdf_url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-12/sudan_msmes_report_0.pdf",
+      "license": "CC BY 4.0 publication notice",
+      "rights_note": "Public PDF mirroring on hold. The report carries CC BY 4.0, but the cover photograph has no verifiable separate credit or rights provenance in the publisher copies reviewed."
+    },
+    {
       "title": "Seeing Beneath the Surface: Remote Sensing at Jebel Barkal",
       "title_ar": "ما تحت السطح: الاستشعار عن بُعد في جبل البركل",
       "author": "Geoff Emberling, Mohamed A. Mohamed-Ali, Sami Elamin, Jan Peeters, Kate Rose and Pawel Wolf",
