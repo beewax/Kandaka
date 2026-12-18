@@ -3090,3 +3090,8 @@ https://kandaka.com/history/sudan-hotels-with-a-view/
 https://kandaka.com/ar/history/sudan-hotels-with-a-view/
 No Durham scans used. Future editor to use Durham form when available January 2027 if still needed, verify rights, caption and source before adding any images to both. No costs authorized. Local shared log and repo master updated separately.
 تحققنا من النصين والصور الثلاث في الموقع. لم تُستخدم صور أرشيف دُرَم. تُراجع الحقوق قبل إضافة أي صور لاحقاً.
+
+
+## 17 December 2026 — Two bilingual Library sources and Cambridge rights update
+
+Owner approved the leads for addition. Added the Jebel Barkal project’s 15 December announcement of the Napata article and FEWS NET’s 2 December special report, with original links and English and Arabic summaries. 613 → 615 records. The magazine full text and redistribution rights remain to be checked. The emailed Akwetey chapter remains a lead because the 11-page email listing and the related 2016 12-page record have not been reconciled. Cambridge’s 24 November reply on Pluriversal Pasts requests seven figure credits through Rights & Permissions. Publisher link retained pending clearance. No PDF mirrored or new correspondence submitted.

@@ -517,3 +517,8 @@ Owner explicitly approved both prepared entries for publication in Arabic and En
 Release a424aeaf3ed9261b452275397f4e8f1de3dab4a0; matching ready Netlify 6b1f3a14d613dda283e33e60; published13December2026 at18:37:50.404 America/Chicago(CST),14December00:37:50.404UTC. Independent production check00:39:45.508UTC: HTTP200 and613cards in both languages; exact approved titles, authors and full summaries; each original-source link once; Arabic RTL. Two new records, all611 prior records preserved. Zero public PDFs:31-page groundwater original remains local; UNHCR account source-linked only. No article/editorial/news/analytics/automation change. Explicit owner approval applied to these two entries only. Receipt docs/library-approved-2026-12-13-live.json.
 
 **العربية:** نُشر المصدران المعتمدان وملخصاهما وتحققنا من النصوص وروابط المصادر بالعربية والإنجليزية. الفهرس٦١٣ سجلاً؛ لا ملفات عامة جديدة ولا تغيير في المقالات.
+
+
+## 17 December 2026 — Two bilingual Library sources and Cambridge rights update
+
+Owner approved the leads for addition. Added the Jebel Barkal project’s 15 December announcement of the Napata article and FEWS NET’s 2 December special report, with original links and English and Arabic summaries. 613 → 615 records. The magazine full text and redistribution rights remain to be checked. The emailed Akwetey chapter remains a lead because the 11-page email listing and the related 2016 12-page record have not been reconciled. Cambridge’s 24 November reply on Pluriversal Pasts requests seven figure credits through Rights & Permissions. Publisher link retained pending clearance. No PDF mirrored or new correspondence submitted.
