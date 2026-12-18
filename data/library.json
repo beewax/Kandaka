@@ -1,6 +1,45 @@
 {
   "books": [
     {
+      "title": "Sudan Multi-Sector Needs Assessment (MSNA) 2026",
+      "title_ar": "التقييم متعدد القطاعات للاحتياجات في السودان لعام ٢٠٢٦",
+      "author": "IOM Displacement Tracking Matrix",
+      "author_ar": "المنظمة الدولية للهجرة، مصفوفة تتبّع النزوح",
+      "year": "2026",
+      "source": "https://dtm.iom.int/reports/sudan-multi-sector-needs-assessment-msna-2026",
+      "desc": "IOM and its partners surveyed 23,736 households across 185 localities in all 18 Sudanese states between July 23 and August 17, 2026. The assessment compares access to services and humanitarian needs among displaced, returning and non-displaced households. It provides evidence for the 2027 humanitarian response plan. Its findings reflect conditions during the survey period.",
+      "desc_ar": "أجرت المنظمة الدولية للهجرة وشركاؤها مقابلات مع ٢٣٬٧٣٦ أسرة في ١٨٥ محلية بجميع ولايات السودان الثماني عشرة بين ٢٣ يوليو و١٧ أغسطس ٢٠٢٦. ويقارن التقييم بين الأسر النازحة والعائدة وغير النازحة من حيث الوصول إلى الخدمات والاحتياجات الإنسانية. ويوفر بيانات لخطة الاستجابة الإنسانية لعام ٢٠٢٧، وتعكس نتائجه الظروف خلال فترة المسح.",
+      "tags": [
+        "Governance & Politics",
+        "Economy & Development"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original institutional source linked."
+    },
+    {
+      "title": "Termination of the Designation of Sudan for Temporary Protected Status",
+      "title_ar": "إنهاء تصنيف السودان ضمن نظام الحماية المؤقتة في الولايات المتحدة",
+      "author": "U.S. Department of Homeland Security",
+      "author_ar": "وزارة الأمن الداخلي الأمريكية",
+      "year": "2026",
+      "publication_date": "2026-12-17",
+      "citation": "Federal Register, document 2026-25758.",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25758.htm",
+      "desc": "The U.S. Department of Homeland Security announced that it was ending Sudan’s designation for Temporary Protected Status. The December 17 notice states an effective time of 11:59 p.m. local time on February 16, 2027. It records the department’s reasons and describes the transition period, including the extension of certain employment authorization documents. Readers can consult the official notice for the precise terms.",
+      "desc_ar": "أعلنت وزارة الأمن الداخلي الأمريكية إنهاء تصنيف السودان ضمن نظام الحماية المؤقتة. ويحدد إشعار ١٧ ديسمبر موعد السريان عند الساعة ١١:٥٩ مساءً بالتوقيت المحلي يوم ١٦ فبراير ٢٠٢٧. ويعرض الإشعار أسباب القرار والفترة الانتقالية، بما في ذلك تمديد صلاحية بعض وثائق الإذن بالعمل. وترد الشروط التفصيلية في الإشعار الرسمي.",
+      "tags": [
+        "Governance & Politics"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original institutional source linked."
+    },
+    {
       "title": "Successful review in Cairo puts Sudan’s Transitional Education Plan on track for a decisive final year",
       "title_ar": "مراجعة خطة التعليم الانتقالية في السودان بالقاهرة تمهّد لعامها الأخير",
       "author": "UNESCO",

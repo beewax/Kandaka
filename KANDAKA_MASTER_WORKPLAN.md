@@ -3120,3 +3120,8 @@ Added the owner-approved English and Arabic summaries for the UNDP–Netherlands
 ## Approved UNESCO education review and UNICEF Blue Nile update
 
 Added the approved English and Arabic summaries for the UNESCO Transitional Education Plan review (11 December 2026, updated 15 December) and the UNICEF Blue Nile operational update (14 December 2026). Both link to their original institutional pages. Catalog 621 → 623. UNESCO figures are reported programme figures. The UNICEF nutrition percentage describes the children screened at reception sites in November.
+
+
+## Approved IOM needs assessment and Federal Register notice
+
+Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Assessment (MSNA) 2026 and U.S. Federal Register document 2026-25758. Both link to their original institutional pages. Catalog 623 → 625. The Federal Register summary attributes its effective date to the published notice.
