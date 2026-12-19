@@ -1,8 +1,33 @@
 {
-  "updated": "2026-12-19T04:38:55.951571+00:00",
+  "updated": "2026-12-19T16:49:28.928101+00:00",
   "window_days": 30,
   "en": {
     "balanced": [
+      {
+        "Title": "Sudan’s Drone Warfare Fuels Tensions with Ethiopia",
+        "Lang": "en",
+        "Date": "2026-12-19T06:05:17+00:00",
+        "Permalink": "https://sudanwarmonitor.com/p/sudans-drone-warfare-fuels-tensions-with-ethiopia",
+        "Params": {
+          "description": "Drone strikes across Darfur, Kordofan and eastern Sudan have left civilians and fighters dead, as attacks near the Ethiopian border raise fears of a wider regional conflict.",
+          "source": "Sudan War Monitor",
+          "source_id": "sudan-war-monitor",
+          "source_class": "analysis",
+          "link": "https://sudanwarmonitor.com/p/sudans-drone-warfare-fuels-tensions-with-ethiopia",
+          "status": "Analysis",
+          "geography": [
+            "Darfur",
+            "Kordofan"
+          ],
+          "image": "https://substackcdn.com/image/fetch/$s_!D_Ik!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe807f39c-9776-43ae-8f20-b543fa51d901_1536x775.jpeg",
+          "media_reuse_basis": "rss_metadata",
+          "related_sources": [],
+          "category": "War & Security",
+          "clabel": "الحرب والأمن",
+          "language": "en",
+          "media_attribution": "Sudan War Monitor"
+        }
+      },
       {
         "Title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
         "Lang": "en",
@@ -28,25 +53,25 @@
         }
       },
       {
-        "Title": "W. Darfur governor’s decrees spark debate over food security",
+        "Title": "Sudan renews rejection of Abyei’s inclusion in South Sudan polls",
         "Lang": "en",
-        "Date": "2026-12-18T10:30:42+00:00",
-        "Permalink": "https://www.radiotamazuj.org/en/news/article/w-darfur-governors-decrees-spark-debate-over-food-security",
+        "Date": "2026-12-18T19:57:50+00:00",
+        "Permalink": "https://www.radiotamazuj.org/en/news/article/sudan-renews-rejection-of-abyeis-inclusion-in-south-sudan-polls",
         "Params": {
-          "description": "A series of decrees issued by West Darfur Governor Tijani Al-Tahir Karshoum following his reappointment The post W. Darfur governor’s decrees spark debate over food security appeared first on Radio Tamazuj .",
+          "description": "Sudan has reiterated its rejection of South Sudan’s decision to include the disputed Abyei region The post Sudan renews rejection of Abyei’s inclusion in South Sudan polls appeared first on Radio Tamazuj .",
           "source": "Radio Tamazuj",
           "source_id": "tamazuj-en",
           "source_class": "regional_journalism",
-          "link": "https://www.radiotamazuj.org/en/news/article/w-darfur-governors-decrees-spark-debate-over-food-security",
+          "link": "https://www.radiotamazuj.org/en/news/article/sudan-renews-rejection-of-abyeis-inclusion-in-south-sudan-polls",
           "status": "Reporting",
           "geography": [
-            "Darfur"
+            "National"
           ],
           "image": "",
           "media_reuse_basis": "",
           "related_sources": [],
-          "category": "War & Security",
-          "clabel": "الحرب والأمن",
+          "category": "Sudan News",
+          "clabel": "أخبار السودان",
           "language": "en",
           "media_attribution": "Radio Tamazuj"
         }
@@ -172,30 +197,6 @@
         }
       },
       {
-        "Title": "Sudan renews rejection of Abyei’s inclusion in South Sudan polls",
-        "Lang": "en",
-        "Date": "2026-12-18T19:57:50+00:00",
-        "Permalink": "https://www.radiotamazuj.org/en/news/article/sudan-renews-rejection-of-abyeis-inclusion-in-south-sudan-polls",
-        "Params": {
-          "description": "Sudan has reiterated its rejection of South Sudan’s decision to include the disputed Abyei region The post Sudan renews rejection of Abyei’s inclusion in South Sudan polls appeared first on Radio Tamazuj .",
-          "source": "Radio Tamazuj",
-          "source_id": "tamazuj-en",
-          "source_class": "regional_journalism",
-          "link": "https://www.radiotamazuj.org/en/news/article/sudan-renews-rejection-of-abyeis-inclusion-in-south-sudan-polls",
-          "status": "Reporting",
-          "geography": [
-            "National"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "Sudan News",
-          "clabel": "أخبار السودان",
-          "language": "en",
-          "media_attribution": "Radio Tamazuj"
-        }
-      },
-      {
         "Title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
         "Lang": "en",
         "Date": "2026-12-14T12:00:00+00:00",
@@ -217,6 +218,30 @@
           "clabel": "إنساني",
           "language": "en",
           "media_attribution": "UN News"
+        }
+      },
+      {
+        "Title": "Fire destroys homes in Nuba Mountains Amdalo camp",
+        "Lang": "en",
+        "Date": "2026-12-18T12:20:14+00:00",
+        "Permalink": "https://www.radiotamazuj.org/en/news/article/fire-destroys-homes-in-nuba-mountains-amdalo-camp",
+        "Params": {
+          "description": "A fire broke out on Thursday in Block 25 of Old Amdalo Camp in Nuba The post Fire destroys homes in Nuba Mountains Amdalo camp appeared first on Radio Tamazuj .",
+          "source": "Radio Tamazuj",
+          "source_id": "tamazuj-en",
+          "source_class": "regional_journalism",
+          "link": "https://www.radiotamazuj.org/en/news/article/fire-destroys-homes-in-nuba-mountains-amdalo-camp",
+          "status": "Reporting",
+          "geography": [
+            "National"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "Sudan News",
+          "clabel": "أخبار السودان",
+          "language": "en",
+          "media_attribution": "Radio Tamazuj"
         }
       },
       {
@@ -436,30 +461,6 @@
         }
       },
       {
-        "Title": "Rebel advance in Blue Nile brings fighting closer to Damazin",
-        "Lang": "en",
-        "Date": "2026-11-21T11:36:34+00:00",
-        "Permalink": "https://sudanwarmonitor.com/p/rebel-advance-in-blue-nile-brings-fighting-closer-to-damazin",
-        "Params": {
-          "description": "RSF and Allies Overran Bau Locality Headquarters",
-          "source": "Sudan War Monitor",
-          "source_id": "sudan-war-monitor",
-          "source_class": "analysis",
-          "link": "https://sudanwarmonitor.com/p/rebel-advance-in-blue-nile-brings-fighting-closer-to-damazin",
-          "status": "Analysis",
-          "geography": [
-            "Blue Nile"
-          ],
-          "image": "https://substackcdn.com/image/fetch/$s_!CJOy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8149036-ef1f-4ca6-8d4d-f77f3a629e55_3598x3249.png",
-          "media_reuse_basis": "rss_metadata",
-          "related_sources": [],
-          "category": "War & Security",
-          "clabel": "الحرب والأمن",
-          "language": "en",
-          "media_attribution": "Sudan War Monitor"
-        }
-      },
-      {
         "Title": "Beyond checkpoints: How wartime Corridors Sustain Power and Governance in Wartime Sudan",
         "Lang": "en",
         "Date": "2026-11-25T17:24:07+00:00",
@@ -482,9 +483,58 @@
           "language": "en",
           "media_attribution": "Sudan Transparency and Policy Tracker"
         }
+      },
+      {
+        "Title": "Rebel advance in Blue Nile brings fighting closer to Damazin",
+        "Lang": "en",
+        "Date": "2026-11-21T11:36:34+00:00",
+        "Permalink": "https://sudanwarmonitor.com/p/rebel-advance-in-blue-nile-brings-fighting-closer-to-damazin",
+        "Params": {
+          "description": "RSF and Allies Overran Bau Locality Headquarters",
+          "source": "Sudan War Monitor",
+          "source_id": "sudan-war-monitor",
+          "source_class": "analysis",
+          "link": "https://sudanwarmonitor.com/p/rebel-advance-in-blue-nile-brings-fighting-closer-to-damazin",
+          "status": "Analysis",
+          "geography": [
+            "Blue Nile"
+          ],
+          "image": "https://substackcdn.com/image/fetch/$s_!CJOy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8149036-ef1f-4ca6-8d4d-f77f3a629e55_3598x3249.png",
+          "media_reuse_basis": "rss_metadata",
+          "related_sources": [],
+          "category": "War & Security",
+          "clabel": "الحرب والأمن",
+          "language": "en",
+          "media_attribution": "Sudan War Monitor"
+        }
       }
     ],
     "latest": [
+      {
+        "Title": "Sudan’s Drone Warfare Fuels Tensions with Ethiopia",
+        "Lang": "en",
+        "Date": "2026-12-19T06:05:17+00:00",
+        "Permalink": "https://sudanwarmonitor.com/p/sudans-drone-warfare-fuels-tensions-with-ethiopia",
+        "Params": {
+          "description": "Drone strikes across Darfur, Kordofan and eastern Sudan have left civilians and fighters dead, as attacks near the Ethiopian border raise fears of a wider regional conflict.",
+          "source": "Sudan War Monitor",
+          "source_id": "sudan-war-monitor",
+          "source_class": "analysis",
+          "link": "https://sudanwarmonitor.com/p/sudans-drone-warfare-fuels-tensions-with-ethiopia",
+          "status": "Analysis",
+          "geography": [
+            "Darfur",
+            "Kordofan"
+          ],
+          "image": "https://substackcdn.com/image/fetch/$s_!D_Ik!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe807f39c-9776-43ae-8f20-b543fa51d901_1536x775.jpeg",
+          "media_reuse_basis": "rss_metadata",
+          "related_sources": [],
+          "category": "War & Security",
+          "clabel": "الحرب والأمن",
+          "language": "en",
+          "media_attribution": "Sudan War Monitor"
+        }
+      },
       {
         "Title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
         "Lang": "en",
@@ -4064,18 +4114,47 @@
           "language": "en",
           "media_attribution": "Radio Tamazuj"
         }
+      }
+    ],
+    "publishers": 11
+  },
+  "ar": {
+    "balanced": [
+      {
+        "Title": "ما حقيقة التصريح المنسوب إلى الرئيس البوركيني بشأن «الدعم السريع»؟",
+        "Lang": "ar",
+        "Date": "2026-12-19T16:32:52+00:00",
+        "Permalink": "https://www.beamreports.com/2026/12/19/%d9%85%d8%a7-%d8%ad%d9%82%d9%8a%d9%82%d8%a9-%d8%a7%d9%84%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad-%d8%a7%d9%84%d9%85%d9%86%d8%b3%d9%88%d8%a8-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84",
+        "Params": {
+          "description": "ما حقيقة التصريح المنسوب إلى الرئيس البوركيني بشأن «الدعم السريع»؟ مفبرك تداولت عدة حسابات على «فيسبوك» تصريحًا منسوبًا إلى رئيس دولة بوركينا فاسو إبراهيم تراوري، جاء فيه أنّ بلاده تعتقد أن قوات الدعم السريع في السودان تخوض «حرب تحرير». وجاء نص الادعاء على النحو الآتي: «تراوري: نعتقد أن الدعم السريع يخوض حرب تحرير في السودان […] The post ما حقيقة التصريح المنسوب إلى الرئيس البوركيني بشأن «الدعم السريع»؟ first appeare",
+          "source": "بيم ريبورتس",
+          "source_id": "beam-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://www.beamreports.com/2026/12/19/%d9%85%d8%a7-%d8%ad%d9%82%d9%8a%d9%82%d8%a9-%d8%a7%d9%84%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad-%d8%a7%d9%84%d9%85%d9%86%d8%b3%d9%88%d8%a8-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84",
+          "status": "Reporting",
+          "geography": [
+            "National"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "War & Security",
+          "clabel": "الحرب والأمن",
+          "language": "ar",
+          "media_attribution": "بيم ريبورتس"
+        }
       },
       {
-        "Title": "Drone strikes kill 19, injure 22 in Blue Nile",
-        "Lang": "en",
-        "Date": "2026-11-25T14:13:41+00:00",
-        "Permalink": "https://www.radiotamazuj.org/en/news/article/drone-strikes-kill-19-injure-22-in-blue-nile",
+        "Title": "أطباء: (5) آلاف نازح من الكرمك في معسكرات النيل الأزرق",
+        "Lang": "ar",
+        "Date": "2026-12-19T12:21:34+00:00",
+        "Permalink": "https://sudantribune.net/article/322506",
         "Params": {
-          "description": "At least 19 people, including women and children, were killed and 22 others injured in The post Drone strikes kill 19, injure 22 in Blue Nile appeared first on Radio Tamazuj .",
-          "source": "Radio Tamazuj",
-          "source_id": "tamazuj-en",
-          "source_class": "regional_journalism",
-          "link": "https://www.radiotamazuj.org/en/news/article/drone-strikes-kill-19-injure-22-in-blue-nile",
+          "description": "الدمازين 19 ديسمبر 2026- كشفت شبكة أطباء السودان، السبت، عن وجود أكثر من 5 آلاف نازح من محلية الكرمك في ثلاث معسكرات بمدينتي الدمازين والروصيرص بإقليم النيل الأزرق، بينهم 210 نساء حوامل ونحو 1,240 من كبار السن، وسط مخاوف من تدهور الأوضاع الصحية والإنسانية. ويأتي النزوح من محلية الكرمك في ظل استمرار التحديات الأمنية والإنسانية التي تواجه مناطق إقليم النيل الأزرق، حيث يؤدي تدهور الأوضاع الأمنية إلى حركة نزوح نحو المناط",
+          "source": "Sudan Tribune Arabic",
+          "source_id": "sudan-tribune-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://sudantribune.net/article/322506",
           "status": "Reporting",
           "geography": [
             "Blue Nile"
@@ -4083,17 +4162,12 @@
           "image": "",
           "media_reuse_basis": "",
           "related_sources": [],
-          "category": "War & Security",
-          "clabel": "الحرب والأمن",
-          "language": "en",
-          "media_attribution": "Radio Tamazuj"
+          "category": "Humanitarian",
+          "clabel": "إنساني",
+          "language": "ar",
+          "media_attribution": "Sudan Tribune Arabic"
         }
-      }
-    ],
-    "publishers": 11
-  },
-  "ar": {
-    "balanced": [
+      },
       {
         "Title": "نزوح 225 شخصا من مدينة القضارف بشرق السودان",
         "Lang": "ar",
@@ -4119,49 +4193,25 @@
         }
       },
       {
-        "Title": "مفوضية اللاجئين: مليون سوداني لجأوا إلى تشاد و 90 ألفًا وصلوا خلال 2026",
+        "Title": "السودان.. رجل أفريقيا المريض!؟",
         "Lang": "ar",
-        "Date": "2026-12-18T21:30:14+00:00",
-        "Permalink": "https://www.altaghyeer.info/ar/2026/12/18/%d9%85%d9%81%d9%88%d8%b6%d9%8a%d8%a9-%d8%a7%d9%84%d9%84%d8%a7%d8%ac%d8%a6%d9%8a%d9%86-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%84%d8%ac%d8%a3%d9%88%d8%a7-%d8%a5%d9%84",
+        "Date": "2026-12-19T11:59:21+00:00",
+        "Permalink": "https://www.alaraby.co.uk/blogs/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%B1%D8%AC%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%B6",
         "Params": {
-          "description": "أعلنت المفوضية السامية للأمم المتحدة لشؤون اللاجئين، الجمعة، أن أكثر من 90 ألف شخص فرّوا من الحرب في السودان إلى تشاد المجاورة خلال عام 2026، غالبيتهم من النساء والفتيات. الخرطوم ــ التغيير وخلّف النزاع الدائر منذ 2023 بين الجيش السوداني وقوات الدعم السريع أكثر من 200 ألف قتيل، وفق العاملين في المجال الإنساني، وأجبر …",
-          "source": "التغيير",
-          "source_id": "altaghyeer-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://www.altaghyeer.info/ar/2026/12/18/%d9%85%d9%81%d9%88%d8%b6%d9%8a%d8%a9-%d8%a7%d9%84%d9%84%d8%a7%d8%ac%d8%a6%d9%8a%d9%86-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%84%d8%ac%d8%a3%d9%88%d8%a7-%d8%a5%d9%84",
-          "status": "Reporting",
-          "geography": [
-            "Khartoum"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "Humanitarian",
-          "clabel": "إنساني",
-          "language": "ar",
-          "media_attribution": "التغيير"
-        }
-      },
-      {
-        "Title": "أكثر من 90 ألف شخص فرّوا من السودان إلى تشاد في 2026",
-        "Lang": "ar",
-        "Date": "2026-12-18T20:01:15+00:00",
-        "Permalink": "https://www.alaraby.co.uk/society/%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-90-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D9%81%D8%B1%D9%91%D9%88%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A5%D9%84%D9%89-%D8%AA%D8%B4%D8%A7%D8%AF-%D9%81%D9%8A-2026",
-        "Params": {
-          "description": "فرّ أكثر من 90 ألف شخص من الحرب في السودان إلى تشاد المجاورة في عام 2026، غالبيتهم من النساء والفتيات، بحسب المفوضية السامية للأمم المتحدة لشؤون اللاجئين.",
+          "description": "كما كانت الدولة العثمانية في الماضي ميدانًا لتنافس القوى الكبرى، أصبح السودان اليوم ساحة تتقاطع فيها حسابات إقليمية ودولية تتجاوز مصالح المواطن البسيط.",
           "source": "العربي الجديد",
           "source_id": "alaraby-ar",
           "source_class": "regional_journalism",
-          "link": "https://www.alaraby.co.uk/society/%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-90-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D9%81%D8%B1%D9%91%D9%88%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A5%D9%84%D9%89-%D8%AA%D8%B4%D8%A7%D8%AF-%D9%81%D9%8A-2026",
+          "link": "https://www.alaraby.co.uk/blogs/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%B1%D8%AC%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%B6",
           "status": "Reporting",
           "geography": [
             "National"
           ],
-          "image": "https://www.alaraby.co.uk/sites/default/files/styles/meduim_16_9/public/2026-12/GettyImages-2263333947.jpg?h=e1275624&itok=BQ-2J-DQ",
-          "media_reuse_basis": "rss_metadata",
+          "image": "",
+          "media_reuse_basis": "",
           "related_sources": [],
-          "category": "War & Security",
-          "clabel": "الحرب والأمن",
+          "category": "Analysis",
+          "clabel": "تحليل",
           "language": "ar",
           "media_attribution": "العربي الجديد"
         }
@@ -4191,6 +4241,30 @@
         }
       },
       {
+        "Title": "الهلال السوداني يعود بنقطة ثمينة من القاهرة ويوقف انتصارات براميدز المصري",
+        "Lang": "ar",
+        "Date": "2026-12-18T18:57:09+00:00",
+        "Permalink": "https://www.altaghyeer.info/ar/2026/12/18/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%8a%d8%b9%d9%88%d8%af-%d8%a8%d9%86%d9%82%d8%b7%d8%a9-%d8%ab%d9%85%d9%8a%d9%86%d8%a9-%d9%85%d9%86-%d8%a7%d9%84",
+        "Params": {
+          "description": "أوقف الهلال السوداني سلسلة انتصارات بيراميدز، بعدما فرض عليه التعادل (1-1) مساء الجمعة، في الجولة الثالثة من دور المجموعات لدوري أبطال أفريقيا. القاهرة _ التغيير وتقدّم بيراميدز أولًا بهدف أحمد سامي في الدقيقة 12، قبل أن يدرك أحمد المختار التعادل للهلال في الدقيقة 30. ورفع التعادل رصيد بيراميدز إلى 7 نقاط في صدارة المجموعة …",
+          "source": "التغيير",
+          "source_id": "altaghyeer-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://www.altaghyeer.info/ar/2026/12/18/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%8a%d8%b9%d9%88%d8%af-%d8%a8%d9%86%d9%82%d8%b7%d8%a9-%d8%ab%d9%85%d9%8a%d9%86%d8%a9-%d9%85%d9%86-%d8%a7%d9%84",
+          "status": "Reporting",
+          "geography": [
+            "National"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "Sport",
+          "clabel": "رياضة",
+          "language": "ar",
+          "media_attribution": "التغيير"
+        }
+      },
+      {
         "Title": "تراجع مراعي وشح مياه.. أبقار دارفور تواجه النفوق",
         "Lang": "ar",
         "Date": "2026-12-17T16:44:32+00:00",
@@ -4212,31 +4286,6 @@
           "clabel": "زراعة",
           "language": "ar",
           "media_attribution": "عاين"
-        }
-      },
-      {
-        "Title": "مجموعة حقوقية: (51) شخصًا يقبعون في سجن ناءٍ بتهمة التعاون مع «الدعم السريع»",
-        "Lang": "ar",
-        "Date": "2026-12-18T16:03:41+00:00",
-        "Permalink": "https://sudantribune.net/article/322495",
-        "Params": {
-          "description": "النيل الأبيض 18 ديسمبر 2026 – قالت مجموعة محامو الطوارئ إن 51 شخصاً يقبعون في سجن الحوطية بولاية النيل الأبيض منذ نحو ثلاث سنوات، على خلفية اتهامات تتعلق بالتعاون مع قوات الدعم السريع، مشيرة إلى تعرضهم للتعذيب أثناء التحقيق وحرمانهم من ضمانات المحاكمة العادلة. وتأتي هذه الاتهامات في ظل تصاعد المخاوف الحقوقية بشأن الاعتقالات والمحاكمات المرتبطة باتهامات التعاون مع قوات الدعم السريع منذ اندلاع الحرب في السودان في أبريل",
-          "source": "Sudan Tribune Arabic",
-          "source_id": "sudan-tribune-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://sudantribune.net/article/322495",
-          "status": "Reporting",
-          "geography": [
-            "Kordofan",
-            "White Nile"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "War & Security",
-          "clabel": "الحرب والأمن",
-          "language": "ar",
-          "media_attribution": "Sudan Tribune Arabic"
         }
       },
       {
@@ -4336,65 +4385,40 @@
         }
       },
       {
-        "Title": "السودان يطلب من \"فيفا\" تأهلاً مباشراً إلى كأس العالم 2030",
+        "Title": "أجور متدنية وتعليم منسي.. كيف تهدد تداعيات الحرب مستقبل التعليم في السودان؟",
         "Lang": "ar",
-        "Date": "2026-12-18T19:59:57+00:00",
-        "Permalink": "https://www.alaraby.co.uk/sport/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%8A%D8%B7%D9%84%D8%A8-%D9%85%D9%86-%D9%81%D9%8A%D9%81%D8%A7-%D8%AA%D8%A3%D9%87%D9%84%D8%A7%D9%8B-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A7%D9%8B-%D8%A5%D9%84%D9%89-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-2030",
+        "Date": "2026-12-19T13:40:00+00:00",
+        "Permalink": "https://www.beamreports.com/2026/12/19/%d8%a3%d8%ac%d9%88%d8%b1-%d9%85%d8%aa%d8%af%d9%86%d9%8a%d8%a9-%d9%88%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d9%85%d9%86%d8%b3%d9%8a-%d9%83%d9%8a%d9%81-%d8%aa%d9%87%d8%af%d8%af-%d8%aa%d8%af%d8%a7%d8%b9%d9%8a",
         "Params": {
-          "description": "أعلن الاتحاد السوداني لكرة القدم تقديم طلبٍ رسمي إلى نظيره الاتحاد الدولي للعبة (فيفا)، لمنح منتخب صقور الجديان بطاقة التأهل المباشر إلى كأس العالم 2030.",
-          "source": "العربي الجديد",
-          "source_id": "alaraby-ar",
-          "source_class": "regional_journalism",
-          "link": "https://www.alaraby.co.uk/sport/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%8A%D8%B7%D9%84%D8%A8-%D9%85%D9%86-%D9%81%D9%8A%D9%81%D8%A7-%D8%AA%D8%A3%D9%87%D9%84%D8%A7%D9%8B-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A7%D9%8B-%D8%A5%D9%84%D9%89-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-2030",
-          "status": "Reporting",
-          "geography": [
-            "National"
-          ],
-          "image": "https://www.alaraby.co.uk/sites/default/files/styles/meduim_16_9/public/2026-12/%D8%B1%D8%A6%D9%8A%D8%B3%20%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%20%D9%85%D8%B9%20%D8%A5%D9%86%D9%81%D8%A7%D9%86%D8%AA%D9%8A%D9%86%D9%88.jpg?h=472cfb66&itok=Du414ERQ",
-          "media_reuse_basis": "rss_metadata",
-          "related_sources": [],
-          "category": "Sport",
-          "clabel": "رياضة",
-          "language": "ar",
-          "media_attribution": "العربي الجديد"
-        }
-      },
-      {
-        "Title": "الصحة العالمية تعلن إيصال أدوية إلى الفولة بغرب كردفان لأول مرة منذ عام",
-        "Lang": "ar",
-        "Date": "2026-12-17T17:55:07+00:00",
-        "Permalink": "https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d8%b5%d8%ad%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%a5%d9%8a%d8%b5%d8%a7%d9%84-%d8%a3%d8%af%d9%88%d9%8a%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84",
-        "Params": {
-          "description": "الفولة – أمبرو – النيل الأزرق 17 ديسمبر 2026 راديو دبنقا أعلنت منظمة الصحة العالمية،... The post الصحة العالمية تعلن إيصال أدوية إلى الفولة بغرب كردفان لأول مرة منذ عام appeared first on Dabanga Radio TV Online .",
-          "source": "راديو دبنقا",
-          "source_id": "dabanga-ar",
+          "description": "يوم الأربعاء، 9 سبتمبر 2026، اعتقلت قوة من الخلية الأمنية بمدينة الأبيّض، حاضرة ولاية شمال كردفان، معلم اللغة الإنجليزية والنقابي ومقرر لجنة المعلمين السودانيين، علي الزبير (52 عامًا)، من منزله بحي الصفا، وذلك عقب انخراطه في قضايا المعلمين ومطالباته المتكررة بحقوقهم، بما في ذلك صرف متأخرات الرواتب والمستحقات المالية وتحسين شروط الخدمة. وفي 22 نوفمبر […] The post أجور متدنية وتعليم منسي.. كيف تهدد تداعيات الحرب مستقبل",
+          "source": "بيم ريبورتس",
+          "source_id": "beam-ar",
           "source_class": "sudanese_journalism",
-          "link": "https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d8%b5%d8%ad%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%a5%d9%8a%d8%b5%d8%a7%d9%84-%d8%a3%d8%af%d9%88%d9%8a%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84",
+          "link": "https://www.beamreports.com/2026/12/19/%d8%a3%d8%ac%d9%88%d8%b1-%d9%85%d8%aa%d8%af%d9%86%d9%8a%d8%a9-%d9%88%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d9%85%d9%86%d8%b3%d9%8a-%d9%83%d9%8a%d9%81-%d8%aa%d9%87%d8%af%d8%af-%d8%aa%d8%af%d8%a7%d8%b9%d9%8a",
           "status": "Reporting",
           "geography": [
-            "Kordofan",
-            "Blue Nile"
+            "Kordofan"
           ],
           "image": "",
           "media_reuse_basis": "",
           "related_sources": [],
-          "category": "Health",
-          "clabel": "صحة",
+          "category": "Education",
+          "clabel": "تعليم",
           "language": "ar",
-          "media_attribution": "راديو دبنقا"
+          "media_attribution": "بيم ريبورتس"
         }
       },
       {
-        "Title": "تحت ذريعة تحديث البيانات.. كيف تستدرج حسابات تنتحل صفة بنك الخرطوم عملاءه عبر «تيك توك»؟",
+        "Title": "ثمانية أعوام على ثورة ديسمبر.. حصاد المكاسب ومآلات التحول في السودان",
         "Lang": "ar",
-        "Date": "2026-12-13T18:15:55+00:00",
-        "Permalink": "https://www.beamreports.com/2026/12/13/%d8%aa%d8%ad%d8%aa-%d8%b0%d8%b1%d9%8a%d8%b9%d8%a9-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d9%83%d9%8a%d9%81-%d8%aa%d8%b3%d8%aa%d8%af%d8%b1%d8%ac-%d8%ad%d8%b3",
+        "Date": "2026-12-19T06:00:53+00:00",
+        "Permalink": "https://sudantribune.net/article/322498",
         "Params": {
-          "description": "رصد «مرصد بيم» حسابات على منصة «تيك توك» تنتحل صفة بنك الخرطوم، وتدعو عملاءه إلى تحديث بياناتهم المصرفية، بدعوى ضمان استمرار استفادتهم من الخدمات المقدمة عبر تطبيق «بنكك». وتتبع هذه الحسابات أساليب متنوعة لاستدراج العملاء، تختلف عن تلك التي اتبعتها صفحات منتحلة لصفة البنك على منصة «فيسبوك» سبق أن رصدها المرصد. وتتبع الحسابات التي رصدها […] The post تحت ذريعة تحديث البيانات.. كيف تستدرج حسابات تنتحل صفة بنك الخرطوم عم",
-          "source": "بيم ريبورتس",
-          "source_id": "beam-ar",
+          "description": "الخرطوم 19 ديسمبر 2026- تطل اليوم الذكرى الثامنة لثورة ديسمبر السودانية، التي انطلقت شرارتها في ديسمبر من عام 2018 وتوجت بإسقاط نظام الرئيس عمر البشير في أبريل 2019، وسط ظروف استثنائية يمر بها السودان جراء الحرب المستمرة منذ أبريل 2023. وتمثل هذه الذكرى محطة مفصلية لاستعراض المسار التاريخي للحراك الشعبي، وتقييم التحولات السياسية والاقتصادية والاجتماعية التي شهدتها البلاد بين مرحلتي الانتقال المدني والتعثر والانقلاب ا",
+          "source": "Sudan Tribune Arabic",
+          "source_id": "sudan-tribune-ar",
           "source_class": "sudanese_journalism",
-          "link": "https://www.beamreports.com/2026/12/13/%d8%aa%d8%ad%d8%aa-%d8%b0%d8%b1%d9%8a%d8%b9%d8%a9-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d9%83%d9%8a%d9%81-%d8%aa%d8%b3%d8%aa%d8%af%d8%b1%d8%ac-%d8%ad%d8%b3",
+          "link": "https://sudantribune.net/article/322498",
           "status": "Reporting",
           "geography": [
             "Khartoum"
@@ -4405,7 +4429,7 @@
           "category": "Economy",
           "clabel": "اقتصاد",
           "language": "ar",
-          "media_attribution": "بيم ريبورتس"
+          "media_attribution": "Sudan Tribune Arabic"
         }
       },
       {
@@ -4434,16 +4458,16 @@
         }
       },
       {
-        "Title": "الهلال السوداني يعود بنقطة ثمينة من القاهرة ويوقف انتصارات براميدز المصري",
+        "Title": "ملفات سودانية | 19-12-2026",
         "Lang": "ar",
-        "Date": "2026-12-18T18:57:09+00:00",
-        "Permalink": "https://www.altaghyeer.info/ar/2026/12/18/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%8a%d8%b9%d9%88%d8%af-%d8%a8%d9%86%d9%82%d8%b7%d8%a9-%d8%ab%d9%85%d9%8a%d9%86%d8%a9-%d9%85%d9%86-%d8%a7%d9%84",
+        "Date": "2026-12-19T14:31:24+00:00",
+        "Permalink": "https://www.dabangasudan.org/ar/all-news/article/%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-19-12-2026",
         "Params": {
-          "description": "أوقف الهلال السوداني سلسلة انتصارات بيراميدز، بعدما فرض عليه التعادل (1-1) مساء الجمعة، في الجولة الثالثة من دور المجموعات لدوري أبطال أفريقيا. القاهرة _ التغيير وتقدّم بيراميدز أولًا بهدف أحمد سامي في الدقيقة 12، قبل أن يدرك أحمد المختار التعادل للهلال في الدقيقة 30. ورفع التعادل رصيد بيراميدز إلى 7 نقاط في صدارة المجموعة …",
-          "source": "التغيير",
-          "source_id": "altaghyeer-ar",
+          "description": "برنامج ملفات سودانية | السبت 19 ديسمبر2026 م في خطوة تعكس تصاعد الاهتمام الأمريكي بملف... The post ملفات سودانية | 19-12-2026 appeared first on Dabanga Radio TV Online .",
+          "source": "راديو دبنقا",
+          "source_id": "dabanga-ar",
           "source_class": "sudanese_journalism",
-          "link": "https://www.altaghyeer.info/ar/2026/12/18/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%8a%d8%b9%d9%88%d8%af-%d8%a8%d9%86%d9%82%d8%b7%d8%a9-%d8%ab%d9%85%d9%8a%d9%86%d8%a9-%d9%85%d9%86-%d8%a7%d9%84",
+          "link": "https://www.dabangasudan.org/ar/all-news/article/%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-19-12-2026",
           "status": "Reporting",
           "geography": [
             "National"
@@ -4451,8 +4475,56 @@
           "image": "",
           "media_reuse_basis": "",
           "related_sources": [],
-          "category": "Sport",
-          "clabel": "رياضة",
+          "category": "Sudan News",
+          "clabel": "أخبار السودان",
+          "language": "ar",
+          "media_attribution": "راديو دبنقا"
+        }
+      },
+      {
+        "Title": "السودان: حشود عسكرية استعداداً لمعارك فاصلة في النيل الأزرق",
+        "Lang": "ar",
+        "Date": "2026-12-19T13:21:38+00:00",
+        "Permalink": "https://www.alaraby.co.uk/politics/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%AD%D8%B4%D9%88%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D9%8B-%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D9%83-%D9%81%D8%A7%D8%B5%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82",
+        "Params": {
+          "description": "عزز الجيش السوداني حشوده العسكرية في إقليم النيل الأزرق جنوب شرقي السودان بالتوازي مع حشود مماثلة لقوات الدعم السريع وحليفتها الحركة الشعبية.",
+          "source": "العربي الجديد",
+          "source_id": "alaraby-ar",
+          "source_class": "regional_journalism",
+          "link": "https://www.alaraby.co.uk/politics/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%AD%D8%B4%D9%88%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D9%8B-%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D9%83-%D9%81%D8%A7%D8%B5%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82",
+          "status": "Reporting",
+          "geography": [
+            "Blue Nile"
+          ],
+          "image": "https://www.alaraby.co.uk/sites/default/files/styles/meduim_16_9/public/2309900532.jpeg?h=a5f2f23a&itok=Fbcz4fk4",
+          "media_reuse_basis": "rss_metadata",
+          "related_sources": [],
+          "category": "War & Security",
+          "clabel": "الحرب والأمن",
+          "language": "ar",
+          "media_attribution": "العربي الجديد"
+        }
+      },
+      {
+        "Title": "مفوضية اللاجئين: مليون سوداني لجأوا إلى تشاد و 90 ألفًا وصلوا خلال 2026",
+        "Lang": "ar",
+        "Date": "2026-12-18T21:30:14+00:00",
+        "Permalink": "https://www.altaghyeer.info/ar/2026/12/18/%d9%85%d9%81%d9%88%d8%b6%d9%8a%d8%a9-%d8%a7%d9%84%d9%84%d8%a7%d8%ac%d8%a6%d9%8a%d9%86-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%84%d8%ac%d8%a3%d9%88%d8%a7-%d8%a5%d9%84",
+        "Params": {
+          "description": "أعلنت المفوضية السامية للأمم المتحدة لشؤون اللاجئين، الجمعة، أن أكثر من 90 ألف شخص فرّوا من الحرب في السودان إلى تشاد المجاورة خلال عام 2026، غالبيتهم من النساء والفتيات. الخرطوم ــ التغيير وخلّف النزاع الدائر منذ 2023 بين الجيش السوداني وقوات الدعم السريع أكثر من 200 ألف قتيل، وفق العاملين في المجال الإنساني، وأجبر …",
+          "source": "التغيير",
+          "source_id": "altaghyeer-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://www.altaghyeer.info/ar/2026/12/18/%d9%85%d9%81%d9%88%d8%b6%d9%8a%d8%a9-%d8%a7%d9%84%d9%84%d8%a7%d8%ac%d8%a6%d9%8a%d9%86-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%84%d8%ac%d8%a3%d9%88%d8%a7-%d8%a5%d9%84",
+          "status": "Reporting",
+          "geography": [
+            "Khartoum"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "Humanitarian",
+          "clabel": "إنساني",
           "language": "ar",
           "media_attribution": "التغيير"
         }
@@ -4479,30 +4551,6 @@
           "clabel": "أخبار السودان",
           "language": "ar",
           "media_attribution": "راديو تمازج"
-        }
-      },
-      {
-        "Title": "الجيش السوداني يعلن صد هجوم لـ«الدعم السريع والشعبية» بالنيل الأزرق",
-        "Lang": "ar",
-        "Date": "2026-12-18T15:52:52+00:00",
-        "Permalink": "https://sudantribune.net/article/322493",
-        "Params": {
-          "description": "الدمازين، 18 ديسمبر 2026 – قال الجيش السوداني، الجمعة، إن قواته صدت هجوماً لتحالف الدعم السريع والحركة الشعبية شرقي إقليم النيل الأزرق أقصى جنوب شرق السودان. وطبقاً لبيان أصدرته الفرقة الرابعة مشاة بإقليم النيل الأزرق، فإن الجيش والقوات المساندة له تمكنت من صد هجوم شنته قوات الدعم السريع والحركة الشعبية – شمال على منطقة «ياردا» بالقطاع الشرقي للإقليم، وأعقب ذلك استعادة السيطرة على المنطقة. ويخوض الجيش السوداني وقوات ",
-          "source": "Sudan Tribune Arabic",
-          "source_id": "sudan-tribune-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://sudantribune.net/article/322493",
-          "status": "Reporting",
-          "geography": [
-            "Blue Nile"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "War & Security",
-          "clabel": "الحرب والأمن",
-          "language": "ar",
-          "media_attribution": "Sudan Tribune Arabic"
         }
       },
       {
@@ -4603,30 +4651,6 @@
         }
       },
       {
-        "Title": "ما حقيقة تشكيك وكالة «أسوشيتد برس» في هوية «حميدتي»؟",
-        "Lang": "ar",
-        "Date": "2026-12-14T13:50:04+00:00",
-        "Permalink": "https://www.beamreports.com/2026/12/14/%d9%85%d8%a7-%d8%ad%d9%82%d9%8a%d9%82%d8%a9-%d8%aa%d8%b4%d9%83%d9%8a%d9%83-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a3%d8%b3%d9%88%d8%b4%d9%8a%d8%aa%d8%af-%d8%a8%d8%b1%d8%b3-%d9%81%d9%8a-%d9%87",
-        "Params": {
-          "description": "ما حقيقة تشكيك وكالة «أسوشيتد برس» في هوية «حميدتي»؟ مضلل تداولت عدة حسابات على «فيسبوك» نص ادعاء منسوبٍ إلى وكالة «أسوشيتد برس»، يفيد بأنّ فريقًا صحفيًا تابعًا للوكالة خضع لإجراءات أمنيّة مشددة قبيل لقاء شخص قُدّم إليه على أنه قائد قوات الدعم السريع محمد حمدان دقلو (حميدتي). وشملت هذه الإجراءات، وفقًا للادعاء، تفتيش أفراد الفريق […] The post ما حقيقة تشكيك وكالة «أسوشيتد برس» في هوية «حميدتي»؟ first appeared on Beam",
-          "source": "بيم ريبورتس",
-          "source_id": "beam-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://www.beamreports.com/2026/12/14/%d9%85%d8%a7-%d8%ad%d9%82%d9%8a%d9%82%d8%a9-%d8%aa%d8%b4%d9%83%d9%8a%d9%83-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a3%d8%b3%d9%88%d8%b4%d9%8a%d8%aa%d8%af-%d8%a8%d8%b1%d8%b3-%d9%81%d9%8a-%d9%87",
-          "status": "Reporting",
-          "geography": [
-            "National"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "War & Security",
-          "clabel": "الحرب والأمن",
-          "language": "ar",
-          "media_attribution": "بيم ريبورتس"
-        }
-      },
-      {
         "Title": "تحليل: هل تقود التطورات في السودان إلى مواجهة عسكرية بين مصر وإثيوبيا؟",
         "Lang": "ar",
         "Date": "2026-12-12T07:36:51+00:00",
@@ -4676,6 +4700,342 @@
       }
     ],
     "latest": [
+      {
+        "Title": "ما حقيقة التصريح المنسوب إلى الرئيس البوركيني بشأن «الدعم السريع»؟",
+        "Lang": "ar",
+        "Date": "2026-12-19T16:32:52+00:00",
+        "Permalink": "https://www.beamreports.com/2026/12/19/%d9%85%d8%a7-%d8%ad%d9%82%d9%8a%d9%82%d8%a9-%d8%a7%d9%84%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad-%d8%a7%d9%84%d9%85%d9%86%d8%b3%d9%88%d8%a8-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84",
+        "Params": {
+          "description": "ما حقيقة التصريح المنسوب إلى الرئيس البوركيني بشأن «الدعم السريع»؟ مفبرك تداولت عدة حسابات على «فيسبوك» تصريحًا منسوبًا إلى رئيس دولة بوركينا فاسو إبراهيم تراوري، جاء فيه أنّ بلاده تعتقد أن قوات الدعم السريع في السودان تخوض «حرب تحرير». وجاء نص الادعاء على النحو الآتي: «تراوري: نعتقد أن الدعم السريع يخوض حرب تحرير في السودان […] The post ما حقيقة التصريح المنسوب إلى الرئيس البوركيني بشأن «الدعم السريع»؟ first appeare",
+          "source": "بيم ريبورتس",
+          "source_id": "beam-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://www.beamreports.com/2026/12/19/%d9%85%d8%a7-%d8%ad%d9%82%d9%8a%d9%82%d8%a9-%d8%a7%d9%84%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad-%d8%a7%d9%84%d9%85%d9%86%d8%b3%d9%88%d8%a8-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84",
+          "status": "Reporting",
+          "geography": [
+            "National"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "War & Security",
+          "clabel": "الحرب والأمن",
+          "language": "ar",
+          "media_attribution": "بيم ريبورتس"
+        }
+      },
+      {
+        "Title": "ملفات سودانية | 19-12-2026",
+        "Lang": "ar",
+        "Date": "2026-12-19T14:31:24+00:00",
+        "Permalink": "https://www.dabangasudan.org/ar/all-news/article/%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-19-12-2026",
+        "Params": {
+          "description": "برنامج ملفات سودانية | السبت 19 ديسمبر2026 م في خطوة تعكس تصاعد الاهتمام الأمريكي بملف... The post ملفات سودانية | 19-12-2026 appeared first on Dabanga Radio TV Online .",
+          "source": "راديو دبنقا",
+          "source_id": "dabanga-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://www.dabangasudan.org/ar/all-news/article/%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-19-12-2026",
+          "status": "Reporting",
+          "geography": [
+            "National"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "Sudan News",
+          "clabel": "أخبار السودان",
+          "language": "ar",
+          "media_attribution": "راديو دبنقا"
+        }
+      },
+      {
+        "Title": "أجور متدنية وتعليم منسي.. كيف تهدد تداعيات الحرب مستقبل التعليم في السودان؟",
+        "Lang": "ar",
+        "Date": "2026-12-19T13:40:00+00:00",
+        "Permalink": "https://www.beamreports.com/2026/12/19/%d8%a3%d8%ac%d9%88%d8%b1-%d9%85%d8%aa%d8%af%d9%86%d9%8a%d8%a9-%d9%88%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d9%85%d9%86%d8%b3%d9%8a-%d9%83%d9%8a%d9%81-%d8%aa%d9%87%d8%af%d8%af-%d8%aa%d8%af%d8%a7%d8%b9%d9%8a",
+        "Params": {
+          "description": "يوم الأربعاء، 9 سبتمبر 2026، اعتقلت قوة من الخلية الأمنية بمدينة الأبيّض، حاضرة ولاية شمال كردفان، معلم اللغة الإنجليزية والنقابي ومقرر لجنة المعلمين السودانيين، علي الزبير (52 عامًا)، من منزله بحي الصفا، وذلك عقب انخراطه في قضايا المعلمين ومطالباته المتكررة بحقوقهم، بما في ذلك صرف متأخرات الرواتب والمستحقات المالية وتحسين شروط الخدمة. وفي 22 نوفمبر […] The post أجور متدنية وتعليم منسي.. كيف تهدد تداعيات الحرب مستقبل",
+          "source": "بيم ريبورتس",
+          "source_id": "beam-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://www.beamreports.com/2026/12/19/%d8%a3%d8%ac%d9%88%d8%b1-%d9%85%d8%aa%d8%af%d9%86%d9%8a%d8%a9-%d9%88%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d9%85%d9%86%d8%b3%d9%8a-%d9%83%d9%8a%d9%81-%d8%aa%d9%87%d8%af%d8%af-%d8%aa%d8%af%d8%a7%d8%b9%d9%8a",
+          "status": "Reporting",
+          "geography": [
+            "Kordofan"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "Education",
+          "clabel": "تعليم",
+          "language": "ar",
+          "media_attribution": "بيم ريبورتس"
+        }
+      },
+      {
+        "Title": "السودان: حشود عسكرية استعداداً لمعارك فاصلة في النيل الأزرق",
+        "Lang": "ar",
+        "Date": "2026-12-19T13:21:38+00:00",
+        "Permalink": "https://www.alaraby.co.uk/politics/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%AD%D8%B4%D9%88%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D9%8B-%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D9%83-%D9%81%D8%A7%D8%B5%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82",
+        "Params": {
+          "description": "عزز الجيش السوداني حشوده العسكرية في إقليم النيل الأزرق جنوب شرقي السودان بالتوازي مع حشود مماثلة لقوات الدعم السريع وحليفتها الحركة الشعبية.",
+          "source": "العربي الجديد",
+          "source_id": "alaraby-ar",
+          "source_class": "regional_journalism",
+          "link": "https://www.alaraby.co.uk/politics/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%AD%D8%B4%D9%88%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D9%8B-%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D9%83-%D9%81%D8%A7%D8%B5%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82",
+          "status": "Reporting",
+          "geography": [
+            "Blue Nile"
+          ],
+          "image": "https://www.alaraby.co.uk/sites/default/files/styles/meduim_16_9/public/2309900532.jpeg?h=a5f2f23a&itok=Fbcz4fk4",
+          "media_reuse_basis": "rss_metadata",
+          "related_sources": [],
+          "category": "War & Security",
+          "clabel": "الحرب والأمن",
+          "language": "ar",
+          "media_attribution": "العربي الجديد"
+        }
+      },
+      {
+        "Title": "إطلاق «ميثاق تجديد العهد لثورة ديسمبر» وسط دعوات لإنهاء حرب السودان",
+        "Lang": "ar",
+        "Date": "2026-12-19T13:16:07+00:00",
+        "Permalink": "https://sudantribune.net/article/322508",
+        "Params": {
+          "description": "كمبالا 19 ديسمبر 2026- أعلنت شبكة النساء السودانيات وشخصيات سياسية ومدنية ونقابية، السبت، إطلاق «ميثاق تجديد العهد والوفاء لثورة ديسمبر»، بالتزامن مع الذكرى الثامنة للثورة، متعهدة بمواصلة العمل لتحقيق أهدافها، وفي مقدمتها إنهاء الحرب وإقامة حكم مدني ديمقراطي، ورفض عودة المؤتمر الوطني المحلول والحركة الإسلامية إلى السلطة. وتأتي الذكرى الثامنة للثورة التي اندلعت في 19 ديسمبر 2018 في ظل الحرب التي اندلعت بين الجيش السود",
+          "source": "Sudan Tribune Arabic",
+          "source_id": "sudan-tribune-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://sudantribune.net/article/322508",
+          "status": "Reporting",
+          "geography": [
+            "National"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "War & Security",
+          "clabel": "الحرب والأمن",
+          "language": "ar",
+          "media_attribution": "Sudan Tribune Arabic"
+        }
+      },
+      {
+        "Title": "\"كتاب الحب\".. أطفال في مناطق النزاع يوثقون حياتهم",
+        "Lang": "ar",
+        "Date": "2026-12-19T12:54:04+00:00",
+        "Permalink": "https://www.alaraby.co.uk/entertainment_media/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AD%D8%A8-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%81%D9%8A-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D9%86%D8%B2%D8%A7%D8%B9-%D9%8A%D9%88%D8%AB%D9%82%D9%88%D9%86-%D8%AD%D9%8A%D8%A7%D8%AA%D9%87%D9%85",
+        "Params": {
+          "description": "صوّر أطفال من غزة والسودان واليمن وأوكرانيا بأنفسهم، فيديو كليب لأغنية \"كتاب الحب\"، في مبادرة تتيح لهم توثيق تفاصيل حياتهم اليومية.",
+          "source": "العربي الجديد",
+          "source_id": "alaraby-ar",
+          "source_class": "regional_journalism",
+          "link": "https://www.alaraby.co.uk/entertainment_media/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AD%D8%A8-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%81%D9%8A-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D9%86%D8%B2%D8%A7%D8%B9-%D9%8A%D9%88%D8%AB%D9%82%D9%88%D9%86-%D8%AD%D9%8A%D8%A7%D8%AA%D9%87%D9%85",
+          "status": "Reporting",
+          "geography": [
+            "National"
+          ],
+          "image": "https://www.alaraby.co.uk/sites/default/files/styles/meduim_16_9/public/2026-12/Screenshot%202026-12-19%20152641.png?h=af17f8a8&itok=bGxg5YVQ",
+          "media_reuse_basis": "rss_metadata",
+          "related_sources": [],
+          "category": "Culture",
+          "clabel": "ثقافة",
+          "language": "ar",
+          "media_attribution": "العربي الجديد"
+        }
+      },
+      {
+        "Title": "الحرب والخراب بين “منظرَة الأفندية” ومنظور الطب النفسي..!",
+        "Lang": "ar",
+        "Date": "2026-12-19T12:48:48+00:00",
+        "Permalink": "https://www.altaghyeer.info/ar/2026/12/19/%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d9%88%d8%a7%d9%84%d8%ae%d8%b1%d8%a7%d8%a8-%d8%a8%d9%8a%d9%86-%d9%85%d9%86%d8%b8%d8%b1%d9%8e%d8%a9-%d8%a7%d9%84%d8%a3%d9%81%d9%86%d8%af%d9%8a%d8%a9-%d9%88%d9%85",
+        "Params": {
+          "description": "الحرب والخراب بين “منظرَة الأفندية” ومنظور الطب النفسي..! د. مرتضى الغالي بعض المتعلّمين تعليماً جيّداً (بحمد الله) من الاخوة الذين يكتبون في الميديا ويتحدثون في الشاشات بينهم أيضاً مَنْ يتنعمّون بعضوية (لجنة تهيئة حوار البرهان نبيل أديب الجاكومي عثمان ميرغني)..! هؤلاء السادة المتعلمون والذين يوصفون بالمثقفين قد يكون من العسير القول قولة واحدة بأن …",
+          "source": "التغيير",
+          "source_id": "altaghyeer-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://www.altaghyeer.info/ar/2026/12/19/%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d9%88%d8%a7%d9%84%d8%ae%d8%b1%d8%a7%d8%a8-%d8%a8%d9%8a%d9%86-%d9%85%d9%86%d8%b8%d8%b1%d9%8e%d8%a9-%d8%a7%d9%84%d8%a3%d9%81%d9%86%d8%af%d9%8a%d8%a9-%d9%88%d9%85",
+          "status": "Reporting",
+          "geography": [
+            "National"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "War & Security",
+          "clabel": "الحرب والأمن",
+          "language": "ar",
+          "media_attribution": "التغيير"
+        }
+      },
+      {
+        "Title": "ذكري وآمال: هل استوعبنا الدرس؟",
+        "Lang": "ar",
+        "Date": "2026-12-19T12:46:09+00:00",
+        "Permalink": "https://www.altaghyeer.info/ar/2026/12/19/%d8%b0%d9%83%d8%b1%d9%8a-%d9%88%d8%a2%d9%85%d8%a7%d9%84-%d9%87%d9%84-%d8%a7%d8%b3%d8%aa%d9%88%d8%b9%d8%a8%d9%86%d8%a7-%d8%a7%d9%84%d8%af%d8%b1%d8%b3%d8%9f",
+        "Params": {
+          "description": "ذكري وامال: هل استوعبنا الدرس؟ د. عبدالناصر علي الفكي باحث وأكاديمي ثماني سنوات مضت على ثورة ديسمبر المجيدة ٢٠١٩م، التي انتفضت فيها الجماهير السودانية ضد نظام القهر والتسلط والفقر. هبة من الريف والحضر الي المهاجر والمنافي، النساء والشباب والرجال، قوى الإنتاج والأحزاب والمهننيين والحركات الاجتماعية ولجان المقاومة القاعدية ، لتقدم نموذجاً فريداً في …",
+          "source": "التغيير",
+          "source_id": "altaghyeer-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://www.altaghyeer.info/ar/2026/12/19/%d8%b0%d9%83%d8%b1%d9%8a-%d9%88%d8%a2%d9%85%d8%a7%d9%84-%d9%87%d9%84-%d8%a7%d8%b3%d8%aa%d9%88%d8%b9%d8%a8%d9%86%d8%a7-%d8%a7%d9%84%d8%af%d8%b1%d8%b3%d8%9f",
+          "status": "Reporting",
+          "geography": [
+            "National"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "Sudan News",
+          "clabel": "أخبار السودان",
+          "language": "ar",
+          "media_attribution": "التغيير"
+        }
+      },
+      {
+        "Title": "انطلاق المؤتمر الأول لمنصة المجتمع المدني الديمقراطي في كمبالا وسط دعوات لهدنة إنسانية فورية",
+        "Lang": "ar",
+        "Date": "2026-12-19T12:37:48+00:00",
+        "Permalink": "https://www.altaghyeer.info/ar/2026/12/19/%d8%a7%d9%86%d8%b7%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d9%85%d8%a4%d8%aa%d9%85%d8%b1-%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d9%84%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d9%85%d8%ac%d8%aa%d9%85%d8%b9-%d8%a7%d9%84",
+        "Params": {
+          "description": "انطلقت في العاصمة الأوغندية كمبالا، السبت 19 ديسمبر، أعمال المؤتمر الأول لمنصة المجتمع المدني الديمقراطي السوداني، بمشاركة نحو مئة شخص، بينهم قيادات من المجتمع المدني وفاعلون في الشأن العام. كمبالا – فتح الرحمن حمودة وافتُتح المؤتمر بكلمة لمساعد محمد علي، عضو اللجنة التحضيرية للمنصة، رحّب فيها بالمشاركين بمناسبة الذكرى الثامنة لثورة ديسمبر، وقدّم نبذة …",
+          "source": "التغيير",
+          "source_id": "altaghyeer-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://www.altaghyeer.info/ar/2026/12/19/%d8%a7%d9%86%d8%b7%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d9%85%d8%a4%d8%aa%d9%85%d8%b1-%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d9%84%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d9%85%d8%ac%d8%aa%d9%85%d8%b9-%d8%a7%d9%84",
+          "status": "Reporting",
+          "geography": [
+            "National"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "Humanitarian",
+          "clabel": "إنساني",
+          "language": "ar",
+          "media_attribution": "التغيير"
+        }
+      },
+      {
+        "Title": "أطباء: (5) آلاف نازح من الكرمك في معسكرات النيل الأزرق",
+        "Lang": "ar",
+        "Date": "2026-12-19T12:21:34+00:00",
+        "Permalink": "https://sudantribune.net/article/322506",
+        "Params": {
+          "description": "الدمازين 19 ديسمبر 2026- كشفت شبكة أطباء السودان، السبت، عن وجود أكثر من 5 آلاف نازح من محلية الكرمك في ثلاث معسكرات بمدينتي الدمازين والروصيرص بإقليم النيل الأزرق، بينهم 210 نساء حوامل ونحو 1,240 من كبار السن، وسط مخاوف من تدهور الأوضاع الصحية والإنسانية. ويأتي النزوح من محلية الكرمك في ظل استمرار التحديات الأمنية والإنسانية التي تواجه مناطق إقليم النيل الأزرق، حيث يؤدي تدهور الأوضاع الأمنية إلى حركة نزوح نحو المناط",
+          "source": "Sudan Tribune Arabic",
+          "source_id": "sudan-tribune-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://sudantribune.net/article/322506",
+          "status": "Reporting",
+          "geography": [
+            "Blue Nile"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "Humanitarian",
+          "clabel": "إنساني",
+          "language": "ar",
+          "media_attribution": "Sudan Tribune Arabic"
+        }
+      },
+      {
+        "Title": "كلمة «التغيير» ديسمبر.. وعد يتجدد.. لا طغيان ولا دكتاتورية الثورة باقية",
+        "Lang": "ar",
+        "Date": "2026-12-19T12:20:01+00:00",
+        "Permalink": "https://www.altaghyeer.info/ar/2026/12/19/%d9%83%d9%84%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d8%ba%d9%8a%d9%8a%d8%b1-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-%d9%88%d8%b9%d8%af-%d9%8a%d8%aa%d8%ac%d8%af%d8%af-%d9%84%d8%a7-%d8%b7%d8%ba",
+        "Params": {
+          "description": "ديسمبر… وعد يتجدد لا طغيان ولا دكتاتورية الثورة باقية قبل ثماني سنوات وفي مثل هذا اليوم، اشتعلت شرارة ثورة ديسمبر المجيدة، الشرارة التي أضاءت طريق السودانيين، ورصت صفوفهم ووحدت هتافهم ” حرية، سلام وعدالة” وحددت طريقهم ورؤيتهم “مدنية خيار الشعب”، ملايين السودانيين الذين خرجوا في شوارع ثورة ديسمبر المجيدة كان إيمانهم ويقينهم أن …",
+          "source": "التغيير",
+          "source_id": "altaghyeer-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://www.altaghyeer.info/ar/2026/12/19/%d9%83%d9%84%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d8%ba%d9%8a%d9%8a%d8%b1-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-%d9%88%d8%b9%d8%af-%d9%8a%d8%aa%d8%ac%d8%af%d8%af-%d9%84%d8%a7-%d8%b7%d8%ba",
+          "status": "Reporting",
+          "geography": [
+            "National"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "Sudan News",
+          "clabel": "أخبار السودان",
+          "language": "ar",
+          "media_attribution": "التغيير"
+        }
+      },
+      {
+        "Title": "السودان.. رجل أفريقيا المريض!؟",
+        "Lang": "ar",
+        "Date": "2026-12-19T11:59:21+00:00",
+        "Permalink": "https://www.alaraby.co.uk/blogs/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%B1%D8%AC%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%B6",
+        "Params": {
+          "description": "كما كانت الدولة العثمانية في الماضي ميدانًا لتنافس القوى الكبرى، أصبح السودان اليوم ساحة تتقاطع فيها حسابات إقليمية ودولية تتجاوز مصالح المواطن البسيط.",
+          "source": "العربي الجديد",
+          "source_id": "alaraby-ar",
+          "source_class": "regional_journalism",
+          "link": "https://www.alaraby.co.uk/blogs/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%B1%D8%AC%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%B6",
+          "status": "Reporting",
+          "geography": [
+            "National"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "Analysis",
+          "clabel": "تحليل",
+          "language": "ar",
+          "media_attribution": "العربي الجديد"
+        }
+      },
+      {
+        "Title": "5آلاف نازح من الكرمك في معسكرات الدمازين والروصيرص في أوضاع إنسانية",
+        "Lang": "ar",
+        "Date": "2026-12-19T10:48:33+00:00",
+        "Permalink": "https://www.dabangasudan.org/ar/all-news/article/5%d8%a2%d9%84%d8%a7%d9%81-%d9%86%d8%a7%d8%b2%d8%ad-%d9%85%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%85%d9%83-%d9%81%d9%8a-%d9%85%d8%b9%d8%b3%d9%83%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d9%85%d8%a7%d8%b2%d9%8a",
+        "Params": {
+          "description": "الدمازين- 19 ديسمبر 2026-راديو دبنقاكشفت شبكة أطباء السودان عن وجود أكثر من 5 آلاف نازح... The post 5آلاف نازح من الكرمك في معسكرات الدمازين والروصيرص في أوضاع إنسانية appeared first on Dabanga Radio TV Online .",
+          "source": "راديو دبنقا",
+          "source_id": "dabanga-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://www.dabangasudan.org/ar/all-news/article/5%d8%a2%d9%84%d8%a7%d9%81-%d9%86%d8%a7%d8%b2%d8%ad-%d9%85%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%85%d9%83-%d9%81%d9%8a-%d9%85%d8%b9%d8%b3%d9%83%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d9%85%d8%a7%d8%b2%d9%8a",
+          "status": "Reporting",
+          "geography": [
+            "Blue Nile"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "Humanitarian",
+          "clabel": "إنساني",
+          "language": "ar",
+          "media_attribution": "راديو دبنقا"
+        }
+      },
+      {
+        "Title": "ثمانية أعوام على ثورة ديسمبر.. حصاد المكاسب ومآلات التحول في السودان",
+        "Lang": "ar",
+        "Date": "2026-12-19T06:00:53+00:00",
+        "Permalink": "https://sudantribune.net/article/322498",
+        "Params": {
+          "description": "الخرطوم 19 ديسمبر 2026- تطل اليوم الذكرى الثامنة لثورة ديسمبر السودانية، التي انطلقت شرارتها في ديسمبر من عام 2018 وتوجت بإسقاط نظام الرئيس عمر البشير في أبريل 2019، وسط ظروف استثنائية يمر بها السودان جراء الحرب المستمرة منذ أبريل 2023. وتمثل هذه الذكرى محطة مفصلية لاستعراض المسار التاريخي للحراك الشعبي، وتقييم التحولات السياسية والاقتصادية والاجتماعية التي شهدتها البلاد بين مرحلتي الانتقال المدني والتعثر والانقلاب ا",
+          "source": "Sudan Tribune Arabic",
+          "source_id": "sudan-tribune-ar",
+          "source_class": "sudanese_journalism",
+          "link": "https://sudantribune.net/article/322498",
+          "status": "Reporting",
+          "geography": [
+            "Khartoum"
+          ],
+          "image": "",
+          "media_reuse_basis": "",
+          "related_sources": [],
+          "category": "Economy",
+          "clabel": "اقتصاد",
+          "language": "ar",
+          "media_attribution": "Sudan Tribune Arabic"
+        }
+      },
       {
         "Title": "نزوح 225 شخصا من مدينة القضارف بشرق السودان",
         "Lang": "ar",
@@ -4777,13 +5137,13 @@
         "Title": "أكثر من 90 ألف شخص فرّوا من السودان إلى تشاد في 2026",
         "Lang": "ar",
         "Date": "2026-12-18T20:01:15+00:00",
-        "Permalink": "https://www.alaraby.co.uk/society/%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-90-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D9%81%D8%B1%D9%91%D9%88%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A5%D9%84%D9%89-%D8%AA%D8%B4%D8%A7%D8%AF-%D9%81%D9%8A-2026",
+        "Permalink": "https://www.alaraby.co.uk/society/أكثر-من-90-ألف-شخص-فرّوا-من-السودان-إلى-تشاد-في-2026",
         "Params": {
           "description": "فرّ أكثر من 90 ألف شخص من الحرب في السودان إلى تشاد المجاورة في عام 2026، غالبيتهم من النساء والفتيات، بحسب المفوضية السامية للأمم المتحدة لشؤون اللاجئين.",
           "source": "العربي الجديد",
           "source_id": "alaraby-ar",
           "source_class": "regional_journalism",
-          "link": "https://www.alaraby.co.uk/society/%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-90-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D9%81%D8%B1%D9%91%D9%88%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A5%D9%84%D9%89-%D8%AA%D8%B4%D8%A7%D8%AF-%D9%81%D9%8A-2026",
+          "link": "https://www.alaraby.co.uk/society/أكثر-من-90-ألف-شخص-فرّوا-من-السودان-إلى-تشاد-في-2026",
           "status": "Reporting",
           "geography": [
             "National"
@@ -4801,13 +5161,13 @@
         "Title": "السودان يطلب من \"فيفا\" تأهلاً مباشراً إلى كأس العالم 2030",
         "Lang": "ar",
         "Date": "2026-12-18T19:59:57+00:00",
-        "Permalink": "https://www.alaraby.co.uk/sport/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%8A%D8%B7%D9%84%D8%A8-%D9%85%D9%86-%D9%81%D9%8A%D9%81%D8%A7-%D8%AA%D8%A3%D9%87%D9%84%D8%A7%D9%8B-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A7%D9%8B-%D8%A5%D9%84%D9%89-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-2030",
+        "Permalink": "https://www.alaraby.co.uk/sport/السودان-يطلب-من-فيفا-تأهلاً-مباشراً-إلى-كأس-العالم-2030",
         "Params": {
           "description": "أعلن الاتحاد السوداني لكرة القدم تقديم طلبٍ رسمي إلى نظيره الاتحاد الدولي للعبة (فيفا)، لمنح منتخب صقور الجديان بطاقة التأهل المباشر إلى كأس العالم 2030.",
           "source": "العربي الجديد",
           "source_id": "alaraby-ar",
           "source_class": "regional_journalism",
-          "link": "https://www.alaraby.co.uk/sport/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%8A%D8%B7%D9%84%D8%A8-%D9%85%D9%86-%D9%81%D9%8A%D9%81%D8%A7-%D8%AA%D8%A3%D9%87%D9%84%D8%A7%D9%8B-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A7%D9%8B-%D8%A5%D9%84%D9%89-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-2030",
+          "link": "https://www.alaraby.co.uk/sport/السودان-يطلب-من-فيفا-تأهلاً-مباشراً-إلى-كأس-العالم-2030",
           "status": "Reporting",
           "geography": [
             "National"
@@ -7948,342 +8308,6 @@
           "clabel": "الحرب والأمن",
           "language": "ar",
           "media_attribution": "Sudan Tribune Arabic"
-        }
-      },
-      {
-        "Title": "كتائب جهادية.. تعبئة دينية بالنيل الأزرق تُعيد شبح “حرب الجنوب”",
-        "Lang": "ar",
-        "Date": "2026-12-14T14:52:52+00:00",
-        "Permalink": "https://3ayin.com/religious-discourse-",
-        "Params": {
-          "description": "عاين- 14 ديسمبر 2026 تكشف مشاهد ظهور ثلاثة من قادة الإسلاميين بين المقاتلين في جبهة النيل الأزرق الأكثر اشتعالا في حرب السودان، عودة شخصيات وواجهات مرتبطة بالتيارات الإسلامية إلى واجهة المشهد العسكري، الأمر الذي يفتح العديد من الأسئلة المتعلقة بطبيعة التحالفات التي يستند إليها الجيش السوداني، وحدود سيطرته على التشكيلات العسكرية المساندة له، ومدى استقلال […]",
-          "source": "عاين",
-          "source_id": "ayin-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://3ayin.com/religious-discourse-",
-          "status": "Reporting",
-          "geography": [
-            "Blue Nile"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "War & Security",
-          "clabel": "الحرب والأمن",
-          "language": "ar",
-          "media_attribution": "عاين"
-        }
-      },
-      {
-        "Title": "ما حقيقة التصريح المنسوب إلى النور القبة بشأن أطراف اتفاق جوبا وانتهاء أمده؟",
-        "Lang": "ar",
-        "Date": "2026-12-14T14:08:30+00:00",
-        "Permalink": "https://www.beamreports.com/2026/12/14/%d9%85%d8%a7-%d8%ad%d9%82%d9%8a%d9%82%d8%a9-%d8%a7%d9%84%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad-%d8%a7%d9%84%d9%85%d9%86%d8%b3%d9%88%d8%a8-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%86%d9%88%d8%b1-%d8%a7%d9%84%d9%82",
-        "Params": {
-          "description": "ما حقيقة التصريح المنسوب إلى النور القبة بشأن أطراف اتفاق جوبا وانتهاء أمده؟ مفبرك تداولت عدة حسابات على «فيسبوك» تصريحًا منسوبًا إلى القيادي المنشق عن قوات الدعم السريع النور القبة، يتضمن هجومًا على بعض أطراف اتفاق جوبا للسلام، واتهامات لها بالسعي إلى الانفراد بتحديد مصير إقليم دارفور ونهب استحقاقاته المالية لدى الدولة، إلى جانب القول […] The post ما حقيقة التصريح المنسوب إلى النور القبة بشأن أطراف اتفاق جوبا وانتها",
-          "source": "بيم ريبورتس",
-          "source_id": "beam-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://www.beamreports.com/2026/12/14/%d9%85%d8%a7-%d8%ad%d9%82%d9%8a%d9%82%d8%a9-%d8%a7%d9%84%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad-%d8%a7%d9%84%d9%85%d9%86%d8%b3%d9%88%d8%a8-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%86%d9%88%d8%b1-%d8%a7%d9%84%d9%82",
-          "status": "Reporting",
-          "geography": [
-            "Darfur"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "War & Security",
-          "clabel": "الحرب والأمن",
-          "language": "ar",
-          "media_attribution": "بيم ريبورتس"
-        }
-      },
-      {
-        "Title": "ما حقيقة تشكيك وكالة «أسوشيتد برس» في هوية «حميدتي»؟",
-        "Lang": "ar",
-        "Date": "2026-12-14T13:50:04+00:00",
-        "Permalink": "https://www.beamreports.com/2026/12/14/%d9%85%d8%a7-%d8%ad%d9%82%d9%8a%d9%82%d8%a9-%d8%aa%d8%b4%d9%83%d9%8a%d9%83-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a3%d8%b3%d9%88%d8%b4%d9%8a%d8%aa%d8%af-%d8%a8%d8%b1%d8%b3-%d9%81%d9%8a-%d9%87",
-        "Params": {
-          "description": "ما حقيقة تشكيك وكالة «أسوشيتد برس» في هوية «حميدتي»؟ مضلل تداولت عدة حسابات على «فيسبوك» نص ادعاء منسوبٍ إلى وكالة «أسوشيتد برس»، يفيد بأنّ فريقًا صحفيًا تابعًا للوكالة خضع لإجراءات أمنيّة مشددة قبيل لقاء شخص قُدّم إليه على أنه قائد قوات الدعم السريع محمد حمدان دقلو (حميدتي). وشملت هذه الإجراءات، وفقًا للادعاء، تفتيش أفراد الفريق […] The post ما حقيقة تشكيك وكالة «أسوشيتد برس» في هوية «حميدتي»؟ first appeared on Beam",
-          "source": "بيم ريبورتس",
-          "source_id": "beam-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://www.beamreports.com/2026/12/14/%d9%85%d8%a7-%d8%ad%d9%82%d9%8a%d9%82%d8%a9-%d8%aa%d8%b4%d9%83%d9%8a%d9%83-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a3%d8%b3%d9%88%d8%b4%d9%8a%d8%aa%d8%af-%d8%a8%d8%b1%d8%b3-%d9%81%d9%8a-%d9%87",
-          "status": "Reporting",
-          "geography": [
-            "National"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "War & Security",
-          "clabel": "الحرب والأمن",
-          "language": "ar",
-          "media_attribution": "بيم ريبورتس"
-        }
-      },
-      {
-        "Title": "تحالف صمود: لقاءات هافيستو مع الإسلاميين تتعارض مع إرادة ثورة ديسمبر",
-        "Lang": "ar",
-        "Date": "2026-12-14T13:03:32+00:00",
-        "Permalink": "https://www.altaghyeer.info/ar/2026/12/14/%d8%aa%d8%ad%d8%a7%d9%84%d9%81-%d8%b5%d9%85%d9%88%d8%af-%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d9%87%d8%a7%d9%81%d9%8a%d8%b3%d8%aa%d9%88-%d9%85%d8%b9-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85%d9%8a",
-        "Params": {
-          "description": "رفض التحالف المدني الديمقراطي لقوى الثورة “صمود” التحركات الإقليمية والدولية الرامية إلى إعادة تأهيل النظام السابق وشرعنة الحكم العسكري في السودان، محذراً من أن مكافأة أطراف الحرب بمنحها السلطة لن تقود إلى إنهاء النزاع، وإنما ستشجع على استخدام القوة العسكرية للوصول إلى الحكم. الخرطوم _ التغيير وقال التحالف، في بيان صادر عن مكتبه التنفيذي …",
-          "source": "التغيير",
-          "source_id": "altaghyeer-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://www.altaghyeer.info/ar/2026/12/14/%d8%aa%d8%ad%d8%a7%d9%84%d9%81-%d8%b5%d9%85%d9%88%d8%af-%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d9%87%d8%a7%d9%81%d9%8a%d8%b3%d8%aa%d9%88-%d9%85%d8%b9-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85%d9%8a",
-          "status": "Reporting",
-          "geography": [
-            "Khartoum"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "War & Security",
-          "clabel": "الحرب والأمن",
-          "language": "ar",
-          "media_attribution": "التغيير"
-        }
-      },
-      {
-        "Title": "من أين للبرهان كل هذا المال..وهذه الرَحرَحة في الانفاق..؟!",
-        "Lang": "ar",
-        "Date": "2026-12-14T12:41:36+00:00",
-        "Permalink": "https://www.altaghyeer.info/ar/2026/12/14/%d9%85%d9%86-%d8%a3%d9%8a%d9%86-%d9%84%d9%84%d8%a8%d8%b1%d9%87%d8%a7%d9%86-%d9%83%d9%84-%d9%87%d8%b0%d8%a7-%d8%a7%d9%84%d9%85%d8%a7%d9%84-%d9%88%d9%87%d8%b0%d9%87-%d8%a7%d9%84%d8%b1%d9%8e%d8%ad%d8%b1",
-        "Params": {
-          "description": "من أين للبرهان كل هذا المال..وهذه الرَحرَحة في الانفاق..؟! د. مرتضى الغالي ضجت الأسافير بالرشاوي التي قدمتها حكومة أمل “كامل إدريس” بما تشتمل عليه من مظاريف وتحويلات وعقودات وموبايلات لحفنة من الصحفيين والإعلاميين والزامرين والطّبالين وضاربي الدفوف واصحاب الصاجات والنائحات والمواشط..! وتبع ذلك الرشوة الكبرى التي قدّمها البرهان من جيبه الخاص ومن خارج خزينة …",
-          "source": "التغيير",
-          "source_id": "altaghyeer-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://www.altaghyeer.info/ar/2026/12/14/%d9%85%d9%86-%d8%a3%d9%8a%d9%86-%d9%84%d9%84%d8%a8%d8%b1%d9%87%d8%a7%d9%86-%d9%83%d9%84-%d9%87%d8%b0%d8%a7-%d8%a7%d9%84%d9%85%d8%a7%d9%84-%d9%88%d9%87%d8%b0%d9%87-%d8%a7%d9%84%d8%b1%d9%8e%d8%ad%d8%b1",
-          "status": "Reporting",
-          "geography": [
-            "National"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "Politics",
-          "clabel": "سياسة",
-          "language": "ar",
-          "media_attribution": "التغيير"
-        }
-      },
-      {
-        "Title": "السودان- نزوح الآلاف بسبب تصاعد العنف في ولاية النيل الأزرق",
-        "Lang": "ar",
-        "Date": "2026-12-14T12:00:00+00:00",
-        "Permalink": "https://news.un.org/feed/view/ar/story/2026/12/1145867",
-        "Params": {
-          "description": "قالت منظمة الأمم المتحدة للطفولة (اليونيسف) إن انعدام الأمن في ولاية النيل الأزرق في السودان تسبب في نزوح أكثر من 257 ألف شخص هذا العام، نصفهم تقريبا من الأطفال.",
-          "source": "أخبار الأمم المتحدة",
-          "source_id": "un-news-ar",
-          "source_class": "international_institution",
-          "link": "https://news.un.org/feed/view/ar/story/2026/12/1145867",
-          "status": "Institutional update",
-          "geography": [
-            "Blue Nile"
-          ],
-          "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Sudan-UNICEF.jpg/image560x340cropped.jpg",
-          "media_reuse_basis": "rss_metadata",
-          "related_sources": [],
-          "category": "Humanitarian",
-          "clabel": "إنساني",
-          "language": "ar",
-          "media_attribution": "أخبار الأمم المتحدة"
-        }
-      },
-      {
-        "Title": "خبيرة: لا سلام مستدام في السودان دون حماية النساء ومشاركتهن في صناعة القرار",
-        "Lang": "ar",
-        "Date": "2026-12-14T11:41:13+00:00",
-        "Permalink": "https://www.dabangasudan.org/ar/all-news/article/%d8%ae%d8%a8%d9%8a%d8%b1%d8%a9-%d9%84%d8%a7-%d8%b3%d9%84%d8%a7%d9%85-%d9%85%d8%b3%d8%aa%d8%af%d8%a7%d9%85-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%af%d9%88%d9%86-%d8%ad%d9%85%d8%a7",
-        "Params": {
-          "description": "أمستردام – 14 ديسمبر 2026- راديو دبنقا قالت د. هبة المكي، رئيسة لجنة سياسات وقضايا... The post خبيرة: لا سلام مستدام في السودان دون حماية النساء ومشاركتهن في صناعة القرار appeared first on Dabanga Radio TV Online .",
-          "source": "راديو دبنقا",
-          "source_id": "dabanga-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://www.dabangasudan.org/ar/all-news/article/%d8%ae%d8%a8%d9%8a%d8%b1%d8%a9-%d9%84%d8%a7-%d8%b3%d9%84%d8%a7%d9%85-%d9%85%d8%b3%d8%aa%d8%af%d8%a7%d9%85-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%af%d9%88%d9%86-%d8%ad%d9%85%d8%a7",
-          "status": "Reporting",
-          "geography": [
-            "National"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "Sudan News",
-          "clabel": "أخبار السودان",
-          "language": "ar",
-          "media_attribution": "راديو دبنقا"
-        }
-      },
-      {
-        "Title": "الامين العام للحركة الاسلامية السودانية يلتقي المبعوث الشخصي للامين العام للامم المتحدة ويؤكد له دعمهم للقوات المسلحة السودانية والحفاظ علي وحدة السودان",
-        "Lang": "ar",
-        "Date": "2026-12-14T11:34:09+00:00",
-        "Permalink": "https://sudanwarmonitor.com/p/3bf",
-        "Params": {
-          "description": "صمود لقاء المبعوث الشخصي للامين العام للامم المتحدة مع فصيلي المؤتمر الوطني والحركة الاسلامية يناقض ارادة الشعب السوداني",
-          "source": "Sudan War Monitor",
-          "source_id": "sudan-war-monitor",
-          "source_class": "analysis",
-          "link": "https://sudanwarmonitor.com/p/3bf",
-          "status": "Analysis",
-          "geography": [
-            "National"
-          ],
-          "image": "https://substackcdn.com/image/fetch/$s_!Fj4u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa5f09e16-68ee-474f-8d5a-054e65cfc019_1125x1500.jpeg",
-          "media_reuse_basis": "rss_metadata",
-          "related_sources": [],
-          "category": "Sudan News",
-          "clabel": "أخبار السودان",
-          "language": "ar",
-          "media_attribution": "Sudan War Monitor"
-        }
-      },
-      {
-        "Title": "يونسيف: ارتفاع معدلات سوء التغذية الحاد وسط الأطفال النازحين في النيل الأزرق",
-        "Lang": "ar",
-        "Date": "2026-12-14T11:33:08+00:00",
-        "Permalink": "https://www.dabangasudan.org/ar/all-news/article/%d9%8a%d9%88%d9%86%d8%b3%d9%8a%d9%81-%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d9%85%d8%b9%d8%af%d9%84%d8%a7%d8%aa-%d8%b3%d9%88%d8%a1-%d8%a7%d9%84%d8%aa%d8%ba%d8%b0%d9%8a%d8%a9-%d8%a7%d9%84%d8%ad%d8%a7-2",
-        "Params": {
-          "description": "الدمازين – 14 ديسمبر 2026 – راديو دبنقا قالت منظمة الأمم المتحدة للطفولة «يونسيف» إن... The post يونسيف: ارتفاع معدلات سوء التغذية الحاد وسط الأطفال النازحين في النيل الأزرق appeared first on Dabanga Radio TV Online .",
-          "source": "راديو دبنقا",
-          "source_id": "dabanga-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://www.dabangasudan.org/ar/all-news/article/%d9%8a%d9%88%d9%86%d8%b3%d9%8a%d9%81-%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d9%85%d8%b9%d8%af%d9%84%d8%a7%d8%aa-%d8%b3%d9%88%d8%a1-%d8%a7%d9%84%d8%aa%d8%ba%d8%b0%d9%8a%d8%a9-%d8%a7%d9%84%d8%ad%d8%a7-2",
-          "status": "Reporting",
-          "geography": [
-            "Blue Nile"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "Humanitarian",
-          "clabel": "إنساني",
-          "language": "ar",
-          "media_attribution": "راديو دبنقا"
-        }
-      },
-      {
-        "Title": "لاجئون سودانيون في جنوب السودان يضطرون إلى مغادرة معسكر بحثاً عن العمل",
-        "Lang": "ar",
-        "Date": "2026-12-14T11:07:20+00:00",
-        "Permalink": "https://www.dabangasudan.org/ar/all-news/article/%d9%84%d8%a7%d8%ac%d8%a6%d9%88%d9%86-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d9%88%d9%86-%d9%81%d9%8a-%d8%ac%d9%86%d9%88%d8%a8-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%8a%d8%b6%d8%b7%d8%b1%d9%88",
-        "Params": {
-          "description": "شكاوى من فرض رسوم غير قانونية ومصادرة بطاقات اللجوء جوبا – 14 ديسمبر 2026 –... The post لاجئون سودانيون في جنوب السودان يضطرون إلى مغادرة معسكر بحثاً عن العمل appeared first on Dabanga Radio TV Online .",
-          "source": "راديو دبنقا",
-          "source_id": "dabanga-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://www.dabangasudan.org/ar/all-news/article/%d9%84%d8%a7%d8%ac%d8%a6%d9%88%d9%86-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d9%88%d9%86-%d9%81%d9%8a-%d8%ac%d9%86%d9%88%d8%a8-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%8a%d8%b6%d8%b7%d8%b1%d9%88",
-          "status": "Reporting",
-          "geography": [
-            "National"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "Humanitarian",
-          "clabel": "إنساني",
-          "language": "ar",
-          "media_attribution": "راديو دبنقا"
-        }
-      },
-      {
-        "Title": "معسكرالنخيل.. 1350 أسرة تصل من مناطق الصراع شرقي دارفور بلا مأوى أو غذاء",
-        "Lang": "ar",
-        "Date": "2026-12-14T10:56:34+00:00",
-        "Permalink": "https://www.dabangasudan.org/ar/all-news/article/%d9%85%d8%b9%d8%b3%d9%83%d8%b1%d8%a7%d9%84%d9%86%d8%ae%d9%8a%d9%84-1350-%d8%a3%d8%b3%d8%b1%d8%a9-%d8%aa%d8%b5%d9%84-%d9%85%d9%86-%d9%85%d9%86%d8%a7%d8%b7%d9%82-%d8%a7%d9%84%d8%b5%d8%b1%d8%a7%d8%b9",
-        "Params": {
-          "description": "نساء وأطفال يواجهون قسوة النزوح والبرد شرق دارفور : 14ديسمبر2026 راديو دبنقا تتواصل فصول المأساة... The post معسكرالنخيل.. 1350 أسرة تصل من مناطق الصراع شرقي دارفور بلا مأوى أو غذاء appeared first on Dabanga Radio TV Online .",
-          "source": "راديو دبنقا",
-          "source_id": "dabanga-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://www.dabangasudan.org/ar/all-news/article/%d9%85%d8%b9%d8%b3%d9%83%d8%b1%d8%a7%d9%84%d9%86%d8%ae%d9%8a%d9%84-1350-%d8%a3%d8%b3%d8%b1%d8%a9-%d8%aa%d8%b5%d9%84-%d9%85%d9%86-%d9%85%d9%86%d8%a7%d8%b7%d9%82-%d8%a7%d9%84%d8%b5%d8%b1%d8%a7%d8%b9",
-          "status": "Reporting",
-          "geography": [
-            "Darfur"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "Sudan News",
-          "clabel": "أخبار السودان",
-          "language": "ar",
-          "media_attribution": "راديو دبنقا"
-        }
-      },
-      {
-        "Title": "طيران الجيش السوداني يقصف رهيد البردي والردوم",
-        "Lang": "ar",
-        "Date": "2026-12-14T04:59:54+00:00",
-        "Permalink": "https://sudanwarmonitor.com/p/4f1",
-        "Params": {
-          "description": "المهمة الجوية تسبب في مصرع واصابة اكثر من (20) شخص",
-          "source": "Sudan War Monitor",
-          "source_id": "sudan-war-monitor",
-          "source_class": "analysis",
-          "link": "https://sudanwarmonitor.com/p/4f1",
-          "status": "Analysis",
-          "geography": [
-            "National"
-          ],
-          "image": "https://substackcdn.com/image/fetch/$s_!uq3_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0fa2858-f989-4d32-98e1-2652e7c6350c_404x726.jpeg",
-          "media_reuse_basis": "rss_metadata",
-          "related_sources": [],
-          "category": "War & Security",
-          "clabel": "الحرب والأمن",
-          "language": "ar",
-          "media_attribution": "Sudan War Monitor"
-        }
-      },
-      {
-        "Title": "حراك طلابي بصيدلة الخرطوم يطالب ببدائل آمنة لاستئناف الدراسة",
-        "Lang": "ar",
-        "Date": "2026-12-13T23:15:38+00:00",
-        "Permalink": "https://www.altaghyeer.info/ar/2026/12/14/%d8%ad%d8%b1%d8%a7%d9%83-%d8%b7%d9%84%d8%a7%d8%a8%d9%8a-%d8%a8%d8%b5%d9%8a%d8%af%d9%84%d8%a9-%d8%a7%d9%84%d8%ae%d8%b1%d8%b7%d9%88%d9%85-%d9%8a%d8%b7%d8%a7%d9%84%d8%a8-%d8%a8%d8%a8%d8%af%d8%a7%d8%a6",
-        "Params": {
-          "description": "طالب الحراك الطلابي بكلية الصيدلة في جامعة الخرطوم بدراسة خيار التعليم الإلكتروني أو اعتماد بدائل أكاديمية آمنة لاستئناف العملية التعليمية، في ظل المخاوف المتعلقة بمدى جاهزية مباني الكلية ومختبراتها لاستقبال الطلاب، والأضرار التي لحقت بالبنية التحتية جراء الحرب. الخرطوم ــ التغيير وقالت اللجنة الإعلامية للحراك، في رسالة وجهتها إلى صحيفة “التغيير” الإلكترونية، إن استئناف …",
-          "source": "التغيير",
-          "source_id": "altaghyeer-ar",
-          "source_class": "sudanese_journalism",
-          "link": "https://www.altaghyeer.info/ar/2026/12/14/%d8%ad%d8%b1%d8%a7%d9%83-%d8%b7%d9%84%d8%a7%d8%a8%d9%8a-%d8%a8%d8%b5%d9%8a%d8%af%d9%84%d8%a9-%d8%a7%d9%84%d8%ae%d8%b1%d8%b7%d9%88%d9%85-%d9%8a%d8%b7%d8%a7%d9%84%d8%a8-%d8%a8%d8%a8%d8%af%d8%a7%d8%a6",
-          "status": "Reporting",
-          "geography": [
-            "Khartoum"
-          ],
-          "image": "",
-          "media_reuse_basis": "",
-          "related_sources": [],
-          "category": "Education",
-          "clabel": "تعليم",
-          "language": "ar",
-          "media_attribution": "التغيير"
-        }
-      },
-      {
-        "Title": "عصابات إجرامية في الخرطوم... سلب ونهب تحت تهديد السلاح",
-        "Lang": "ar",
-        "Date": "2026-12-13T22:10:51+00:00",
-        "Permalink": "https://www.alaraby.co.uk/society/%D8%B9%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A5%D8%AC%D8%B1%D8%A7%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85-%D8%B3%D9%84%D8%A8-%D9%88%D9%86%D9%87%D8%A8-%D8%AA%D8%AD%D8%AA-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD",
-        "Params": {
-          "description": "كان سكان العاصمة السودانية الخرطوم العائدون إليها بعد لجوء ونزوح طويل يأملون في حياة مستقرة، لكنهم فوجئوا بحالة من الانفلات الأمني الواسع.",
-          "source": "العربي الجديد",
-          "source_id": "alaraby-ar",
-          "source_class": "regional_journalism",
-          "link": "https://www.alaraby.co.uk/society/%D8%B9%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A5%D8%AC%D8%B1%D8%A7%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85-%D8%B3%D9%84%D8%A8-%D9%88%D9%86%D9%87%D8%A8-%D8%AA%D8%AD%D8%AA-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD",
-          "status": "Reporting",
-          "geography": [
-            "Khartoum"
-          ],
-          "image": "https://www.alaraby.co.uk/sites/default/files/styles/meduim_16_9/public/2026-12/GettyImages-2287912709.jpg?h=26114517&itok=NicsqGJC",
-          "media_reuse_basis": "rss_metadata",
-          "related_sources": [],
-          "category": "Analysis",
-          "clabel": "تحليل",
-          "language": "ar",
-          "media_attribution": "العربي الجديد"
         }
       }
     ],
