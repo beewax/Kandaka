@@ -3128,7 +3128,7 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 
 ## 19 December 2026 — When Diesel Gets Dearer, Who Pays for Sudan’s Food?
 
-**Category:** Development. **Status:** IDEA. **Research:** Initial sources verified. **Draft:** Not started. **Review:** Not ready. **Approved:** No. **Published:** No.
+**Category:** Development. **Status:** DRAFT. **Research:** Two-market comparison and source review complete. **Draft:** English review copy complete. **Review:** Awaiting owner review. **Approved:** No. **Published:** No.
 
 **Proposed angle:** Follow sorghum from farm to mill to market to see where higher diesel costs reach households. Compare two markets with consistent coverage and test whether differences track fuel, freight, local shortages, harvest timing or exchange-rate depreciation. Ask who absorbs the cost when retail prices rise faster than farm-gate prices or wages.
 
@@ -3136,4 +3136,6 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 
 **Research requirements:** Check market and week coverage, price units and official versus parallel-market fuel prices before comparing series. Seek comparable farm-gate and retail prices, freight or milling charges, harvest timing and wage data. Mark missing links openly. Compare the likely reach, delivery cost and leakage risks of targeted transport or farm-input support and household cash assistance, with locally maintainable measures to reduce diesel exposure over time. Support any proposed intervention with case evidence and identify who could deliver and monitor it.
 
-**Next action:** Build a matched two-market price comparison and use the evidence to prepare an English review draft.
+**Review record (19 December 2026):** English draft prepared for owner review. It compares Atar’s Gedaref and Atbara sorghum and diesel quotes on 12 November, 26 November and 17 December, cross-checked against the original bulletins. WFP auction data and IFPRI fuel and market monitoring inform the analysis. The reported quotes omit grain grade, sack weight and diesel sales channel. The sources reviewed did not supply matched freight, farm-gate, milling or local wage series for those dates. The comparison does not estimate diesel’s contribution to the food-price gap.
+
+**Next action:** Obtain owner feedback on the English draft and refresh source facts before any later release decision.
