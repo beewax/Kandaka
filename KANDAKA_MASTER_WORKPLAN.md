@@ -3138,4 +3138,6 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 
 **Review record (19 December 2026):** English draft prepared for owner review. It compares Atar’s Gedaref and Atbara sorghum and diesel quotes on 12 November, 26 November and 17 December, cross-checked against the original bulletins. WFP auction data and IFPRI fuel and market monitoring inform the analysis. The reported quotes omit grain grade, sack weight and diesel sales channel. The sources reviewed did not supply matched freight, farm-gate, milling or local wage series for those dates. The comparison does not estimate diesel’s contribution to the food-price gap.
 
+**Source refresh (19 December 2026):** The revised private review copy adds [FAO’s 16 December price warning](https://www.fao.org/giews/food-prices/price-warnings/detail/en/c/1760955/) and the [17 December Gedaref crop bulletin](https://souq.mib-sd.com/bulletin/2026-12-17). The bulletin quotes Feterita per ardab. Compare with Atar’s sack quotes only after verifying the unit conversion and variety. The two-market comparison retains the original Atar observations.
+
 **Next action:** Obtain owner feedback on the English draft and refresh source facts before any later release decision.
