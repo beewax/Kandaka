@@ -1,6 +1,44 @@
 {
   "books": [
     {
+      "title": "2027 Emergency Watchlist — Forever Wars, Fewer Limits",
+      "title_ar": "قائمة مراقبة الطوارئ لعام ٢٠٢٧ — حروب لا تنتهي وقيود تتراجع",
+      "author": "International Rescue Committee",
+      "author_ar": "لجنة الإنقاذ الدولية",
+      "year": "2026",
+      "publication_date": "2026-12-15",
+      "source": "https://www.rescue.org/report/watchlist-2027",
+      "desc": "The International Rescue Committee places Sudan first on its 2027 Emergency Watchlist for the fourth consecutive year. The list identifies 20 countries at greatest risk of new or worsening humanitarian emergencies. The IRC combines 74 indicators with field colleagues’ assessments and other evidence, including displacement trends and the severity of recent emergencies. For Sudan, the ranking signals concern that prolonged conflict and compounding shocks will deepen humanitarian needs. It is a comparative risk judgment for the coming year. It gives neither a probability of deterioration nor a forecast for individual Sudanese states.",
+      "desc_ar": "تضع لجنة الإنقاذ الدولية السودان في صدارة قائمة مراقبة الطوارئ لعام ٢٠٢٧ للعام الرابع على التوالي. وتضمّ القائمة عشرين بلداً تواجه أعلى مخاطر تفاقم الأزمات الإنسانية أو نشوء أزمات جديدة. وتجمع اللجنة بين ٧٤ مؤشراً وتقييمات فرقها الميدانية وأدلة أخرى، منها اتجاهات النزوح وشدّة حالات الطوارئ الأخيرة. ويعكس ترتيب السودان القلق من أن يفاقم استمرار النزاع وتراكم الصدمات الاحتياجات الإنسانية. ويقدّم التصنيف تقييماً مقارناً للمخاطر خلال العام المقبل، من دون تحديد احتمال رقمي للتدهور أو تقديم توقعات لكل ولاية سودانية على حدة.",
+      "tags": [
+        "Humanitarian"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original publisher source linked."
+    },
+    {
+      "title": "UNHCR calls for urgent aid and investment as Chad continues welcoming Sudanese refugees",
+      "title_ar": "المفوضية تدعو إلى مساعدات واستثمارات عاجلة مع استمرار تشاد في استقبال اللاجئين السودانيين",
+      "author": "UN Refugee Agency",
+      "author_ar": "مفوضية الأمم المتحدة لشؤون اللاجئين",
+      "year": "2026",
+      "publication_date": "2026-12-18",
+      "source": "https://www.unhcr.ca/news/unhcr-calls-for-urgent-aid-and-investment-as-chad-continues-welcoming-sudanese-refugees/",
+      "desc": "Following a visit to eastern Chad, UNHCR reported that more than 90,000 people had fled from Sudan into Chad in 2026, most of them women and girls. It warned that funding shortages were limiting access to shelter, food, healthcare and protection. The agency also described investments in water infrastructure in Aboutengué and reported that agricultural support had reached more than 10,000 households since 2024. It calls for continued emergency aid alongside investment in services and livelihoods for refugees and host communities. The release uses different periods for refugee arrivals and programme figures and offers no independent evaluation of the investments.",
+      "desc_ar": "أفادت مفوضية الأمم المتحدة لشؤون اللاجئين، عقب زيارة إلى شرق تشاد، بأن أكثر من ٩٠ ألف شخص فرّوا من السودان إلى تشاد خلال عام ٢٠٢٦، معظمهم من النساء والفتيات. وحذّرت من أن نقص التمويل يحدّ من الوصول إلى المأوى والغذاء والرعاية الصحية وخدمات الحماية. كما عرضت استثمارات في البنية التحتية للمياه في أبوتنغي، وأفادت بأن الدعم الزراعي وصل إلى أكثر من ١٠ آلاف أسرة منذ عام ٢٠٢٤. وتدعو المفوضية إلى مواصلة الإغاثة الطارئة والاستثمار في الخدمات وسبل العيش للاجئين والمجتمعات المضيفة. ويستخدم البيان فترات مختلفة لأعداد الوافدين وأرقام البرامج، ولا يقدّم تقييماً مستقلاً لأثر الاستثمارات.",
+      "tags": [
+        "Humanitarian"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original publisher source linked."
+    },
+    {
       "title": "Digitalization of Nature-Based Solutions for Fragile, and Conflict-Affected Settings",
       "title_ar": "رقمنة الحلول القائمة على الطبيعة في البيئات الهشّة والمتأثرة بالنزاع",
       "author": "Muhammad Khalifa, Wolde Mekuria, Richard Bowd and Sandra Ruckstuhl",
