@@ -1,6 +1,47 @@
 {
   "books": [
     {
+      "title": "Humanitarian Action for Children 2027 — Sudan",
+      "title_ar": "العمل الإنساني من أجل الأطفال لعام ٢٠٢٧ — السودان",
+      "author": "UNICEF",
+      "author_ar": "اليونيسف",
+      "year": "2026",
+      "citation": "December 2026.",
+      "source": "https://www.unicef.org/appeals/sudan",
+      "desc": "UNICEF’s 2027 appeal for Sudan requests US$1.15 billion and aims to reach 13.4 million people, including 9 million children. It prioritizes children with the most severe needs, including in conflict-affected and hard-to-reach areas. The plan combines health, nutrition, water and sanitation, child protection, education and social protection. It gives readers a baseline for comparing later funding and delivery with the original targets. The reach figures are planned targets. The wider estimates of people in need are provisional and may change when the 2027 Humanitarian Needs and Response Plan is finalized.",
+      "desc_ar": "تطلب اليونيسف في ندائها للسودان لعام ٢٠٢٧ تمويلاً قدره ١٫١٥ مليار دولار أميركي، وتهدف إلى الوصول إلى ١٣٫٤ مليون شخص، بينهم ٩ ملايين طفل. وتعطي الأولوية للأطفال الأشد احتياجاً، بمن فيهم الأطفال في المناطق المتضررة من النزاع والمناطق التي يصعب الوصول إليها. وتجمع الخطة بين الصحة والتغذية والمياه والصرف الصحي وحماية الطفل والتعليم والحماية الاجتماعية. ويوفّر النداء مرجعاً لمقارنة التمويل والتنفيذ لاحقاً بالأهداف المعلنة. وتمثّل أعداد المستفيدين أهدافاً للخطة، فيما تظل تقديرات المحتاجين على نطاق أوسع أولية وقد تتغيّر بعد اعتماد خطة الاحتياجات والاستجابة الإنسانية لعام ٢٠٢٧.",
+      "tags": [
+        "Humanitarian",
+        "Health"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Official appeal linked."
+    },
+    {
+      "title": "Spatiotemporal variability of droughts across Sudan (1991–2023) under a changing climate",
+      "title_ar": "التباين المكاني والزماني للجفاف في السودان (١٩٩١–٢٠٢٣) في ظل تغيّر المناخ",
+      "author": "Nasradeen A. H. Gadallah, Anas Oubaha, David W. Walker and Victor Ongoma",
+      "author_ar": "نصر الدين جاد الله، أنس أوباحا، ديفيد ووكر وفيكتور أونغوما",
+      "year": "2026",
+      "publication_date": "2026-11-06",
+      "citation": "Natural Hazards 122, article 728. Published online 6 November 2026. DOI 10.1007/s11069-026-08508-9.",
+      "source": "https://link.springer.com/article/10.1007/s11069-026-08508-9",
+      "desc": "The authors use gridded rainfall and temperature data to track drought across Sudan from 1991 to 2023. They compare a three-month drought index with a twelve-month version to distinguish shorter dry spells from more persistent events. The shorter-term drought patterns shifted more across the country, while longer-term events persisted and tended to concentrate over central and northern Sudan. The authors identify 2009–2011 as the most severe long-term drought in the period they studied. Their findings support monitoring drought on more than one timescale. The study describes historical patterns through 2023 and does not forecast future droughts. This summary draws on the publisher’s abstract.",
+      "desc_ar": "استخدم الباحثون بيانات شبكية للأمطار ودرجات الحرارة لتتبّع الجفاف في السودان بين ١٩٩١ و٢٠٢٣. وقارنوا مؤشراً للجفاف على مدى ثلاثة أشهر بنسخة منه على مدى اثني عشر شهراً لتمييز فترات الجفاف القصيرة من الحالات الأطول استمراراً. وتغيّر موقع حالات الجفاف القصيرة على نطاق أوسع، فيما استمرّت الحالات الأطول ومالت إلى التمركز في وسط السودان وشماله. وحدّد الباحثون جفاف ٢٠٠٩–٢٠١١ بوصفه أشد حالات الجفاف طويلة الأمد خلال الفترة المدروسة. وتدعم النتائج رصد الجفاف على أكثر من مقياس زمني. وتصف الدراسة أنماطاً تاريخية حتى عام ٢٠٢٣، ولا تقدّم تنبؤاً بحالات الجفاف المقبلة. يستند هذا العرض إلى ملخّص الناشر.",
+      "tags": [
+        "Climate",
+        "Environment & Climate"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Publisher abstract available. Full article requires subscription access."
+    },
+    {
       "title": "Security Council Resolution 2841 (2026) — Darfur sanctions and Panel of Experts",
       "title_ar": "قرار مجلس الأمن ٢٨٤١ (٢٠٢٦) — الجزاءات المتعلقة بدارفور وفريق الخبراء",
       "author": "United Nations Security Council",
