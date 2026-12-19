@@ -3128,7 +3128,7 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 
 ## 19 December 2026 — When Diesel Gets Dearer, Who Pays for Sudan’s Food?
 
-**Category:** Development. **Status:** DRAFT. **Research:** Two-market comparison and source review complete. **Draft:** English review copy complete. **Review:** Awaiting owner review. **Approved:** No. **Published:** No.
+**Category:** Development. **Status:** DRAFT. **Research:** Two-market comparison and source review complete. **Draft:** English and Arabic review copies complete. **Review:** Awaiting owner review of Arabic edition. **Approved:** No. **Published:** No.
 
 **Proposed angle:** Follow sorghum from farm to mill to market to see where higher diesel costs reach households. Compare two markets with consistent coverage and test whether differences track fuel, freight, local shortages, harvest timing or exchange-rate depreciation. Ask who absorbs the cost when retail prices rise faster than farm-gate prices or wages.
 
@@ -3140,4 +3140,6 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 
 **Source refresh (19 December 2026):** The revised private review copy adds [FAO’s 16 December price warning](https://www.fao.org/giews/food-prices/price-warnings/detail/en/c/1760955/) and the [17 December Gedaref crop bulletin](https://souq.mib-sd.com/bulletin/2026-12-17). The bulletin quotes Feterita per ardab. Compare with Atar’s sack quotes only after verifying the unit conversion and variety. The two-market comparison retains the original Atar observations.
 
-**Next action:** Obtain owner feedback on the English draft and refresh source facts before any later release decision.
+**Arabic review (19 December 2026):** Owner directed continuation in response to the request to prepare the Arabic edition for review. Prepared a private right-to-left Arabic draft from English review revision 1. The comparison table, prices and underlying source links match the English copy.
+
+**Next action:** Obtain owner feedback on the Arabic draft and explicit article-specific approval before scheduling a release.
