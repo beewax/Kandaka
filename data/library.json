@@ -1,6 +1,46 @@
 {
   "books": [
     {
+      "title": "Attacks on Health Care in Sudan — 16–30 November 2026",
+      "title_ar": "الاعتداءات على الرعاية الصحية في السودان — ١٦ إلى ٣٠ نوفمبر ٢٠٢٦",
+      "author": "Insecurity Insight",
+      "author_ar": "إنسيكيوريتي إنسايت",
+      "year": "2026",
+      "publication_date": "2026-12-16",
+      "source": "https://reliefweb.int/report/sudan/attacks-health-care-sudan-16-30-november-2026",
+      "desc": "Insecurity Insight’s briefing records at least 837 incidents affecting health care in Sudan from the start of the war in April 2023 through 30 November 2026. The cumulative figures include 238 instances of health facilities being attacked and damaged and 226 health workers killed. The briefing also describes selected incidents from the second half of November, including the looting of a health centre in South Darfur that led it to suspend operations. The organization updates the dataset as information becomes available. Its examples come from public reports and were not verified through field investigations, so they cannot establish the full scale of harm.",
+      "desc_ar": "يوثّق موجز منظمة «إنسيكيوريتي إنسايت» ما لا يقل عن ٨٣٧ حادثة أثّرت على الرعاية الصحية في السودان منذ اندلاع الحرب في أبريل ٢٠٢٣ وحتى ٣٠ نوفمبر ٢٠٢٦. وتشمل الحصيلة التراكمية ٢٣٨ حالة تعرّضت فيها مرافق صحية لهجمات وأضرار، ومقتل ٢٢٦ من العاملين في القطاع الصحي. ويعرض الموجز أيضاً حوادث مختارة من النصف الثاني من نوفمبر، منها نهب مركز صحي في جنوب دارفور، مما أدّى إلى توقّف خدماته. وتحدّث المنظمة بياناتها كلما توفّرت معلومات جديدة. وتستند الأمثلة إلى تقارير علنية ولم تُتحقّق منها المنظمة بتحقيقات ميدانية، ولذلك لا تكشف عن الحجم الكامل للأضرار.",
+      "tags": [
+        "Health",
+        "Humanitarian"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original source linked."
+    },
+    {
+      "title": "Sudan Situation Map — Weekly Regional Update, 14 December 2026",
+      "title_ar": "خريطة الوضع في السودان — التحديث الإقليمي الأسبوعي، ١٤ ديسمبر ٢٠٢٦",
+      "author": "UNHCR",
+      "author_ar": "مفوضية الأمم المتحدة لشؤون اللاجئين",
+      "year": "2026",
+      "publication_date": "2026-12-18",
+      "source": "https://data.unhcr.org/en/documents/details/125291",
+      "desc": "This UNHCR map brings together regional data on people arriving from Sudan, including refugees, asylum seekers and people returning to their own countries. It also shows around 6.4 million people newly displaced within Sudan since the current conflict began. The country breakdowns help readers distinguish arrivals across borders from displacement within Sudan. The date on the map identifies the edition. The underlying figures are snapshots and should not be read as counts of people who moved in that week alone.",
+      "desc_ar": "تجمع خريطة مفوضية الأمم المتحدة لشؤون اللاجئين بيانات إقليمية عن الوافدين من السودان، بمن فيهم اللاجئون وطالبو اللجوء والأشخاص العائدون إلى بلدانهم. كما تعرض تقديراً بنحو ٦٫٤ ملايين شخص نزحوا حديثاً داخل السودان منذ اندلاع النزاع الحالي. وتساعد البيانات المفصّلة بحسب البلد على التمييز بين الوافدين عبر الحدود والنازحين داخل السودان. ويحدّد التاريخ المدوّن على الخريطة إصدارها، فيما تعكس الأرقام الحصيلة حتى تواريخ الرصد، ولا تقتصر على من تنقّلوا خلال ذلك الأسبوع وحده.",
+      "tags": [
+        "Humanitarian",
+        "Maps & Reference"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original source linked."
+    },
+    {
       "title": "2027 Emergency Watchlist — Forever Wars, Fewer Limits",
       "title_ar": "قائمة مراقبة الطوارئ لعام ٢٠٢٧ — حروب لا تنتهي وقيود تتراجع",
       "author": "International Rescue Committee",
