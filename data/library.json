@@ -1,6 +1,46 @@
 {
   "books": [
     {
+      "title": "Sudan Health Spotlight — November 2026",
+      "title_ar": "لمحة عن الوضع الصحي في السودان — نوفمبر ٢٠٢٦",
+      "author": "World Health Organization",
+      "author_ar": "منظمة الصحة العالمية",
+      "year": "2026",
+      "publication_date": "2026-12-14",
+      "source": "https://reliefweb.int/report/sudan/who-sudan-sudan-health-spotlight-november-2026",
+      "desc": "WHO’s November update reports that dengue mosquito-control campaigns supported by WHO and Sudan’s Federal Ministry of Health reached more than 719,800 people in seven priority localities in Sennar and Blue Nile. Reported dengue cases fell by 34.5 percent during the campaign period. The update also records 5,768 maternal, newborn and reproductive health services delivered in WHO-supported maternity hospitals in Khartoum during November. These figures describe specific campaigns and facilities. The decline in reported cases is a local observation during the campaign and does not by itself establish how much of the change the campaign caused.",
+      "desc_ar": "يفيد تحديث منظمة الصحة العالمية لشهر نوفمبر بأن حملات مكافحة البعوض الناقل لحمّى الضنك، بدعم من المنظمة ووزارة الصحة الاتحادية في السودان، وصلت إلى أكثر من ٧١٩٬٨٠٠ شخص في سبع محليات ذات أولوية في سنار والنيل الأزرق. وانخفض عدد حالات الضنك المُبلّغ عنها بنسبة ٣٤٫٥٪ خلال فترة الحملة. ويوثّق التحديث أيضاً تقديم ٥٬٧٦٨ خدمة في مجالات صحة الأم والوليد والصحة الإنجابية في مستشفيات الولادة التي تدعمها المنظمة في الخرطوم خلال نوفمبر. وتخصّ هذه الأرقام حملات ومرافق محددة، ولا يكفي الانخفاض المسجّل خلال الحملة لتحديد مقدار التغيّر الذي يُعزى إليها.",
+      "tags": [
+        "Health",
+        "Humanitarian"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "WHO monthly highlights linked via ReliefWeb."
+    },
+    {
+      "title": "Projected effects of climate change on the potential environmental suitability of Vachellia seyal in Sudan using MaxEnt species distribution modeling",
+      "title_ar": "الآثار المتوقعة لتغيّر المناخ على الملاءمة البيئية المحتملة لشجرة الطلح في السودان باستخدام نموذج ماكس إنت",
+      "author": "Emad H. E. Yasin, Nasradeen A. H. Gadallah, Ahmed A. H. Siddig, Milan Koren and Kornel Czimber",
+      "year": "2026",
+      "publication_date": "2026-10-05",
+      "citation": "Modeling Earth Systems and Environment 12, article 267. DOI 10.1007/s40808-026-02946-x.",
+      "source": "https://link.springer.com/article/10.1007/s40808-026-02946-x",
+      "desc": "The authors used 448 occurrence records and nine environmental variables to model where conditions in Sudan could suit the talh tree, Vachellia seyal. Both climate scenarios yield smaller suitable areas than the baseline by 2081–2100, though the extent differs by scenario. The model identifies comparatively extensive potentially suitable areas in Blue Nile, Gedaref, Sennar and parts of Kordofan. The results can help identify areas for field monitoring and restoration assessment. They describe potential suitability under modeled conditions, with future tree distribution also depending on land use, habitat connectivity and the species’ ability to spread.",
+      "desc_ar": "استخدم الباحثون ٤٤٨ سجلاً لوجود شجرة الطلح وتسعة متغيّرات بيئية لنمذجة المناطق التي قد تلائم نموها في السودان. ويشير السيناريوهان المناخيان إلى تقلّص المساحة الملائمة خلال الفترة ٢٠٨١–٢١٠٠ مقارنةً بخط الأساس، مع اختلاف حجم التقلّص بينهما. ويحدّد النموذج مساحات واسعة نسبياً يُحتمل أن تظل ملائمة في النيل الأزرق والقضارف وسنار وأجزاء من كردفان. ويمكن الاستفادة من النتائج لاختيار مناطق للرصد الميداني وتقييم فرص الاستعادة البيئية. وتصف النتائج الملاءمة المحتملة وفق افتراضات النموذج، فيما يتأثّر التوزيع الفعلي للشجرة أيضاً باستخدامات الأراضي واتصال الموائل وقدرة النوع على الانتشار.",
+      "tags": [
+        "Climate",
+        "Environment & Climate"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original open-access article linked. CC BY 4.0, subject to separate credits."
+    },
+    {
       "title": "Darfur Area-Based Coordination (ABC) Monthly Overview — November 2026",
       "title_ar": "التقرير الشهري للتنسيق الميداني في دارفور — نوفمبر ٢٠٢٦",
       "author": "Area-Based Coordination Sudan",
