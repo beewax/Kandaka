@@ -1,6 +1,45 @@
 {
   "books": [
     {
+      "title": "DTM Focused Flash Alert — Blue Nile State (Update 006)",
+      "title_ar": "تنبيه عاجل من مصفوفة تتبّع النزوح — ولاية النيل الأزرق (التحديث ٠٠٦)",
+      "author": "IOM Displacement Tracking Matrix Sudan",
+      "author_ar": "المنظمة الدولية للهجرة، مصفوفة تتبّع النزوح في السودان",
+      "year": "2026",
+      "publication_date": "2026-11-29",
+      "source": "https://dtm.iom.int/reports/dtm-focused-flash-alert-blue-nile-state-update-006?close=true",
+      "desc": "IOM estimates that escalating insecurity in Blue Nile displaced 257,020 people in 52,141 households between 11 January and 25 November 2026. The cumulative estimate more than doubled from 119,782 in the 15 October update. The report separates places of origin from destinations and records arrivals both within Blue Nile and in other states. It tracks displacement linked to this escalation, while IOM reports the total displaced population in Blue Nile separately. Insecurity, telecommunications disruptions and power outages limited data collection and verification, so the figures may be revised.",
+      "desc_ar": "تقدّر المنظمة الدولية للهجرة أن تصاعد انعدام الأمن في النيل الأزرق تسبّب في نزوح ٢٥٧٬٠٢٠ شخصاً من ٥٢٬١٤١ أسرة بين ١١ يناير و٢٥ نوفمبر ٢٠٢٦. وزاد التقدير التراكمي إلى أكثر من ضعفي الرقم الوارد في تحديث ١٥ أكتوبر، والبالغ ١١٩٬٧٨٢ شخصاً. ويميّز التقرير بين مناطق المنشأ ووجهات النزوح، ويرصد وصول نازحين إلى مواقع داخل النيل الأزرق وفي ولايات أخرى. ويتتبّع التقرير النزوح المرتبط بهذا التصعيد، فيما تنشر المنظمة رقماً منفصلاً لإجمالي النازحين في الولاية. وقد حدّت الظروف الأمنية وتعطّل الاتصالات وانقطاع الكهرباء من جمع البيانات والتحقّق منها، لذلك قد تُراجع الأرقام.",
+      "tags": [
+        "Humanitarian"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original publisher source linked."
+    },
+    {
+      "title": "Strengthening disease surveillance in Sudan through digital tools and frontline epidemiology training",
+      "title_ar": "تعزيز ترصّد الأمراض في السودان بالأدوات الرقمية وتدريب العاملين الميدانيين في علم الوبائيات",
+      "author": "World Health Organization Regional Office for the Eastern Mediterranean",
+      "author_ar": "المكتب الإقليمي لمنظمة الصحة العالمية لشرق المتوسط",
+      "year": "2026",
+      "publication_date": "2026-12-10",
+      "source": "https://www.emro.who.int/sdn/sudan-news/strengthening-disease-surveillance-in-sudan-through-digital-tools-and-frontline-epidemiology-training.html",
+      "desc": "WHO reports that it supplied communications and information technology equipment to 100 health facilities across Sudan’s 18 states, with African Development Bank support. It also trained 30 health workers from Sennar and Gedaref in field epidemiology. The programme aims to make disease alerts easier to transmit and investigate where routine surveillance is still largely paper-based. WHO says reporting from designated surveillance sites remained incomplete and often delayed. The update documents equipment delivery and training. It provides no measured change in the time from detection to response.",
+      "desc_ar": "تفيد منظمة الصحة العالمية بأنها زوّدت ١٠٠ مرفق صحي في ولايات السودان الثماني عشرة بمعدات لتقنية المعلومات والاتصالات، بدعم من البنك الأفريقي للتنمية. كما درّبت ٣٠ عاملاً صحياً من سنار والقضارف في علم الوبائيات الميداني. ويهدف البرنامج إلى تسهيل إرسال التنبيهات المتعلقة بالأمراض والتحقيق فيها، في وقت لا يزال فيه الترصّد الروتيني يعتمد إلى حد كبير على الورق. وتذكر المنظمة أن البلاغات من مواقع الترصّد المحددة ظلّت ناقصة وكثيراً ما تأخرت. ويوثّق التحديث تسليم المعدات وإجراء التدريب، ولا يقدّم قياساً للتغيّر في الزمن بين اكتشاف الحالات والاستجابة لها.",
+      "tags": [
+        "Health",
+        "Humanitarian"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original publisher source linked."
+    },
+    {
       "title": "From Safety Risks to Action — Gender-Based Violence Safety Audit, Tawila Locality, North Darfur",
       "title_ar": "من مخاطر السلامة إلى العمل — تدقيق مخاطر العنف القائم على النوع الاجتماعي في محلية طويلة بشمال دارفور",
       "author": "Gender-Based Violence Area of Responsibility",
