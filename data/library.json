@@ -1,6 +1,46 @@
 {
   "books": [
     {
+      "title": "Digitalization of Nature-Based Solutions for Fragile, and Conflict-Affected Settings",
+      "title_ar": "رقمنة الحلول القائمة على الطبيعة في البيئات الهشّة والمتأثرة بالنزاع",
+      "author": "Muhammad Khalifa, Wolde Mekuria, Richard Bowd and Sandra Ruckstuhl",
+      "author_ar": "محمد خليفة، وولدي ميكوريا، وريتشارد باود، وساندرا روكشتول",
+      "year": "2026",
+      "publication_date": "2026-12-16",
+      "source": "https://cgspace.cgiar.org/server/api/core/bitstreams/67398c6c-e709-44bc-a065-c9f61aca8506/content",
+      "desc": "The authors propose combining data on displacement, satellite observations, climate forecasts and community knowledge to plan nature-based water interventions in conflict-affected settings. Their approach would help teams revisit where and when to intervene as people move and pressure on water and land changes. They emphasize involving communities and considering who can access resources, since an intervention can aggravate existing disputes if it overlooks those dynamics. The brief presents a proposed approach and a roadmap for testing it. It has not been independently peer reviewed and does not establish the impact of a completed rollout.",
+      "desc_ar": "يقترح الباحثون الجمع بين بيانات النزوح والرصد بالأقمار الصناعية والتنبؤات المناخية والمعرفة المحلية لتخطيط تدخلات مائية قائمة على الطبيعة في البيئات المتأثرة بالنزاع. ويساعد النهج المقترح فرق العمل على مراجعة أماكن التدخل وتوقيته مع تحرّك السكان وتغيّر الضغوط على المياه والأراضي. ويؤكّد الباحثون أهمية إشراك المجتمعات المحلية ومراعاة من يستطيع الوصول إلى الموارد، لأن إغفال هذه العوامل قد يفاقم الخلافات القائمة. ويعرض الموجز نهجاً مقترحاً وخطوات لاختباره. ولم يخضع لمراجعة علمية مستقلة، ولا يقيس أثر تطبيق مكتمل.",
+      "tags": [
+        "Water",
+        "Environment & Climate"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "IWMI policy brief. Original publication carries CC BY 4.0."
+    },
+    {
+      "title": "Joint statement — Urgent action needed to avert a worsening food and nutrition catastrophe in Sudan",
+      "title_ar": "بيان مشترك — دعوة عاجلة لتفادي تفاقم كارثة الغذاء والتغذية في السودان",
+      "author": "Senior Team of Sudan’s Preparedness Plan for Food and Nutrition Security Crises",
+      "author_ar": "الفريق القيادي لخطة التأهّب لأزمات الأمن الغذائي والتغذوي في السودان",
+      "year": "2026",
+      "publication_date": "2026-12-19",
+      "source": "https://reliefweb.int/report/sudan/joint-statement-urgent-action-needed-avert-worsening-food-and-nutrition-catastrophe-sudan",
+      "desc": "The team overseeing Sudan’s food and nutrition crisis preparedness plan calls for US$1.35 billion and prioritizes 3.7 million people with acute needs, especially in Darfur, Kordofan and Blue Nile. It says all warning thresholds in the plan have been crossed and calls for immediate assistance alongside support for the next planting season and for farming and pastoral livelihoods. The statement also urges donors to work through local responders where possible. The budget is a funding request and the population figure identifies the appeal’s priority group. The statement gives no results on funds raised or assistance delivered.",
+      "desc_ar": "يدعو الفريق المشرف على خطة التأهّب لأزمات الأمن الغذائي والتغذوي في السودان إلى توفير ١٫٣٥ مليار دولار أميركي، ويعطي الأولوية لـ٣٫٧ ملايين شخص يواجهون احتياجات حادّة، ولا سيما في دارفور وكردفان والنيل الأزرق. ويذكر الفريق أن جميع عتبات الإنذار في الخطة قد تم تجاوزها، ويدعو إلى تقديم المساعدة العاجلة بالتوازي مع دعم الموسم الزراعي المقبل وسبل عيش المزارعين والرعاة. كما يحثّ البيان المانحين على العمل عبر جهات الاستجابة المحلية حيثما أمكن. ويمثّل المبلغ طلباً للتمويل، ويحدّد عدد الأشخاص الفئة ذات الأولوية في النداء. ولا يعرض البيان حصيلة التمويل المحصّل أو المساعدات المقدّمة.",
+      "tags": [
+        "Food",
+        "Humanitarian"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original statement posted by OCHA and the UN Resident and Humanitarian Coordinator in Sudan."
+    },
+    {
       "title": "Sudan — Complex Emergency, Revised Emergency Appeal MDRSD033, Revision 3",
       "title_ar": "السودان — حالة طوارئ معقّدة، النداء الطارئ المنقّح MDRSD033، المراجعة الثالثة",
       "author": "International Federation of Red Cross and Red Crescent Societies",
