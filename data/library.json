@@ -1,6 +1,46 @@
 {
   "books": [
     {
+      "title": "Advancing Multi-Risk Early Warning in Fragile Contexts — Methodological Insights from Sudan",
+      "title_ar": "تطوير الإنذار المبكر لمخاطر متعددة في السياقات الهشّة — دروس منهجية من السودان",
+      "author": "Abuelgasim Musa and colleagues",
+      "author_ar": "أبو القاسم موسى وزملاؤه",
+      "year": "2026",
+      "citation": "EGU General Assembly 2026, abstract EGU26-1267, updated 8 December 2026.",
+      "source": "https://doi.org/10.5194/egusphere-egu26-1267",
+      "desc": "Sudanese agencies and CIMA Research Foundation describe how they combined weather forecasts with information about people and assets exposed to floods, drought and other hazards. Their project put a forecasting system into operation with a three-kilometre grid and forecasts up to 72 hours ahead. It also brought observation stations back into service, introduced a drought monitoring framework and set up a joint operations room. The authors identify clearer warnings for communities as the next step. The conference abstract reports lessons from flood cases in 2024 and 2025. It gives no numerical evaluation of forecast accuracy or losses avoided. This source is a conference abstract.",
+      "desc_ar": "تعرض جهات سودانية ومؤسسة «سيما» للبحوث كيف جمعت بين التنبؤات الجوية والمعلومات عن السكان والأصول المعرّضة للفيضانات والجفاف وأخطار أخرى. وشغّل المشروع نظاماً للتنبؤ بدقة مكانية تبلغ ثلاثة كيلومترات ولمدة تصل إلى ٧٢ ساعة مقدّماً. كما أعاد محطات رصد إلى الخدمة، ووضع إطاراً لمتابعة الجفاف، وأنشأ غرفة عمليات مشتركة. ويحدّد الباحثون إعداد تحذيرات أوضح للمجتمعات المحلية بوصفه الخطوة التالية. ويعرض ملخّص المؤتمر دروساً من حالات فيضانات في ٢٠٢٤ و٢٠٢٥، ولا يقدّم تقييماً رقمياً لدقة التنبؤات أو للخسائر التي أمكن تفاديها. المصدر ملخّص مؤتمر.",
+      "tags": [
+        "Climate",
+        "Environment & Climate"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original abstract linked, licensed CC BY 4.0."
+    },
+    {
+      "title": "Rights of Children Born as a Result of Rape in Sudan",
+      "title_ar": "حقوق الأطفال المولودين نتيجة الاغتصاب في السودان",
+      "author": "UNFPA Sudan",
+      "author_ar": "صندوق الأمم المتحدة للسكان في السودان",
+      "year": "2026",
+      "publication_date": "2026-12-10",
+      "source": "https://sudan.unfpa.org/en/publications/rights-children-born-result-rape-sudan",
+      "desc": "UNFPA Sudan commissioned this study to examine the legal protections available to children born as a result of rape and the barriers their mothers face in accessing services and justice. The publisher describes a review of Sudanese legislation, Islamic jurisprudence and international human rights instruments, supplemented by field consultations. It identifies a lack of specific legal provisions for these children and recommends making birth registration easier, strengthening legal safeguards and connecting health, legal and protection services while respecting survivors’ autonomy. The work addresses legal and institutional barriers. The publisher’s summary provides no estimate of how many families are affected or how often registration is refused. This summary draws on the publisher’s synopsis.",
+      "desc_ar": "كلّف صندوق الأمم المتحدة للسكان في السودان بإعداد هذه الدراسة لفحص الحماية القانونية المتاحة للأطفال المولودين نتيجة الاغتصاب، والعقبات التي تواجه أمهاتهم في الوصول إلى الخدمات والعدالة. ويشير الصندوق إلى أن الدراسة تراجع التشريعات السودانية والفقه الإسلامي والصكوك الدولية لحقوق الإنسان، وتستند أيضاً إلى مشاورات ميدانية. وتحدّد غياب أحكام قانونية خاصة بهؤلاء الأطفال، وتوصي بتيسير تسجيل المواليد وتعزيز الضمانات القانونية وربط الخدمات الصحية والقانونية وخدمات الحماية مع احترام حق الناجيات في اتخاذ قراراتهن. وتتناول الدراسة العقبات القانونية والمؤسسية، ولا يورد ملخّص الناشر تقديراً لعدد الأسر المتضرّرة أو لمدى تكرار رفض التسجيل. يستند هذا العرض إلى ملخّص الناشر.",
+      "tags": [
+        "Governance & Politics",
+        "Humanitarian"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Publisher page linked. Reuse terms unverified."
+    },
+    {
       "title": "The Meroitic townsite of Kedurma 2023 — new findings from the excavations of the cemetery",
       "title_ar": "موقع كدُرمة المروي في ٢٠٢٣ — نتائج جديدة من حفريات المقبرة",
       "author": "Mohamed Bashir and Claude Rilly",
