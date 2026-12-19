@@ -3125,3 +3125,15 @@ Added the approved English and Arabic summaries for the UNESCO Transitional Educ
 ## Approved IOM needs assessment and Federal Register notice
 
 Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Assessment (MSNA) 2026 and U.S. Federal Register document 2026-25758. Both link to their original institutional pages. Catalog 623 → 625. The Federal Register summary attributes its effective date to the published notice.
+
+## 19 December 2026 — When Diesel Gets Dearer, Who Pays for Sudan’s Food?
+
+**Category:** Development. **Status:** IDEA. **Research:** Initial sources verified. **Draft:** Not started. **Review:** Not ready. **Approved:** No. **Published:** No.
+
+**Proposed angle:** Follow sorghum from farm to mill to market to see where higher diesel costs reach households. Compare two markets with consistent coverage and test whether differences track fuel, freight, local shortages, harvest timing or exchange-rate depreciation. Ask who absorbs the cost when retail prices rise faster than farm-gate prices or wages.
+
+**Evidence:** Kandaka’s Library lists [IFPRI’s December policy note](https://hdl.handle.net/10568/186832) and [IFPRI’s November market monitoring report](https://sudan.ifpri.info/5-price-and-availability-reports/). The policy note reports that diesel prices nearly doubled and sorghum prices more than tripled from early February to late September in its series. These are concurrent movements. The data in the note do not quantify the contribution of diesel, the Iran war or other individual drivers. November monitoring reports further staple/input price increases and uneven availability across monitored markets. Merchant responses describe the survey sample.
+
+**Research requirements:** Check market and week coverage, price units and official versus parallel-market fuel prices before comparing series. Seek comparable farm-gate and retail prices, freight or milling charges, harvest timing and wage data. Mark missing links openly. Compare the likely reach, delivery cost and leakage risks of targeted transport or farm-input support and household cash assistance, with locally maintainable measures to reduce diesel exposure over time. Support any proposed intervention with case evidence and identify who could deliver and monitor it.
+
+**Next action:** Build a matched two-market price comparison and use the evidence to prepare an English review draft.
