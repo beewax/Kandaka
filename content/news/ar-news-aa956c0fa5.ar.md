@@ -17,9 +17,12 @@ geography:
 language: ar
 status: Reporting
 cluster_id: 858336fc31a1
-corroboration_count: 1
+corroboration_count: 2
 draft: false
 author: O Mohamed
+related_sources:
+- source: سودانايل
+  link: https://sudanile.com/%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d9%80%d9%82%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d9%85%d8%b3%d9%80%d8%aa%d8%a8%d8%a7%d8%ad-%d9%88%d8%a7%d9%84%d8%ab%d9%80%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%ba%d9%80
 clabel: الحرب والأمن
 ---
 

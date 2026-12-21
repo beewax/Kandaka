@@ -16,12 +16,9 @@ geography:
 language: ar
 status: Reporting
 cluster_id: b4fdea324dad
-corroboration_count: 2
+corroboration_count: 1
 draft: false
 author: صحيفة التغيير
-related_sources:
-- source: سودانايل
-  link: https://sudanile.com/%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-%d8%b5%d8%ba%d9%8a%d8%b1%d8%a9-%d8%b9%d9%86-%d9%81%d8%b3%d8%a7%d8%af-%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a8%d9%88%d8%b1%d8%aa%d8%b3%d9%88%d8%af%d8%a7%d9%86
 clabel: سياسة
 ---
 

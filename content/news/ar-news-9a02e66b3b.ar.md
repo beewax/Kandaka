@@ -16,9 +16,12 @@ geography:
 language: ar
 status: Reporting
 cluster_id: 5ab67f80a422
-corroboration_count: 1
+corroboration_count: 2
 draft: false
 author: صحيفة التغيير
+related_sources:
+- source: سودانايل
+  link: https://sudanile.com/%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d9%88%d8%a7%d9%84%d8%ae%d8%b1%d8%a7%d8%a8-%d8%a8%d9%8a%d9%86-%d9%85%d9%86%d8%b8%d8%b1%d9%8e%d8%a9-%d8%a7%d9%84%d8%a3%d9%81%d9%86%d8%af%d9%8a%d8%a9-%d9%88%d9%85
 clabel: الحرب والأمن
 ---
 
