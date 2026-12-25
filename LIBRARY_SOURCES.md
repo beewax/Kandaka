@@ -1,3 +1,13 @@
+## 25 December 2026 — Five Sudan sources / خمسة مصادر عن السودان
+
+Five bilingual records added as original-source links; no PDFs downloaded or hosted. Catalogue: 661 → 666.
+
+- [Sudan: Smuggling and refugee flows shift amid conflict stalemate](https://globalinitiative.net/wp-content/uploads/2026/12/Matt-Herbert-Reem-Abbas-Sudan-Smuggling-and-refugee-flows-shift-amid-conflict-stalemate-GI-TOC-December-2026.pdf) — All rights reserved. Link only; no PDF copied or hosted.
+- [Arsenal Upgrades: MANPADS, the RSF, and the War in Sudan](https://www.smallarmssurvey.org/resource/arsenal-upgrades-manpads-rsf-and-war-sudan) — © Small Arms Survey. Its terms of use require permission to reproduce. Link only.
+- [A History of Outsourced Violence: The Rise of the Rapid Support Forces, Libyan National Army, and Wagner Group](https://www.smallarmssurvey.org/resource/outsourced-violence-rise-of-rsf-libyan-national-army-and-wagner) — © Small Arms Survey. Its terms of use require permission to reproduce. Link only.
+- [Sudan Risk Analysis (2026)](https://www.acaps.org/fileadmin/Data_Product/Main_media/20260513_ACAPS_Sudan_-_Risk_analysis__2026_.pdf) — CC BY-NC-ND 4.0 per acaps.org/en/copyright (ACAPS-branded products). Unchanged non-commercial copy could be hosted; link only for now.
+- [The Hollowed Earth](https://www.wvi.org/Hollowed-Earth) — All rights reserved. Link only; no PDF copied or hosted.
+
 ## 22 November 2026 — Tuti, Sennar and Sudan Memory original links / إضافات توتي وسنار وذاكرة السودان
 
 Three deduplicated bilingual research records added as original-article links; **no PDFs downloaded, copied or published**, and no article manuscript approved. Catalogue: 585 → 588. Review levels and rights recorded per entry.
