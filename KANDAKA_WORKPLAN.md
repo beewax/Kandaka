@@ -623,3 +623,7 @@ Live galleries https://kandaka.com/images/ and https://kandaka.com/ar/images/ ; 
 Two reviewed pairs published, Kerma Museum city model photographed by Matthias Gehricke on 27 December 2018, and Grand Hotel Khartoum pool courtyard credited to Grandhotelsudan with unknown capture date and confirmed 26 March 2023 upload. Original images, complete bilingual captions, alt, attribution and CC BY-SA 4.0 links verified. Release d231c97809ef86aa82673e177176e03bb35c8f78, matching ready Netlify 6af88ef96cd19ca6ed9ae835, actual 16:41:29.134 UTC, verified 16:41:40.872335 UTC. Evidence docs/photo-weekly-2026-11-14.md. Four candidates reviewed; Kordofan location still unresolved, Second Line Scene explicitly New Orleans and excluded. Article, artwork, Library and automation state unchanged.
 
 نُشرت صورتا مجسّم كرمة وفناء الفندق باللغتين، مع بيان عدم تأكد تاريخ التقاط صورة الفندق. بقيت باخرة كردفان قيد التحقق، ومشهد الموكب من نيو أورلينز خارج نطاق صور السودان.
+
+## 25 December 2026: IFPRI–UNDP report PDF
+
+Owner-approved hosted PDF of the IFPRI–UNDP enterprise report. Record in LIBRARY_SOURCES.md.
