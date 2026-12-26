@@ -3151,4 +3151,4 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 - [English edition](https://kandaka.com/development/sudan-diesel-and-food-prices/)
 - [Arabic edition](https://kandaka.com/ar/development/sudan-diesel-and-food-prices/)
 
-**Next action:** The next substantive article is eligible no earlier than 28 December 2026, 10:07 a.m. Chicago, 48 hours after this deployment, subject to article-specific approval and any later actual release.
+**Next action:** The next substantive article is eligible no earlier than 28 December 2026 at `2026-12-28T16:07:33.586Z` (10:07:33.586 a.m. Chicago), 48 hours after this deployment, subject to article-specific approval and any later actual release.
