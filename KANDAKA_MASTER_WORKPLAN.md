@@ -3164,3 +3164,9 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 **Research anchors:** [Sudan Health Cluster Darfur assessment](https://healthcluster.who.int/newsroom/news/item/14-12-2026-a-health-cluster-mission-to-darfur-spotlights-progress-and-challenges-in-health-care), [UNDP solar skills and maintenance evidence](https://www.undp.org/sites/g/files/zskgke326/files/2026-11/undp_solar_energy_report.pdf#page=11), [UNDP agrifood analysis](https://www.undp.org/sudan/publications/restoring-trade-and-livelihoods-sudans-agri-food-and-market-resilience-analysis-samra), [UNESCO education plan review](https://www.unesco.org/en/articles/successful-review-cairo-puts-sudans-transitional-education-plan-track-decisive-final-year) and [SAMA learning centres](https://sama-sd.org/learning/).
 
 **Next action:** Review the private English draft with the owner before preparing an Arabic edition or a publication package.
+
+## 26 December 2026 — Midjourney approved for editorial illustrations
+
+The owner added [Midjourney](https://www.midjourney.com/) as an approved image-generation option for Kandaka and selected it for the first cover of **When Diesel Gets Dearer, Who Pays for Sudan’s Food?** in English and Arabic. Observe the existing article-specific cover review. Record the provider, selected artwork and localized alt text and label the final cover as an AI-generated editorial illustration.
+
+The published diesel article has no article cover. Its inline Meroë book promotion supplies the image the owner flagged. Proposed cover subject is a sack of sorghum beside a diesel container in a contemporary Sudanese grain market. Artwork awaits user generation through Midjourney’s supported workflow. No replacement cover deployed.
