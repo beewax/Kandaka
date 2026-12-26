@@ -3128,7 +3128,7 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 
 ## 19 December 2026 — When Diesel Gets Dearer, Who Pays for Sudan’s Food?
 
-**Category:** Development. **Status:** APPROVED FOR PUBLICATION. **Research:** Two-market comparison and source review complete. **Draft:** English and Arabic editions complete. **Review:** Owner approved both editions. **Approved:** Yes, 26 December 2026. **Published:** Awaiting verified Netlify production deployment.
+**Category:** Development. **Status:** PUBLISHED AND VERIFIED. **Research:** Two-market comparison and source review complete. **Draft:** English and Arabic editions complete. **Review:** Owner approved both editions. **Approved:** Yes, 26 December 2026. **Published:** Yes, 26 December 2026.
 
 **Proposed angle:** Follow sorghum from farm to mill to market to see where higher diesel costs reach households. Compare two markets with consistent coverage and test whether differences track fuel, freight, local shortages, harvest timing or exchange-rate depreciation. Ask who absorbs the cost when retail prices rise faster than farm-gate prices or wages.
 
@@ -3146,4 +3146,9 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 
 **Publication approval (26 December 2026):** The owner replied “yes” to the explicit request to publish both reviewed editions. The release files preserve the full article bodies, 12 source links per language and the three-date price table. The reviewed package includes no cover. Checked the preceding substantive article, Tuti Island flood watch, live in both languages with a 19 December publication date. The 48-hour release interval has passed.
 
-**Next action:** Verify the production deployment, both live editions and their listings before marking the article published.
+**Verified production publication (26 December 2026):** Netlify production deploy [6b2fe5f55a8fa1596c830ae6](https://6b2fe5f55a8fa1596c830ae6--kandaka.netlify.app) matched release commit `131bfd5ee91c10f3a9c8b7ccbb30c79169565e64` and published at 2026-12-26T16:07:33.586Z (10:07 a.m. Chicago). At 2026-12-26T16:08:22.298Z, independently verified both complete editions on kandaka.com and the immutable deploy: titles and bodies matching the bilingual review, all market-table values and 12 source links per edition, Arabic RTL, reciprocal translation links, and each language’s home and Development listings.
+
+- [English edition](https://kandaka.com/development/sudan-diesel-and-food-prices/)
+- [Arabic edition](https://kandaka.com/ar/development/sudan-diesel-and-food-prices/)
+
+**Next action:** The next substantive article is eligible no earlier than 28 December 2026 at `2026-12-28T16:07:33.586Z` (10:07:33.586 a.m. Chicago), 48 hours after this deployment, subject to article-specific approval and any later actual release.
