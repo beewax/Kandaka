@@ -3152,3 +3152,15 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 - [Arabic edition](https://kandaka.com/ar/development/sudan-diesel-and-food-prices/)
 
 **Next action:** The next substantive article is eligible no earlier than 28 December 2026 at `2026-12-28T16:07:33.586Z` (10:07:33.586 a.m. Chicago), 48 hours after this deployment, subject to article-specific approval and any later actual release.
+
+## 26 December 2026 — B07: What Degrees and Vocations Should Sudanese Study Abroad?
+
+**Category:** Development. **Status:** DRAFT. **Research:** Initial source review complete. **Draft:** English review copy complete. **Review:** Awaiting owner review. **Approved:** No. **Published:** No.
+
+**Commission and proposed thesis:** The owner requested research on B07 and the English draft first, including priority degrees, technical skills and how graduates can use them in Sudan. Begin with district health and reliable water/power, followed by agriculture and food systems, safe repair and reconstruction, and teacher/trainer development where funded placements exist. These are recovery priorities proposed from sector evidence, with state-specific placement needs to be checked and no national occupational quotas inferred.
+
+**Training and placement:** Help interrupted students finish through safe supervised placements or recognized credits. Compare specialist study abroad, short placements for people already qualified and paid local or regional apprenticeships. Give Sudanese employers and training institutions a named, funded role in applying and passing on skills. Include remote contribution and short voluntary visits when safe in-country employment is unavailable. Track graduates, service outcomes and capacity to train others at six and twelve months.
+
+**Research anchors:** [Sudan Health Cluster Darfur assessment](https://healthcluster.who.int/newsroom/news/item/14-12-2026-a-health-cluster-mission-to-darfur-spotlights-progress-and-challenges-in-health-care), [UNDP solar skills and maintenance evidence](https://www.undp.org/sites/g/files/zskgke326/files/2026-11/undp_solar_energy_report.pdf#page=11), [UNDP agrifood analysis](https://www.undp.org/sudan/publications/restoring-trade-and-livelihoods-sudans-agri-food-and-market-resilience-analysis-samra), [UNESCO education plan review](https://www.unesco.org/en/articles/successful-review-cairo-puts-sudans-transitional-education-plan-track-decisive-final-year) and [SAMA learning centres](https://sama-sd.org/learning/).
+
+**Next action:** Review the private English draft with the owner before preparing an Arabic edition or a publication package.
