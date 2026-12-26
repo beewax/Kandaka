@@ -3128,7 +3128,7 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 
 ## 19 December 2026 — When Diesel Gets Dearer, Who Pays for Sudan’s Food?
 
-**Category:** Development. **Status:** DRAFT. **Research:** Two-market comparison and source review complete. **Draft:** English and Arabic review copies complete. **Review:** Awaiting owner review of Arabic edition. **Approved:** No. **Published:** No.
+**Category:** Development. **Status:** APPROVED FOR PUBLICATION. **Research:** Two-market comparison and source review complete. **Draft:** English and Arabic editions complete. **Review:** Owner approved both editions. **Approved:** Yes, 26 December 2026. **Published:** Awaiting verified Netlify production deployment.
 
 **Proposed angle:** Follow sorghum from farm to mill to market to see where higher diesel costs reach households. Compare two markets with consistent coverage and test whether differences track fuel, freight, local shortages, harvest timing or exchange-rate depreciation. Ask who absorbs the cost when retail prices rise faster than farm-gate prices or wages.
 
@@ -3144,4 +3144,6 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 
 **Bilingual preview (26 December 2026):** Saved a private HTML review copy of the existing English and Arabic drafts. Verified both article bodies, quoted prices and 12 source links per edition against the review copies. The latest comparable two-market observation verified in this pass is 17 December. A newer Gedaref bulletin on 23 December quotes Feterita at SDG 1.95–2.00 million per ardab. This is a single-market, named-variety series with a different unit and was left out of the paired table.
 
-**Next action:** Obtain owner feedback on the Arabic draft and explicit article-specific approval before scheduling a release.
+**Publication approval (26 December 2026):** The owner replied “yes” to the explicit request to publish both reviewed editions. The release files preserve the full article bodies, 12 source links per language and the three-date price table. The reviewed package includes no cover. Checked the preceding substantive article, Tuti Island flood watch, live in both languages with a 19 December publication date. The 48-hour release interval has passed.
+
+**Next action:** Verify the production deployment, both live editions and their listings before marking the article published.
