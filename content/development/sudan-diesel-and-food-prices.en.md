@@ -7,6 +7,11 @@ translationKey: "sudan-diesel-and-food-prices"
 date: "2026-12-26T10:03:10-06:00"
 draft: false
 tags: ["Sudan", "food prices", "diesel", "sorghum"]
+cover:
+  image: "/images/uploads/sudan-diesel-and-food-prices-leonardo.jpg"
+  alt: "An open sack of sorghum beside a blue diesel can, with a grain truck in the background."
+  caption: "AI-generated editorial illustration created with Leonardo.Ai."
+  relative: false
 ---
 
 On 12 November 2026, a sack of sorghum quoted in Atbara cost 40,000 Sudanese pounds more than one quoted in Gedaref. By 17 December, the difference had reached 650,000 pounds. Atbara’s quoted diesel was 14 percent dearer than Gedaref’s that day, while its sorghum was 65 percent dearer. A cheaper gallon could help, but a family buying grain also needs a market that can replenish its stocks.
