@@ -3167,6 +3167,8 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 
 **Research anchors:** [Sudan Health Cluster Darfur assessment](https://healthcluster.who.int/newsroom/news/item/14-12-2026-a-health-cluster-mission-to-darfur-spotlights-progress-and-challenges-in-health-care), [UNDP solar skills and maintenance evidence](https://www.undp.org/sites/g/files/zskgke326/files/2026-11/undp_solar_energy_report.pdf#page=11), [UNDP agrifood analysis](https://www.undp.org/sudan/publications/restoring-trade-and-livelihoods-sudans-agri-food-and-market-resilience-analysis-samra), [UNESCO education plan review](https://www.unesco.org/en/articles/successful-review-cairo-puts-sudans-transitional-education-plan-track-decisive-final-year) and [SAMA learning centres](https://sama-sd.org/learning/).
 
+**English review revision (26 December 2026):** Added documented wartime overseas placements for interrupted animal production and laboratory studies in Türkiye and medical fellowship training in Egypt. The draft asks institutions to confirm the exact missing module, supervisor and credit before funding travel. It explains how to expand provision in Sudan through regional rotations, restored workshops, paid instructors and assessed vocational apprenticeships, using the cardiology, labour-market and Aroma Agricultural School examples. It does not infer a nationwide list of unavailable programmes from these cases.
+
 **Next action:** Review the private English draft with the owner before preparing an Arabic edition or a publication package.
 
 ## 26 December 2026 — Midjourney approved for editorial illustrations
