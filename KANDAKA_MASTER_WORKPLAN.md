@@ -3142,4 +3142,6 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 
 **Arabic review (19 December 2026):** Owner directed continuation in response to the request to prepare the Arabic edition for review. Prepared a private right-to-left Arabic draft from English review revision 1. The comparison table, prices and underlying source links match the English copy.
 
+**Bilingual preview (26 December 2026):** Saved a private HTML review copy of the existing English and Arabic drafts. Verified both article bodies, quoted prices and 12 source links per edition against the review copies. The latest comparable two-market observation verified in this pass is 17 December. A newer Gedaref bulletin on 23 December quotes Feterita at SDG 1.95–2.00 million per ardab. This is a single-market, named-variety series with a different unit and was left out of the paired table.
+
 **Next action:** Obtain owner feedback on the Arabic draft and explicit article-specific approval before scheduling a release.
