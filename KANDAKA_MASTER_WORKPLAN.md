@@ -3161,7 +3161,7 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 
 ## 26 December 2026 — B07: What Degrees and Vocations Should Sudanese Study Abroad?
 
-**Category:** Development. **Status:** APPROVED, RELEASE PENDING. **Research:** Draft sources reviewed; final refresh due before release. **Draft:** English and Arabic site files prepared. **Review:** Owner approved the expanded article. **Approved:** Yes, 26 December 2026. **Published:** No.
+**Category:** Development. **Status:** APPROVED AND SCHEDULED. **Research:** Draft sources reviewed; final refresh due before release. **Draft:** English and Arabic site files prepared. **Review:** Owner approved the expanded article. **Approved:** Yes, 26 December 2026. **Published:** No.
 
 **Commission and proposed thesis:** The owner requested research on B07 and the English draft first, including priority degrees, technical skills and how graduates can use them in Sudan. Begin with district health and reliable water/power, followed by agriculture and food systems, safe repair and reconstruction, and teacher/trainer development where funded placements exist. These are recovery priorities proposed from sector evidence, with state-specific placement needs to be checked and no national occupational quotas inferred.
 
@@ -3175,7 +3175,7 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 
 **Publication approval (26 December 2026):** The owner approved the expanded ten-year B07 article for publication and reaffirmed the standing instruction to update articles when material research arrives. Use the reviewed English narrative and its faithful Arabic edition under `content/development/sudan-education-superpower.{en,ar}.md`. Release the approved text package with its localized description and tags. Both editions contain 26 shared sources and the same budget and phases. English and Arabic file SHA-256 values before release metadata: `57ed309e64d86723bf8ccb306e8048f2ad323a01ae9211dddbbad7d0f5e0c8f1` and `e777ce69ae30641e13be4d14e2a201526e3b894453277fe73e788463e2f0813a`. Verified the two prospective routes return 404 and both rendered drafts show the six sections, two tables and reciprocal source order; Arabic draft preview uses RTL. Before clearing both draft flags, refresh key sources and recheck the latest substantive production deployment. On current evidence, the 48-hour gate from the diesel article opens on 28 December at 10:07:33.586 a.m. Chicago time (`2026-12-28T16:07:33.586Z`), subject to any later substantive release. Record actual production time and both verified URLs after release.
 
-**Next action:** Run the approved bilingual release once the 48-hour gate clears and production checks pass.
+**Scheduled release:** 28 December 2026 at 10:15 a.m. Chicago time (`2026-12-28T16:15:00Z`). Active one-time release task `Automation_0544098b68cc8191ad8c7803696cce88` is authorized for the B07 bilingual pair only. It checks the latest substantive publication before release, requeues if the 48-hour gate moves, and records actual production verification. Research follow-up uses the active Friday Kandaka research brief `Automation_35cfa0779818819198f147c3c8e20e55`.
 
 **Research follow-up:** Include B07 in the active research brief under the standing update policy.
 
