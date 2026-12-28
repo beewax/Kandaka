@@ -1,8 +1,8 @@
 ---
-title: A Ten-Year Plan to Make Sudan a Leader in Education
+title: Educating Sudan for an Industrial Future
 author: Kandaka
 category: Development
-description: A ten-year plan, 2027–2036, from early childhood to advanced industry and lifelong learning
+description: Kandaka’s proposal for 2027–2036 connects school, apprenticeships and university research to the work of keeping Sudan’s farms, workshops and factories running.
 translationKey: sudan-education-superpower
 date: "2026-12-28T16:21:43.000Z"
 draft: false
@@ -14,9 +14,23 @@ tags:
 - industry
 ---
 
-A child starting school in Sudan in 2027 will still be young in 2036. A mechanic displaced by the war may need work this year. A surgeon who lost access to an operating theatre may need one supervised rotation to finish training. A filmmaker may need a sound crew and a workshop to build sets. A country that can serve all four is building something more durable than a scholarship programme.
+*A Ten-Year National Education and Industrial Development Strategy*
 
-Sudan should aim to become a country that can teach people throughout their lives, solve problems through its own institutions and eventually attract students from its neighbours. That ambition starts with the present emergency. In December 2026, UNESCO reported that the 2025–2027 Transitional Education Plan cost US$580 million and faced a US$394 million funding gap. With available funds, it expected to reach just over two million children by the end of 2027 against a target of 7.5 million. A ten-year strategy should start from that plan and protect the money that keeps teachers paid and children learning. [UNESCO’s December review](https://www.unesco.org/en/articles/successful-review-cairo-puts-sudans-transitional-education-plan-track-decisive-final-year)
+Kandaka’s proposal for 2027–2036 connects school, apprenticeships and university research to the work of keeping Sudan’s farms, workshops and factories running.
+
+**Correction.** English is already taught in Sudan. The earlier edition left that unclear and omitted the intermediate stage. This revision explains where English is taught, how pupils progress and which changes Kandaka proposes.
+
+Imagine a sesame press in El Obeid that stops halfway through an order. The owner needs someone who can trace a fault, someone who can tell whether a replacement part made across town will fit, and someone who can check the oil before the next batch goes out. If the same fault brings the press to a halt next season, a fourth person matters just as much. Who taught the next mechanic to recognise it?
+
+Sudan once put the workshop and the teacher’s classroom side by side. The University of Khartoum traces its beginnings in 1902 to Gordon Memorial College, with an industrial school, two higher primary schools and a small teacher training centre. Sudan University of Science and Technology lists institutes for technical teachers, spinning and weaving, mechanical and electrical engineering among its predecessors. Their histories offer a practical starting point. Every investment in machinery needs a corresponding investment in people who can teach others to use and maintain it. [⁽1⁾](https://www.uofk.edu/index.php/about-us/history) [⁽2⁾](https://www.sustech.edu/college/college-of-engineering/about)
+
+## The route from nursery to a profession
+
+Two generations in one family may remember different school systems. The earlier law described two preschool years from age four, eight years of basic education starting at six and three secondary years. Sudan’s transitional plan dates the return to **six years of primary, three of intermediate and three of secondary** to the 2021–22 school year. In a continuous school career that means grades 1–6, 7–9 and 10–12. Closures, displacement and overlapping cohorts make a child’s age an unreliable guide to what they have completed. [⁽3⁾](https://hepo.iesalc.unesco.org/pc/static/countrydocs/cp/2025/sdn/sdn_AccModNSTLi.pdf#page=10) [⁽4⁾](https://www.globalpartnership.org/node/document/download?file=document%2Ffile%2F2025-06-transitional-education-plan-sudan.pdf#page=20)
+
+At secondary level, a pupil may follow an academic or technical course. A technical school preparing pupils for the Sudan School Certificate and a vocational centre assessing a trade can issue different qualifications. A family comparing courses needs to know who examines the student and which doors the award opens. For a diploma or bachelor’s degree, the higher education admissions guide sets general conditions and subject combinations for particular programmes. Check the guide for the applicant’s year before promising a route from a workshop to an engineering degree. [⁽5⁾](https://unevoc.unesco.org/up/HANDBOOK_OF_VOCATIONAL_TRAINING_SYSTEM_IN_SUDAN.pdf#page=15) [⁽6⁾](https://daleel.admission.gov.sd/gobol_conditions.htm) [⁽7⁾](https://daleel.admission.gov.sd/material_acceptance.htm)
+
+A degree can lead to supervised professional practice, specialist training or postgraduate study, depending on the field. A skilled adult who learnt on the job deserves a route back too. We propose practical assessments, short courses to fill gaps and written agreements specifying which credits a college will accept. A mechanic should be able to see before enrolling whether a course counts towards a diploma.
 
 ## Build a system people can re-enter at any age
 
@@ -26,11 +40,43 @@ Sudan should aim to become a country that can teach people throughout their live
 
 **From the first job through retirement.** Give adults access to evening courses, radio and offline materials, libraries and community learning centres. Start with literacy, numeracy, digital access, household finance and trade skills. Let a mechanic, cook or weaver demonstrate competencies already learned at work and earn a recognized qualification. Provide childcare, transport assistance and accessible materials where these determine whether people can attend. Older adults can learn to use digital services, teach a craft or document a community’s oral history. Pay experienced practitioners who teach. [UNESCO Institute for Lifelong Learning](https://www.uil.unesco.org/en/community-learning) · [ILO quality apprenticeship standard](https://www.ilo.org/resource/other/r208-quality-apprenticeships-recommendation-2023)
 
-### Make language part of the budget
+## English is already in the classroom
 
-Start early learning in a language children understand. In multilingual classrooms, find out what families actually speak and recruit teachers or assistants who can work across those languages. Give communities a role in making primers, recordings and accessible materials. Teach Arabic where it is new to learners and use it to expand access to textbooks, exams and services. Keep local-language classroom support as Arabic and English are introduced. Compare literacy and retention by language and district before expanding a model. [World Bank review of language-of-instruction evidence](https://www.worldbank.org/en/topic/education/publication/loud-and-clear-effective-language-of-instruction-policies-for-learning)
+The original SMILE project developed English materials for teaching from grade three. Its Starter series includes books and audio for grades one to three. English also figures in university admissions. A syllabus tells us what teachers are expected to cover. It cannot tell us how many lessons a displaced pupil attended, or whether a teacher had the book and a working audio player. [⁽6⁾](https://daleel.admission.gov.sd/gobol_conditions.htm) [⁽7⁾](https://daleel.admission.gov.sd/material_acceptance.htm) [⁽8⁾](https://sudan.britishcouncil.org/en/programmes/english-programmes/english-education/sudan-modern-integrated-learning-english) [⁽9⁾](https://sudan.britishcouncil.org/en/programmes/english-programmes/english-education/smile-starter-series)
 
-In technical colleges and universities, teach the subject while building the language students will encounter in manuals, research papers and workplaces. An Arabic-medium electrician could learn to read an English equipment manual while training on a real panel. An engineering department can write Arabic lab instructions, keep bilingual glossaries and assess technical competence separately from language proficiency where the accreditor allows it. Fund preparation for English, French, Turkish or other languages required by a host, alongside exam fees, interpretation, visas, travel, housing and disability or family support. Publish the full cost and the language of instruction and assessment before a student accepts a place.
+Teaching English and teaching medicine in English are different decisions. A study at the University of Gezira examined preparations for Arabisation in 1993 and its implementation in medicine from 1994 to 2002. The Faculty of Medicine at the University of Science and Technology identifies English as its main teaching language. Neither example describes every faculty. [⁽10⁾](https://pubmed.ncbi.nlm.nih.gov/16532686/) [⁽11⁾](https://medicine.ust.edu.sd/pages/about-university)
+
+Start with a language the child understands. Where the home language differs from classroom Arabic, fund local-language storybooks and teachers who can bridge the two. Give English teachers time for conversation, listening and feedback. At the press, a useful final task would be to read a manufacturer’s instruction in English, explain it to a colleague in the language they share and write an accurate maintenance entry in Arabic. Score comprehension and workmanship separately.
+
+## The promises in Sudan’s plans
+
+Before South Sudan’s independence, the 1961/62–1970/71 ten-year plan allocated about 27% of public investment to agriculture. A World Bank briefing records that after 1965 the plan ceased to guide policy in practice. Annual development budgets took over. A college could be promised a workshop in a ten-year plan and still find no instructor’s salary in next year’s budget. [⁽12⁾](https://documents1.worldbank.org/curated/en/673701468203650200/pdf/477690PUB0AFR0101OFFICIAL0USE0ONLY1.pdf#page=323) [⁽13⁾](https://thedocs.worldbank.org/en/doc/171781391203301801-0560011972/original/WorldBankGroupArchivesFolder1772637.pdf#page=63)
+
+Within the 2007–2031 national strategy, the second five-year plan of 2012–2016 addressed the loss of oil revenue after secession. FAO’s account links agricultural exports, industrial expansion and education geared to employment. Sudan also produced a general education strategy for 2018–2023. These documents establish an ambition. To judge results we need to know how many graduates found work in their field and stayed employed a year later. [⁽14⁾](https://www.fao.org/faolex/en/documents/LEX-FAOC216268/twenty-five-year-national-strategy-2007-2031-sdn-2007) [⁽15⁾](https://www.fao.org/fileadmin/user_upload/FAO-countries/Sudan/docs/SudanCPF-PoA/SudanCPF-PoA.pdf#page=36) [⁽16⁾](https://www.globalpartnership.org/library/sudan-general-education-sector-strategic-plan-2018-2023)
+
+In December 2026 the Cabinet announced approval of the **2027–2031 five-year strategy** covering production, energy, water and education among other priorities. Approval tells us little about funds reaching a particular college. **Kandaka proposes extending the horizon to 2036**, with a second five years contingent on results from the first. [⁽17⁾](https://sudan.gov.sd/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%85/)
+
+## The skills behind the import bill
+
+In January–September 2026, Sudan imported approximately **US$798 million in machinery and equipment, $480 million in transport equipment, $363 million in medicines and $270 million in textiles**. These preliminary figures, rounded from thousands of dollars, cover nine months of a disrupted economy. They tell us neither the share of demand imports meet nor how much a local factory could save. Opening a new plant may initially increase machinery imports. [⁽18⁾](https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026_0.pdf#page=15)
+
+Start by keeping existing equipment working. Then make replacement parts and process crops where buyers are ready. UNIDO’s recovery programme also emphasises agro-industry and smaller enterprises. These regional proposals would start with a visit to count working machines, qualified instructors and paid places that employers can offer safely. [⁽19⁾](https://www.unido.org/sites/default/files/unido-publications/2026-02/Industrial%20Recovery%20Programme%20for%20Sudan%20%282026-2030%29.pdf#page=2)
+
+| Proposed location | Training | Test of usefulness |
+|---|---|---|
+| Atbara and Port Sudan | Machining apprentices, motor and refrigeration technicians | Downtime and repeat repairs |
+| El Obeid and Gedaref | Press operators, food testing technicians and packaging designers | Rejected batches, leaks and grower payments |
+| Kassala and Gezira | Pump electricians, fruit graders and irrigation engineers | Saleable produce delivered and energy per tonne |
+| Textile towns where mills can restart | Loom mechanics, cutters and dye technicians | School uniform size and colour after washing, quality of water discharged |
+| Licensed pharmaceutical plants | Pharmacists, analytical chemists and instrument technicians | Traceable batches, testing and regulatory clearance |
+
+## Three ways to connect factories and classrooms
+
+**South Korea** paired its third economic plan of 1972–76 with a human resources plan and expanded technical education. Sudan could require each publicly supported factory to specify occupations, instructors and paid places in the same budget year. If the plant is delayed, the qualification should still be useful to a second employer. [⁽20⁾](https://documents.worldbank.org/curated/en/853981468047102140/pdf/536960NWP0SP0d10Box345623B01PUBLIC1.pdf#page=44)
+
+In **Malaysia**, electronics firms helped shape training at the Penang Skills Development Centre, established in 1989. Small workshops in Atbara could share a measuring laboratory. Before buying equipment, ask whether their fees can cover calibration, staff and evening access after the grant ends. [⁽21⁾](https://documents1.worldbank.org/curated/en/308861620996811293/pdf/An-Investment-Perspective-on-Global-Value-Chains.pdf#page=309)
+
+**Morocco** developed specialised training and apprenticeships with automotive employers. Sudan could test that arrangement with mills or refrigeration firms. A business asking a college to teach one proprietary system should pay for that part. Public money should buy skills the graduate can take elsewhere. None of the three cases predicts how many jobs Sudan will gain. [⁽22⁾](https://documents1.worldbank.org/curated/en/099617404082621504/pdf/IDU-1298a5f7-97cf-47c2-91e0-327656d1cbfc.pdf#page=84)
 
 ## Put crafts and trades on the same footing as degrees
 
@@ -38,7 +84,7 @@ Protect training for immediate needs. Sudan needs nurses, midwives, medical labo
 
 Pay potters, basket makers, weavers, leatherworkers, carpenters and metalworkers to train apprentices in working studios. Let practitioners and communities decide what knowledge they want recorded or licensed, and share the proceeds of designs and sales with them. A craft qualification can combine mastery of a technique with quality control, repair, pricing and digital sales. A cooking pathway should cover Sudanese cuisines, baking, catering, food safety, nutrition, preservation and business costs. School meal programmes, hospitals and local caterers could buy from qualified producers under transparent food-safety and procurement rules. Hospitality training can prepare cooks, kitchen managers and food entrepreneurs for work in Sudan and abroad. [Sudan’s inventory of living heritage](https://www.ich-sudan.com/national-inventory/)
 
-## Which industries could Sudan build over a decade?
+## Advanced industries can grow from existing skills
 
 **Film, television and set production.** Offer diplomas in set carpentry, scenic painting, rigging safety, lighting, sound, costumes and production accounting, alongside degrees in directing, cinematography, animation and editing. Equip a shared rental house, sound and editing rooms, and a film archive. Teach producers to clear rights, schedule crews and budget projects. Commission short films, documentaries and multilingual educational programmes to give trainees paid credits and build demand for local suppliers. Set departments can buy work from local carpenters, weavers and costume makers. Sudanese filmmakers already bring work to international audiences. The 2025 Berlinale listed *Khartoum*, made by a Sudanese filmmaking team and collaborators. [UNESCO on African film](https://www.unesco.org/en/articles/african-film-booming-industry) · [Berlinale programme](https://www.berlinale.de/en/2025/programme/202504921.html)
 
@@ -62,34 +108,42 @@ Build higher studies through shared laboratories, competitive research grants an
 
 Every award should connect to a paid role, a research group, a studio, a workshop or an employer in Sudan. Agree on the supervisor, equipment, funding and an outcome the host can measure. A returning researcher might open a laboratory teaching module. A sound engineer could train local crews on paid productions. A chip designer could teach verification and build a product with a local company. Graduates who cannot safely return can co-supervise students, teach remotely or work on time-limited visits. Fund the Sudanese colleagues doing the work alongside them. Measure what the new team can deliver and what it can teach to the next group.
 
-## What would the first investments cost?
+## The money and the timetable
 
-The table illustrates one pilot-year budget in US dollars, with assumed prices to test against local quotes. The school line funds additional learning services. The overseas line models short specialist placements. The facilities line is a one-time upgrade of existing premises. A 20% reserve allows for volatility, access and delivery risks. The figures cover a pilot, alongside the much larger national cost of teachers, school reconstruction and operating the education system.
+Sudan should aim to become a country that can teach people throughout their lives, solve problems through its own institutions and attract more students from its neighbours. That ambition starts with the present emergency. In December 2026, UNESCO reported that the 2025–2027 Transitional Education Plan cost US$580 million and faced a US$394 million funding gap. With available funds, it expected to reach just over two million children by the end of 2027 against a target of 7.5 million. A ten-year strategy should start from that plan and protect the money that keeps teachers paid and children learning. [UNESCO’s December review](https://www.unesco.org/en/articles/successful-review-cairo-puts-sudans-transitional-education-plan-track-decisive-final-year)
 
-| Pilot component | Assumed units and cost per unit | Illustrative total |
-|---|---|---:|
-| School learning support | 10,000 learner-years at $150–$300 | $1.50m–$3.00m |
-| Paid apprenticeships and assessment | 2,000 places at $800–$1,600 | $1.60m–$3.20m |
-| Regional or overseas specialist placements | 100 places at $10,000–$20,000 | $1.00m–$2.00m |
-| Workshop or lab upgrades | 5 existing sites at $300,000–$600,000 | $1.50m–$3.00m |
-| Shared graduate research grants | 20 award-years at $25,000–$50,000 | $0.50m–$1.00m |
-| Subtotal |  | $6.10m–$12.20m |
-| Total including 20% reserve |  | **$7.32m–$14.64m** |
-
-Price tuition, travel, language training, housing, insurance, tools and living costs separately. For scale, Germany’s DAAD lists a typical master’s stipend of €992 a month, or €11,904 for twelve months before programme-specific fees and other costs. Obtain actual offers and compare the cost per completed placement and the number of later learners a returning instructor can teach. Budget local wages and purchases in Sudanese pounds, track hard-currency commitments separately and reprice each cohort before issuing awards. [DAAD scholarship terms](https://www.daad.de/en/studying-in-germany/scholarships/information-for-scholarship-applicants/)
+The World Bank reports that its US$41.9 million Primary Education Emergency Support Project reached 5,495 of 7,702 eligible schools with grants. That leaves 2,207 schools outside the reported grant count. The figure covers a whole project. Dividing it by recipient schools would misstate the average grant. Nor can we subtract it from UNESCO’s gap without checking whether the financing is already counted. [⁽23⁾](https://www.worldbank.org/ext/en/country/sudan)
 
 Put recurring teacher, trainer and technician costs into education and employer budgets. Use recovery grants for reopening and access support, university partnerships for shared laboratories and employers for paid placements and equipment. Publish who pays to maintain each facility beyond its first grant. Consolidate audited local costs and enrolment projections into an annual national budget before setting a ten-year spending envelope. A facility sponsor should show the full cost of electricity, spare parts, insurance, staffing and eventual replacement, along with the learners and employers expected to use it.
 
-## What success would look like by 2036
+**2027–2031.** In 2027 publish a baseline by locality for attendance, reading, mathematics, teacher pay and functioning workshops. Before opening a course, show a priced annual budget, an instructor, safe equipment and a named placement for every promised apprentice. Contact every cohort after six and twelve months. Publish the number still working in the trade alongside the number who could not be reached. By 2031 compare costs per completer and per graduate in relevant work with other training routes, reporting differences in prior schooling, displacement, disability and gender.
 
-Use the dates as planning windows. In districts where conflict still prevents safe access, fund learning continuity and carry credits forward. Move to the next stage when local facilities, staffing and finance can sustain it.
+**2032–2036.** Expand programmes that deliver sustained work and measurable improvements for customers. Where graduates find no buyers, investigate transport, credit and electricity before training another class. Fund a second instructor at successful centres and test whether the workshop can operate through a full season without its founding expert.
 
-| Years | Work to fund | What to check before expanding |
-|---|---|---|
-| **2027–2029** | Pay and support teachers, reopen safe learning sites, help students finish interrupted courses and start paid apprenticeships. Audit working classrooms, workshops, laboratories and supervised training places in each participating state. | Attendance and grade-level learning, timely pay, places within reach of displaced and rural learners, and completion of supervised training. |
-| **2030–2032** | Expand multilingual materials, technical colleges and regional university facilities that have proved they can teach. Fund master’s and doctoral partnerships, film production teams, industrial testing and civilian satellite-data services. | Practical assessment pass rates, work or further study after six and twelve months, equipment uptime, and regular use by public agencies and firms. |
-| **2033–2036** | Grow postgraduate and professional programmes that can draw regional students. Expand specialist services and exports where customers already pay for the work. Issue portable credentials and keep adult learning open across all phases. | Independently reviewed programmes, local supervisors who can train successors, research and products in use, repeated contracts and regional demand for places. |
+Back in El Obeid, the clearest sign of progress might be an uneventful day. The mechanic hears a change in the press, shows an apprentice what to check, and the order leaves on time. The buyer returns next season. So does the apprentice, this time on the payroll.
 
-Localities should publish what is being delivered. States should compare gaps in schools, trades and research facilities, while national regulators recognize credentials and enforce standards. Report progress by region, gender, disability and displacement status wherever it can be done safely. Let public funding follow verified improvements in access and learning as well as enrolment. Protect personal records, and give communities a way to raise concerns about procurement, language access or exclusion.
+## Sources and further reading
 
-The best test comes a decade from now. Can a child learn in a language she understands, choose between university and an apprenticeship, and return to education later in life? Can a director hire a Sudanese set crew, a utility find someone to repair a pump, and a university supervise advanced research with equipment it can keep running? If so, Sudan will have built an education system that creates new industries and lets people keep learning as the country changes.
+1. [University of Khartoum, college history](https://www.uofk.edu/index.php/about-us/history)
+2. [Sudan University of Science and Technology, engineering](https://www.sustech.edu/college/college-of-engineering/about)
+3. [General Education Act, sections 13–15, earlier structure](https://hepo.iesalc.unesco.org/pc/static/countrydocs/cp/2025/sdn/sdn_AccModNSTLi.pdf#page=10)
+4. [Sudan Transitional Education Plan, chapter 2](https://www.globalpartnership.org/node/document/download?file=document%2Ffile%2F2025-06-transitional-education-plan-sudan.pdf#page=20)
+5. [Vocational training handbook, historical routes](https://unevoc.unesco.org/up/HANDBOOK_OF_VOCATIONAL_TRAINING_SYSTEM_IN_SUDAN.pdf#page=15)
+6. [Higher education admission rules](https://daleel.admission.gov.sd/gobol_conditions.htm)
+7. [Subjects for admission](https://daleel.admission.gov.sd/material_acceptance.htm)
+8. [British Council, SMILE curriculum](https://sudan.britishcouncil.org/en/programmes/english-programmes/english-education/sudan-modern-integrated-learning-english)
+9. [SMILE Starter, grades 1–3](https://sudan.britishcouncil.org/en/programmes/english-programmes/english-education/smile-starter-series)
+10. [Gezira medical education study, abstract](https://pubmed.ncbi.nlm.nih.gov/16532686/)
+11. [University of Science and Technology, medicine](https://medicine.ust.edu.sd/pages/about-university)
+12. [World Bank, agricultural investment](https://documents1.worldbank.org/curated/en/673701468203650200/pdf/477690PUB0AFR0101OFFICIAL0USE0ONLY1.pdf#page=323)
+13. [World Bank archives, Sudan briefing](https://thedocs.worldbank.org/en/doc/171781391203301801-0560011972/original/WorldBankGroupArchivesFolder1772637.pdf#page=63)
+14. [FAOLEX, national strategy 2007–31](https://www.fao.org/faolex/en/documents/LEX-FAOC216268/twenty-five-year-national-strategy-2007-2031-sdn-2007)
+15. [FAO, summary of the second five-year plan](https://www.fao.org/fileadmin/user_upload/FAO-countries/Sudan/docs/SudanCPF-PoA/SudanCPF-PoA.pdf#page=36)
+16. [General education strategy 2018–23](https://www.globalpartnership.org/library/sudan-general-education-sector-strategic-plan-2018-2023)
+17. [Council of Ministers, five-year plan approval](https://sudan.gov.sd/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%85/)
+18. [Central Bank of Sudan, table 7, January–September 2026](https://cbos.gov.sd/sites/default/files/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026_0.pdf#page=15)
+19. [UNIDO, industrial recovery 2026–30](https://www.unido.org/sites/default/files/unido-publications/2026-02/Industrial%20Recovery%20Programme%20for%20Sudan%20%282026-2030%29.pdf#page=2)
+20. [World Bank, Korea’s training policy](https://documents.worldbank.org/curated/en/853981468047102140/pdf/536960NWP0SP0d10Box345623B01PUBLIC1.pdf#page=44)
+21. [World Bank, Penang Skills Development Centre](https://documents1.worldbank.org/curated/en/308861620996811293/pdf/An-Investment-Perspective-on-Global-Value-Chains.pdf#page=309)
+22. [World Bank, Morocco’s automotive sector](https://documents1.worldbank.org/curated/en/099617404082621504/pdf/IDU-1298a5f7-97cf-47c2-91e0-327656d1cbfc.pdf#page=84)
+23. [World Bank, Sudan education grants](https://www.worldbank.org/ext/en/country/sudan)
