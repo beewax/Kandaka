@@ -17,7 +17,16 @@
     {{- $href := .download | default .source | default "" -}}
     {{- $download := or .download (or (strings.HasSuffix $href ".pdf") (strings.HasSuffix $href ".epub")) -}}
     {{- $label := "" -}}
-    {{- if $href -}}
+    {{- $recovery := partial "library-recovery.html" (dict "book" $book "isAr" $isAr) -}}
+    {{- if $recovery -}}
+      {{- $href = $recovery.href -}}
+      {{- $label = $recovery.label -}}
+      {{- $download = false -}}
+    {{- else if eq .access_type "external_article" -}}
+      {{- $download = false -}}
+      {{- if $isAr -}}{{- $label = .access_label_ar | default "قراءة المقال الأصلي" -}}
+      {{- else -}}{{- $label = .access_label_en | default "Read original article" -}}{{- end -}}
+    {{- else if $href -}}
       {{- if $download -}}
         {{- $label = partial "library-file-label.html" (dict "book" $book "isAr" $isAr) | plainify | htmlUnescape -}}
       {{- else if $isAr -}}{{- $label = .source_label_ar | default "عرض المصدر" -}}

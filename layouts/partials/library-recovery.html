@@ -1,0 +1,13 @@
+{{- /* Never send readers to a known failed file. Keep catalogue citations searchable. */ -}}
+{{- $book := .book -}}
+{{- $url := $book.download | default $book.source | default "" -}}
+{{- $status := index site.Data.library_file_statuses $url -}}
+{{- $result := dict -}}
+{{- if and (in (slice 401 403 404) $status) (not (index site.Data.library_file_formats $url)) -}}
+  {{- $query := urlquery ($book.title_full | default $book.title) -}}
+  {{- $result = dict
+    "href" (printf "https://scholar.google.com/scholar?q=%s" $query)
+    "label" (cond .isAr "بحث في الباحث العلمي من Google" "Search Google Scholar")
+    "catalog" (printf "https://search.worldcat.org/search?q=%s" $query) -}}
+{{- end -}}
+{{- return $result -}}

@@ -4008,9 +4008,11 @@
         "Archaeology & Heritage"
       ],
       "desc_ar": "العدد العاشر من المجلة السنوية للجمعية السودانية للأبحاث الأثرية، يضم تقارير التنقيبات ونتائج الدراسات الأثرية في مواقع النوبة والسودان خلال موسم 2006.",
-      "download": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/sudan-nubia-10-unknown.pdf",
       "desc": "Annual academic journal issue covering Sudanese and Nubian archaeology and history.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/sudan-nubia-10.epub"
+      "source": "https://www.sudarchrs.org.uk/resources/publications/journal/",
+      "homepage_id": "6dafff9772df955df964705fd0e59005fee88cec2ac18b67b290b4f3d2b8f0d8",
+      "source_label_en": "Browse journal archive",
+      "source_label_ar": "تصفّح أرشيف المجلة"
     },
     {
       "title": "Sudan & Nubia 23",
@@ -4271,15 +4273,17 @@
         "Water & Nile"
       ],
       "desc_ar": "وثيقة مرجعية من الفاو تُحصي موارد المياه السطحية والجوفية والأراضي الرطبة في السودان، وتُحلل حالة النظم البيئية للمياه العذبة في ظل الضغوط الإنسانية والمناخية.",
-      "download": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/water-resources-and-freshwater-unknown.pdf",
       "desc": "Environmental assessment of Nile habitats, wetlands, and biodiversity.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/water-resources-and-freshwater-ecosystems-in-sudan.epub",
+      "source": "https://doi.org/10.1016/j.rser.2007.01.005",
       "author_ar": "Abdeen Mustafa Omer",
       "citation": "Abdeen Mustafa Omer. 2008. Water resources and freshwater ecosystems in Sudan. Renewable and Sustainable Energy Reviews 12(8), 2066-2091, October 2008; DOI 10.1016/j.rser.2007.01.005.",
       "citation_ar": "Abdeen Mustafa Omer. 2008. Water resources and freshwater ecosystems in Sudan. Renewable and Sustainable Energy Reviews 12(8), 2066-2091, October 2008; DOI 10.1016/j.rser.2007.01.005.",
       "edition": "Renewable and Sustainable Energy Reviews 12(8), 2066-2091, October 2008; DOI 10.1016/j.rser.2007.01.005",
       "title_full": "Water resources and freshwater ecosystems in Sudan",
-      "year": "2008"
+      "year": "2008",
+      "homepage_id": "a43f2f25a643cad5a299850c852c91c0ba7395b0d8c5c13d873638476a76c1c6",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "Water Resources in Sudan",
@@ -4469,8 +4473,14 @@
         "Minerals & Mining"
       ],
       "desc_ar": "مرجع جيولوجي يُجرد الثروات المعدنية في السودان من ذهب وكروميت وحديد ورصاص ونحاس وغيرها، ويُقيّم الإمكانات الاستخراجية لكل منطقة معدنية رئيسية.",
-      "source": "https://unctad.org/meetings/en/Presentation/17OILGASMINE%20Dr%20Yousif%20Elsamani%20S1.pdf",
-      "desc": "Geological survey of gold, chromium, iron, and other mineral deposits."
+      "source": "https://unctad.org/system/files/non-official-document/17OILGASMINE%20Dr%20Yousif%20Elsamani%20S1.pdf",
+      "desc": "Geological survey of gold, chromium, iron, and other mineral deposits.",
+      "homepage_id": "cb55739b0284fbf27beb43d3eb61df01e07eefd4dbbb1b883beb5dee545a92d5",
+      "source_label_en": "View UNCTAD presentation",
+      "source_label_ar": "عرض تقديمي على موقع الأونكتاد",
+      "access_type": "external_article",
+      "access_label_en": "View UNCTAD presentation",
+      "access_label_ar": "عرض تقديمي على موقع الأونكتاد"
     },
     {
       "title": "Hydrology of the Nile",
@@ -4531,7 +4541,7 @@
       ],
       "desc": "Cotton in ancient Sudan and Nubia: Archaeological sources and historical implications. Published in 2019. Revue d’ethnoécologie15,2019;local54-page export generated10December2020;not reviewed51-page July2019export.",
       "desc_ar": "«القطن في السودان ونوبة القديمة: المصادر الأثرية». سنة النشر 2019. الجهة أو الأسماء الواردة في النسخة الأصلية: Elsa Yvanez; Magdalena M. Wozniak.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/cotton-in-ancient-sudan-and-nubia-archaeological-sources.epub",
+      "source": "https://doi.org/10.4000/ethnoecologie.4429",
       "author_ar": "Elsa Yvanez; Magdalena M. Wozniak",
       "citation": "Elsa Yvanez; Magdalena M. Wozniak. 2019. Cotton in ancient Sudan and Nubia: Archaeological sources and historical implications. Revue d’ethnoécologie15,2019;local54-page export generated10December2020;not reviewed51-page July2019export. DOI:10.4000/ethnoecologie.4429.",
       "citation_ar": "Elsa Yvanez; Magdalena M. Wozniak. 2019. Cotton in ancient Sudan and Nubia: Archaeological sources and historical implications. Revue d’ethnoécologie15,2019;local54-page export generated10December2020;not reviewed51-page July2019export. DOI:10.4000/ethnoecologie.4429.",
@@ -4540,7 +4550,10 @@
         "DOI": "10.4000/ethnoecologie.4429"
       },
       "title_full": "Cotton in ancient Sudan and Nubia: Archaeological sources and historical implications",
-      "year": "2019"
+      "year": "2019",
+      "homepage_id": "deac09ea02c1b4f9c27a4dc746d4aaacec33a938c5e9924b1054074ff5407e9b",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "Desert Legions: Rome's Campaigns along the Nile",
@@ -4588,13 +4601,16 @@
       ],
       "desc": "Combines archaeological, skeletal and geographic evidence from Tombos to examine identity formation and the emergence of the Napatan state.",
       "desc_ar": "دراسة تجمع الأدلة الأثرية والهيكلية والجغرافية من تومبوس لبحث تشكل الهوية ونشأة الدولة النبتية؛ سنة نشر هذه النسخة غير مثبتة.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/entanglement-and-the-formation-of-the-ancient-nubian-napatan.epub",
+      "source": "https://doi.org/10.1111/aman.12524",
       "author_ar": "Michele R. Buzon; Stuart Tyson Smith; Antonio Simonetti",
       "citation": "Michele R. Buzon; Stuart Tyson Smith; Antonio Simonetti. n.d.. Entanglement and the Formation of Ancient Nubian Napatan State. 42-page author manuscript, including terminal tables; publication year not established from this copy.",
       "citation_ar": "Michele R. Buzon; Stuart Tyson Smith; Antonio Simonetti. n.d.. Entanglement and the Formation of Ancient Nubian Napatan State. 42-page author manuscript, including terminal tables; publication year not established from this copy.",
       "edition": "42-page author manuscript, including terminal tables; publication year not established from this copy",
       "title_full": "Entanglement and the Formation of Ancient Nubian Napatan State",
-      "year_status": "Publication year not established from the verified local copy; upload, processing and cited-reference dates are not substituted."
+      "year_status": "Publication year not established from the verified local copy; upload, processing and cited-reference dates are not substituted.",
+      "homepage_id": "68928ee92755839c720b944798e29cf1d8ef0ced76e6ee8b5c38535612d6e101",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "From Beyond the Rivers of Cush: Cushite-Israelite Interrelations",
@@ -4671,13 +4687,16 @@
       ],
       "desc": "Discusses evidence for locating an ancient port between Berenike and Ptolemais Theron on the western Red Sea coast.",
       "desc_ar": "بحث في الأدلة المتعلقة بتحديد موقع ميناء قديم بين برنيكي وبطلمية ثيرون على الساحل الغربي للبحر الأحمر.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/lost-port-of-the-red-sea-ancient-sudanese-maritime-trade.epub",
+      "source": "https://doi.org/10.20935/al213",
       "author_ar": "Marek Woźniak",
       "citation": "Marek Woźniak. 2021. Lost port of the Red Sea. Academia Letters, Article 213, January 2021; DOI 10.20935/AL213; five-page article.",
       "citation_ar": "Marek Woźniak. 2021. Lost port of the Red Sea. Academia Letters, Article 213, January 2021; DOI 10.20935/AL213; five-page article.",
       "edition": "Academia Letters, Article 213, January 2021; DOI 10.20935/AL213; five-page article",
       "title_full": "Lost port of the Red Sea",
-      "year": "2021"
+      "year": "2021",
+      "homepage_id": "5774cd78f916c0af5689aa8b83dacd3443d3dc37127a9b3034036813465207cc",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "Meroitic Royal Chronology: The Conflict with Rome and Its Aftermath",
@@ -4707,13 +4726,16 @@
       ],
       "desc": "A historical account of Nubian pharaohs and the Meroitic kingdom of Kush. The local copy establishes author and 2006 edition but has a completeness hold.",
       "desc_ar": "عرض تاريخي للفراعنة النوبيين ومملكة كوش المروية؛ تثبت النسخة المحلية المؤلفة وطبعة 2006، مع بقاء اكتمال الصفحات التمهيدية قيد التحقق.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/nubian-pharaohs-and-meroitic-kings-the-kingdom-of-kush.epub",
+      "source": "https://ci.nii.ac.jp/ncid/BB1370837X",
       "author_ar": "Necia Desiree Harkless",
       "citation": "Necia Desiree Harkless. 2006. Nubian Pharaohs and Meroitic Kings: The Kingdom of Kush. AuthorHouse, first published 2006; ISBN 1-4259-4496-5; 225-page local copy with apparent preliminary-page gaps, completeness on hold.",
       "citation_ar": "Necia Desiree Harkless. 2006. Nubian Pharaohs and Meroitic Kings: The Kingdom of Kush. AuthorHouse, first published 2006; ISBN 1-4259-4496-5; 225-page local copy with apparent preliminary-page gaps, completeness on hold.",
       "edition": "AuthorHouse, first published 2006; ISBN 1-4259-4496-5; 225-page local copy with apparent preliminary-page gaps, completeness on hold",
       "title_full": "Nubian Pharaohs and Meroitic Kings: The Kingdom of Kush",
-      "year": "2006"
+      "year": "2006",
+      "homepage_id": "7105f2655c92744875680fcec14b2d23d5db375f588e7720ee9c4569fdb1eee2",
+      "source_label_en": "View library record",
+      "source_label_ar": "عرض الفهرس المكتبي"
     },
     {
       "title": "Nubian Queens in the Nile Valley and Afro-Asiatic Cultural History",
@@ -4816,13 +4838,16 @@
       ],
       "desc": "Presents technical analysis and conservation of the bronze Meroitic archer-king statue from Tabo, now in the Sudan National Museum.",
       "desc_ar": "دراسة تقنية لأثر تمثال الملك المروي الرامي المصنوع من البرونز، المكتشف في تابو والمحفوظ بالمتحف القومي السوداني، وأعمال ترميمه وصونه.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/a-bronze-statue-of-a-meroitic-archer-king.epub",
+      "source": "https://doi.org/10.1179/2047058413y.0000000118",
       "author_ar": "Noëlle Timbart; Abdel Rahman Ali Mohamed Rahma; Marc Aucouturier; Michel Baud; Guillemette Andreu-Lanoë; Thierry Borel; Benoit Mille; Christine Pariselle",
       "citation": "Noëlle Timbart; Abdel Rahman Ali Mohamed Rahma; Marc Aucouturier; Michel Baud; Guillemette Andreu-Lanoë; Thierry Borel; Benoit Mille; Christine Pariselle. 2015. A bronze statue of a Meroitic archer-king: New data. Studies in Conservation 60(3), 194-210; DOI 10.1179/2047058413Y.0000000118; 17 article pages plus appended rights notice.",
       "citation_ar": "Noëlle Timbart; Abdel Rahman Ali Mohamed Rahma; Marc Aucouturier; Michel Baud; Guillemette Andreu-Lanoë; Thierry Borel; Benoit Mille; Christine Pariselle. 2015. A bronze statue of a Meroitic archer-king: New data. Studies in Conservation 60(3), 194-210; DOI 10.1179/2047058413Y.0000000118; 17 article pages plus appended rights notice.",
       "edition": "Studies in Conservation 60(3), 194-210; DOI 10.1179/2047058413Y.0000000118; 17 article pages plus appended rights notice",
       "title_full": "A bronze statue of a Meroitic archer-king: New data",
-      "year": "2015"
+      "year": "2015",
+      "homepage_id": "98cac9d4d1f66952277f36516e3ce54d1fd8d4c514747a47d59144d92c98aadd",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "A Faience Tile of the Old Kingdom Found in Nubia",
@@ -4927,13 +4952,16 @@
       ],
       "desc": "Aksum and Nubia: Warfare, Commerce, and Political Fictions in Ancient Northeast Africa. Published in 2013. New York University Press and Institute for the Study of the Ancient World;only title page recovered.",
       "desc_ar": "«أكسوم ونوبة: الحروب والتجارة والخيال السياسي». سنة النشر 2013. الجهة أو الأسماء الواردة في النسخة الأصلية: George Hatke.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/aksum-and-nubia-warfare-commerce-and-political-fictions.epub",
+      "source": "https://muse.jhu.edu/pub/193/monograph/book/24231",
       "author_ar": "George Hatke",
       "citation": "George Hatke. 2013. Aksum and Nubia: Warfare, Commerce, and Political Fictions in Ancient Northeast Africa. New York University Press and Institute for the Study of the Ancient World;only title page recovered.",
       "citation_ar": "George Hatke. 2013. Aksum and Nubia: Warfare, Commerce, and Political Fictions in Ancient Northeast Africa. New York University Press and Institute for the Study of the Ancient World;only title page recovered.",
       "edition": "New York University Press and Institute for the Study of the Ancient World;only title page recovered",
       "title_full": "Aksum and Nubia: Warfare, Commerce, and Political Fictions in Ancient Northeast Africa",
-      "year": "2013"
+      "year": "2013",
+      "homepage_id": "a3d9c36ace3bfe8a8e7d90ddaaf2407728b299e847791fb22024e910572500cb",
+      "source_label_en": "View publication record",
+      "source_label_ar": "عرض بيانات المنشور"
     },
     {
       "title": "Ancient Egypt and Nubia: Cultural Connections",
@@ -5012,13 +5040,16 @@
       ],
       "desc": "Examines how archaeological heritage and historical narratives in Sudan are valued and transformed at local, national and international levels.",
       "desc_ar": "دراسة لكيفية تقييم التراث الأثري والسرديات التاريخية في السودان وتحولها على المستويات المحلية والوطنية والدولية.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/between-valorization-and-devaluation-world-heritage-in-sudan.epub",
+      "source": "https://doi.org/10.1007/s11759-013-9249-9",
       "author_ar": "Cornelia Kleinitz",
       "citation": "Cornelia Kleinitz. 2013. Between Valorisation and Devaluation: Making and Unmaking (World) Heritage in Sudan. Archaeologies, 427-469; DOI 10.1007/s11759-013-9249-9; 43-page article.",
       "citation_ar": "Cornelia Kleinitz. 2013. Between Valorisation and Devaluation: Making and Unmaking (World) Heritage in Sudan. Archaeologies, 427-469; DOI 10.1007/s11759-013-9249-9; 43-page article.",
       "edition": "Archaeologies, 427-469; DOI 10.1007/s11759-013-9249-9; 43-page article",
       "title_full": "Between Valorisation and Devaluation: Making and Unmaking (World) Heritage in Sudan",
-      "year": "2013"
+      "year": "2013",
+      "homepage_id": "1491329bf47e2b3c4f9b6aa8d87ceff73b6a0c394ebdcaf5d13940010275ec03",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "Black Kings on the Nile: The Nubian Pharaohs",
@@ -5386,7 +5417,7 @@
       ],
       "desc": "Stable Isotope Study on Ancient Populations of Central Sudan: Insights on their Diet and Environment. Published in 2016. American Journal of Physical Anthropology;local21-page uncorrected publisher proof;00:00-00 and00Month are placeholders;final issue pagination not established.",
       "desc_ar": "دراسة نظائر مستقرة لباولا ياكومين وزملائها، في نسخة تجارب نشر من عام 2016؛ بيانات عدد المجلة وصفحات النسخة النهائية غير مثبتة هنا.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/stable-isotope-study-on-ancient-populations-of-central-sudan.epub",
+      "source": "https://doi.org/10.1002/ajpa.22987",
       "author_ar": "Paola Iacumin; Antonietta Di Matteo; Donatella Usai; Sandro Salvatori; Giampiero Venturelli",
       "citation": "Paola Iacumin; Antonietta Di Matteo; Donatella Usai; Sandro Salvatori; Giampiero Venturelli. 2016. Stable Isotope Study on Ancient Populations of Central Sudan: Insights on their Diet and Environment. American Journal of Physical Anthropology;local21-page uncorrected publisher proof;00:00-00 and00Month are placeholders;final issue pagination not established. DOI:10.1002/ajpa.22987.",
       "citation_ar": "Paola Iacumin; Antonietta Di Matteo; Donatella Usai; Sandro Salvatori; Giampiero Venturelli. 2016. Stable Isotope Study on Ancient Populations of Central Sudan: Insights on their Diet and Environment. American Journal of Physical Anthropology;local21-page uncorrected publisher proof;00:00-00 and00Month are placeholders;final issue pagination not established. DOI:10.1002/ajpa.22987.",
@@ -5395,7 +5426,10 @@
         "DOI": "10.1002/ajpa.22987"
       },
       "title_full": "Stable Isotope Study on Ancient Populations of Central Sudan: Insights on their Diet and Environment",
-      "year": "2016"
+      "year": "2016",
+      "homepage_id": "198e588cb86b085c39091fb072c1b692001d93170af05601ad498122406ea785",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "Karanog: The Town",
@@ -5487,12 +5521,15 @@
       ],
       "desc": "Explores episodes in medieval Islamic mathematics, in the expanded second edition of 2016.",
       "desc_ar": "عرض لموضوعات من تاريخ الرياضيات في العالم الإسلامي الوسيط؛ الطبعة الثانية الموسعة الصادرة عام 2016، وليست الطبعة الأولى لعام 1986.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/episodes-in-the-mathematics-of-medieval-islam.epub",
+      "source": "https://doi.org/10.1007/978-1-4939-3780-6",
       "author_ar": "J. L. Berggren",
       "citation": "J. L. Berggren. 2016. Episodes in the Mathematics of Medieval Islam. Second edition; Springer; eBook ISBN 978-1-4939-3780-6; DOI 10.1007/978-1-4939-3780-6; first edition 1986, second edition 2016; 266 physical pages.",
       "citation_ar": "J. L. Berggren. 2016. Episodes in the Mathematics of Medieval Islam. Second edition; Springer; eBook ISBN 978-1-4939-3780-6; DOI 10.1007/978-1-4939-3780-6; first edition 1986, second edition 2016; 266 physical pages.",
       "edition": "Second edition; Springer; eBook ISBN 978-1-4939-3780-6; DOI 10.1007/978-1-4939-3780-6; first edition 1986, second edition 2016; 266 physical pages",
-      "title_full": "Episodes in the Mathematics of Medieval Islam"
+      "title_full": "Episodes in the Mathematics of Medieval Islam",
+      "homepage_id": "b0d68a558882d96fbe7eac598c5cfb2bd11f6d69438364f243c3c7e7e1e85684",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "New Frontiers of Arabic Papyrology",
@@ -5505,12 +5542,15 @@
       ],
       "desc": "An edited volume on Arabic and multilingual documentary texts from early Islam.",
       "desc_ar": "مجلد محرر يضم دراسات في الوثائق العربية والمتعددة اللغات من صدر الإسلام؛ أعمال مؤتمر 2012 المنشورة في مجلد عام 2017.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/new-frontiers-of-arabic-papyrology.epub",
+      "source": "https://doi.org/10.1163/9789004345171",
       "author_ar": "Sobhi Bouderbala; Sylvie Denoix; Matt Malczycki (editors)",
       "citation": "Sobhi Bouderbala; Sylvie Denoix; Matt Malczycki (editors). 2017. New Frontiers of Arabic Papyrology: Arabic and Multilingual Texts from Early Islam. Islamic History and Civilization 144; Brill, Leiden and Boston; papers from the 2012 conference, volume published 2017; 220 physical pages.",
       "citation_ar": "Sobhi Bouderbala; Sylvie Denoix; Matt Malczycki (editors). 2017. New Frontiers of Arabic Papyrology: Arabic and Multilingual Texts from Early Islam. Islamic History and Civilization 144; Brill, Leiden and Boston; papers from the 2012 conference, volume published 2017; 220 physical pages.",
       "edition": "Islamic History and Civilization 144; Brill, Leiden and Boston; papers from the 2012 conference, volume published 2017; 220 physical pages",
-      "title_full": "New Frontiers of Arabic Papyrology: Arabic and Multilingual Texts from Early Islam"
+      "title_full": "New Frontiers of Arabic Papyrology: Arabic and Multilingual Texts from Early Islam",
+      "homepage_id": "e94b061ed03dfb66af38ed2b1bc1c03479167324ce2944df9d961142ed17a48a",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "Journeys to the Other Shore: Muslim and Western Travelers in Search of Knowledge",
@@ -5647,13 +5687,16 @@
       ],
       "desc": "Focus on Sudanese architectural identity in the first decade after independence examining the work of Abdel Moneim Mustafa.",
       "desc_ar": "تركيز على الهوية المعمارية السودانية في العقد الأول بعد الاستقلال مع التركيز على أعمال عبد المنعم مصطفى.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/architecture-in-sudan-the-post-independence-era-1956-1970.epub",
+      "source": "https://doi.org/10.52200/44.a.dqknx1lv",
       "author_ar": "Omer S. Osman; Amira O. S. Osman; Ibrahim Z. Bahreldin",
       "citation": "Omer S. Osman; Amira O. S. Osman; Ibrahim Z. Bahreldin. 2011. Architecture in Sudan: The Post-Independence Era (1956-1970). Focus on the Work of Abdel Moneim Mustafa. Docomomo 44, 2011/1, 77-80; four article pages plus notice; 2005 issue 32 is only a cited reference.",
       "citation_ar": "Omer S. Osman; Amira O. S. Osman; Ibrahim Z. Bahreldin. 2011. Architecture in Sudan: The Post-Independence Era (1956-1970). Focus on the Work of Abdel Moneim Mustafa. Docomomo 44, 2011/1, 77-80; four article pages plus notice; 2005 issue 32 is only a cited reference.",
       "edition": "Docomomo 44, 2011/1, 77-80; four article pages plus notice; 2005 issue 32 is only a cited reference",
       "title_full": "Architecture in Sudan: The Post-Independence Era (1956-1970). Focus on the Work of Abdel Moneim Mustafa",
-      "year": "2011"
+      "year": "2011",
+      "homepage_id": "9ec307339ea66c5ca3028e44dc40fde6119c20d39aea1b9644eb4d8dcbc50a75",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "Evolution and Changes in Sudanese Cities",
@@ -5665,13 +5708,16 @@
       ],
       "desc": "Study of urban transformation in Sudanese cities from colonial-era grid plans through rapid post-independence urbanization.",
       "desc_ar": "دراسة التحول العمراني في المدن السودانية من مخططات الشبكة الاستعمارية عبر التحضر السريع ما بعد الاستقلال.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/evolution-and-changes-in-sudanese-cities.epub",
+      "source": "https://doi.org/10.1080/02723638.2014.919798",
       "author_ar": "Mohamed Babiker Ibrahim; Omer Abdalla Omer",
       "citation": "Mohamed Babiker Ibrahim; Omer Abdalla Omer. 2014. Evolution and changes in the morphologies of Sudanese cities. Urban Geography 35(5), 735-756; DOI 10.1080/02723638.2014.919798.",
       "citation_ar": "Mohamed Babiker Ibrahim; Omer Abdalla Omer. 2014. Evolution and changes in the morphologies of Sudanese cities. Urban Geography 35(5), 735-756; DOI 10.1080/02723638.2014.919798.",
       "edition": "Urban Geography 35(5), 735-756; DOI 10.1080/02723638.2014.919798",
       "title_full": "Evolution and changes in the morphologies of Sudanese cities",
-      "year": "2014"
+      "year": "2014",
+      "homepage_id": "285ffebb1a3288afdc829676d14ba65b3f810d285b86aa30bc4c07b7471727f1",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "Greenlaws: Suakin and the Limits of Architecture",
@@ -5701,13 +5747,16 @@
       ],
       "desc": "Architectural study of the distinctive Red Sea coastal building tradition spanning Sudan, Yemen, and the Hejaz.",
       "desc_ar": "دراسة معمارية للتقليد البنائي الساحلي المتميز للبحر الأحمر الممتد عبر السودان واليمن والحجاز.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/reflections-on-the-red-sea-style-beyond-the-surface-of-coast.epub",
+      "source": "https://doi.org/10.1353/nas.2012.0013",
       "author_ar": "Nancy Um",
       "citation": "Nancy Um. 2012. Reflections on the Red Sea Style: Beyond the Surface of Coastal Architecture. Northeast African Studies 12(1), 243-272.",
       "citation_ar": "Nancy Um. 2012. Reflections on the Red Sea Style: Beyond the Surface of Coastal Architecture. Northeast African Studies 12(1), 243-272.",
       "edition": "Northeast African Studies 12(1), 243-272",
       "title_full": "Reflections on the Red Sea Style: Beyond the Surface of Coastal Architecture",
-      "year": "2012"
+      "year": "2012",
+      "homepage_id": "80a7f0470d1a5cbe8a486ffaaa51afe25a692a871cd356695c2c3d8ece309f69",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "Spatial and Temporal Distribution of Domestic Architecture in Christian Nubia",
@@ -7080,13 +7129,16 @@
       ],
       "desc": "Study of ancient mancala game boards carved into the stones of the Meroe pyramids, illuminating Meroitic leisure culture.",
       "desc_ar": "دراسة رقعات لعبة المنقلة القديمة المنحوتة في أحجار أهرامات مروي تلقي الضوء على ثقافة الترفيه المروية.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/mancala-games-at-the-pyramids-of-meroe.epub",
+      "source": "https://www.cambridge.org/core/journals/antiquity/article/abs/mancala-at-the-pyramids-of-meroe/00BD0822EA05B8C07BE5B9255AC23ABD",
       "author_ar": "Alex de Voogt",
       "citation": "Alex de Voogt. 2012. Máncala at the pyramids of Meroe. Antiquity 86 (2012), 1155-1166.",
       "citation_ar": "Alex de Voogt. 2012. Máncala at the pyramids of Meroe. Antiquity 86 (2012), 1155-1166.",
       "edition": "Antiquity 86 (2012), 1155-1166",
       "title_full": "Máncala at the pyramids of Meroe",
-      "year": "2012"
+      "year": "2012",
+      "homepage_id": "78aa383168dc92b92d8d40a42c71ca292ec04c197f7c158b0c6e706525fa8d25",
+      "source_label_en": "View publication record",
+      "source_label_ar": "عرض بيانات المنشور"
     },
     {
       "title": "Native Administration in Dar Humr: Tribal Society and Shifting Leadership",
@@ -7532,7 +7584,7 @@
       ],
       "desc": "Seventy Years of Pottery Studies in the Archaeology of Mesolithic and Neolithic Sudan. Published in 2021. By Giulia D’Ercole.",
       "desc_ar": "«سبعون عاماً من دراسات الفخار في الآثار التاريخية السودانية». سنة النشر 2021. الجهة أو الأسماء الواردة في النسخة الأصلية: Giulia D’Ercole.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/seventy-years-of-pottery-studies-in-sudanese-prehistoric-arc.epub",
+      "source": "https://doi.org/10.1007/s10437-021-09432-y",
       "author_ar": "Giulia D’Ercole",
       "citation": "Giulia D’Ercole. 2021. Seventy Years of Pottery Studies in the Archaeology of Mesolithic and Neolithic Sudan. DOI:10.1007/s10437-021-09432-y.",
       "citation_ar": "Giulia D’Ercole. 2021. Seventy Years of Pottery Studies in the Archaeology of Mesolithic and Neolithic Sudan. DOI:10.1007/s10437-021-09432-y.",
@@ -7540,7 +7592,10 @@
         "DOI": "10.1007/s10437-021-09432-y"
       },
       "title_full": "Seventy Years of Pottery Studies in the Archaeology of Mesolithic and Neolithic Sudan",
-      "year": "2021"
+      "year": "2021",
+      "homepage_id": "74f36ee747814c3df6c4feda31d7f4e7e09571073631c19e6501cef99db65c82",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "Some Thoughts on Egyptian Elements in Kushite Religion and Rituals",
@@ -7805,7 +7860,7 @@
       ],
       "desc": "John Coleman Darnell’s2006monograph analyses the Katimala inscription at Semna and its evidence for the origins of the Napatan state.",
       "desc_ar": "دراسة لجون كولمان دارنل صدرت عام 2006، تحلل نقش الملكة كتيمالا في سمنة ودلالاته على نشأة الدولة النبتية، ضمن سلسلة الدراسات المصرية بجامعة ييل، العدد 7.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/the-inscription-of-queen-katimala-at-semna.epub",
+      "source": "https://isdistribution.com/work/the-inscription-of-queen-katimala-at-semna/",
       "author_ar": "John Coleman Darnell",
       "citation": "John Coleman Darnell. 2006. The Inscription of Queen Katimala at Semna: Textual Evidence for the Origins of the Napatan State. Yale Egyptological Studies7;copyright2006Yale Egyptological Seminar;124physical pages including preliminaries and plates.",
       "citation_ar": "John Coleman Darnell. 2006. The Inscription of Queen Katimala at Semna: Textual Evidence for the Origins of the Napatan State. Yale Egyptological Studies7;copyright2006Yale Egyptological Seminar;124physical pages including preliminaries and plates.",
@@ -7814,7 +7869,10 @@
         "ISBN": "0-9740025-3-4"
       },
       "title_full": "The Inscription of Queen Katimala at Semna: Textual Evidence for the Origins of the Napatan State",
-      "year": "2006"
+      "year": "2006",
+      "homepage_id": "23d6c204e87922c2a17bd91ba2db553a145e74ced73baac656d6905162503e35",
+      "source_label_en": "View book details",
+      "source_label_ar": "عرض بيانات الكتاب"
     },
     {
       "title": "The Interaction Sphere of Nubia and Egypt",
@@ -7979,7 +8037,7 @@
       ],
       "desc": "The Meroitic Empire: Trade and Cultural Influences in an Indian Ocean Context. Published in 2014. African Archaeological Review31,649-673,2014;27-page author offprint with two wrappers.",
       "desc_ar": "«الإمبراطورية المروية: التجارة والتأثيرات الثقافية في سياق المحيط الهندي». سنة النشر 2014. الجهة أو الأسماء الواردة في النسخة الأصلية: Randi Haaland.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/the-meroitic-empire-trade-and-cultural-influences-in-an-indi.epub",
+      "source": "https://doi.org/10.1007/s10437-014-9169-0",
       "author_ar": "Randi Haaland",
       "citation": "Randi Haaland. 2014. The Meroitic Empire: Trade and Cultural Influences in an Indian Ocean Context. African Archaeological Review31,649-673,2014;27-page author offprint with two wrappers. DOI:10.1007/s10437-014-9169-0.",
       "citation_ar": "Randi Haaland. 2014. The Meroitic Empire: Trade and Cultural Influences in an Indian Ocean Context. African Archaeological Review31,649-673,2014;27-page author offprint with two wrappers. DOI:10.1007/s10437-014-9169-0.",
@@ -7988,7 +8046,10 @@
         "DOI": "10.1007/s10437-014-9169-0"
       },
       "title_full": "The Meroitic Empire: Trade and Cultural Influences in an Indian Ocean Context",
-      "year": "2014"
+      "year": "2014",
+      "homepage_id": "1db16c951823349299452dd98e80a000aadf20e2bb309c33981b4e304fb33007",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "The Meroitic Ethiopian Origins of the Modern Oromo Nation",
@@ -8142,7 +8203,7 @@
       ],
       "desc": "The Southern Frontier of the Meroitic State: The View from Jebel Moya. Published in 2014. African Archaeological Review31,425-445,2014;22-page local copy includes appended notice.",
       "desc_ar": "«الحدود الجنوبية للدولة المروية». سنة النشر 2014. الجهة أو الأسماء الواردة في النسخة الأصلية: Michael Brass.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/the-southern-frontier-of-the-meroitic-state.epub",
+      "source": "https://doi.org/10.1007/s10437-014-9164-5",
       "author_ar": "Michael Brass",
       "citation": "Michael Brass. 2014. The Southern Frontier of the Meroitic State: The View from Jebel Moya. African Archaeological Review31,425-445,2014;22-page local copy includes appended notice. DOI:10.1007/s10437-014-9164-5.",
       "citation_ar": "Michael Brass. 2014. The Southern Frontier of the Meroitic State: The View from Jebel Moya. African Archaeological Review31,425-445,2014;22-page local copy includes appended notice. DOI:10.1007/s10437-014-9164-5.",
@@ -8151,7 +8212,10 @@
         "DOI": "10.1007/s10437-014-9164-5"
       },
       "title_full": "The Southern Frontier of the Meroitic State: The View from Jebel Moya",
-      "year": "2014"
+      "year": "2014",
+      "homepage_id": "8154227dc3ad55451c03be6a1a279b58e85431cea4bce189fb568566ac2bc1fa",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "The Sudan National Museum in Khartoum: An Illustrated Guide",
@@ -8332,13 +8396,16 @@
       ],
       "desc": "Tony Barnett examines bureaucratic responses to farmers’water-management innovations in the Gezira Scheme. The appended2003EBSCO notice does not establish the article’s publication year.",
       "desc_ar": "يبحث توني بارنيت استجابة البيروقراطيين لابتكارات المزارعين في إدارة مياه مشروع الجزيرة؛ إشعار إبسكو المضاف لعام 2003 لا يثبت سنة نشر المقال الأصلية.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/why-are-bureaucrats-slow-adopters-water-management-in-the-ge.epub",
+      "source": "https://doi.org/10.1111/j.1467-9523.1979.tb00671.x",
       "author_ar": "Tony Barnett",
       "citation": "Tony Barnett. n.d.. Why Are Bureaucrats Slow Adopters? The Case of Water Management in the Gezira Scheme. 11article pages ending printed70 plus appended EBSCO notice=12physical pages;original publication year not established.",
       "citation_ar": "Tony Barnett. n.d.. Why Are Bureaucrats Slow Adopters? The Case of Water Management in the Gezira Scheme. 11article pages ending printed70 plus appended EBSCO notice=12physical pages;original publication year not established.",
       "edition": "11article pages ending printed70 plus appended EBSCO notice=12physical pages;original publication year not established",
       "title_full": "Why Are Bureaucrats Slow Adopters? The Case of Water Management in the Gezira Scheme",
-      "year_status": "Original publication year unestablished;scan,upload and reference dates are not substituted."
+      "year_status": "Original publication year unestablished;scan,upload and reference dates are not substituted.",
+      "homepage_id": "09efb964d65b1c65117ee0f603397212fb92de4c52fe1473d3e9adde1dac1576",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "Histoire et Civilisations du Soudan",
@@ -8376,7 +8443,7 @@
       ],
       "desc": "Ibrahim Zakaria Bahreldin’s2020article proposes a sustainable approach to developing Khartoum’s riverfront.",
       "desc_ar": "مقال لإبراهيم زكريا بهاء الدين صدر عام 2020، يقترح تصوراً مستداماً لتطوير واجهة الخرطوم النهرية؛ مجلة الهندسة المدنية والعمارة 8(2)، ص 113–126.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/beyond-the-riverside-alternative-sustainable-vision-for-khar.epub",
+      "source": "https://doi.org/10.13189/cea.2020.080209",
       "author_ar": "Ibrahim Zakaria Bahreldin",
       "citation": "Ibrahim Zakaria Bahreldin. 2020. Beyond the Riverside: An Alternative Sustainable Vision for Khartoum Riverfront Development. Civil Engineering and Architecture8(2),113-126,2020;14-page publisher article.",
       "citation_ar": "Ibrahim Zakaria Bahreldin. 2020. Beyond the Riverside: An Alternative Sustainable Vision for Khartoum Riverfront Development. Civil Engineering and Architecture8(2),113-126,2020;14-page publisher article.",
@@ -8385,7 +8452,10 @@
         "DOI": "10.13189/cea.2020.080209"
       },
       "title_full": "Beyond the Riverside: An Alternative Sustainable Vision for Khartoum Riverfront Development",
-      "year": "2020"
+      "year": "2020",
+      "homepage_id": "65e79bf7913ae42d7f8f708dffc07186ddb67c4d6eace7a44855569778d19dd3",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "City Making in Africa: Urban Planning and City Management",
@@ -8494,13 +8564,17 @@
       ],
       "desc": "Technical and financial feasibility study for gold mining development in Block 14 of Sudan's mineral concession areas.",
       "desc_ar": "دراسة الجدوى التقنية والمالية لتطوير التعدين الذهبي في القطعة 14 من مناطق الامتياز المعدني السودانية.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/feasibility-study-block-14-gold-project-sudan.epub",
+      "source": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/feasibility-study-block-14-gold-carla-kaboth.pdf",
       "author_ar": "Lycopodium",
       "citation": "Lycopodium. 2020. Block14 Gold Project, Republic of Sudan: NI43-101 Technical Report. Report14September2020, effective31August2020; same bytes as other Block14 alias.",
       "citation_ar": "Lycopodium. 2020. Block14 Gold Project, Republic of Sudan: NI43-101 Technical Report. Report14September2020, effective31August2020; same bytes as other Block14 alias.",
       "edition": "Report14September2020, effective31August2020; same bytes as other Block14 alias",
       "title_full": "Block14 Gold Project, Republic of Sudan: NI43-101 Technical Report",
-      "year": "2020"
+      "year": "2020",
+      "homepage_id": "4e32e98f26984bdaf8896ce87cb67e4499f8ce0f80bb868d17934f7717c60330",
+      "download": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/feasibility-study-block-14-gold-carla-kaboth.pdf",
+      "source_label_en": "Download PDF",
+      "source_label_ar": "تنزيل PDF"
     },
     {
       "title": "Food, Poverty and Vulnerability Index for the Nile Basin Region 2009",
@@ -8531,7 +8605,7 @@
       ],
       "desc": "Khartoum sky trains network: a study on implementing caterpillar trains concept in Khartoum. Published in 2020. MATEC Web of Conferences308,02003;ICTTE2019conference;5-page2020article.",
       "desc_ar": "«قطارات الخرطوم السماوية: تطبيق مفهوم قطارات الجسر في الخرطوم». سنة النشر 2020. الجهة أو الأسماء الواردة في النسخة الأصلية: Mohammed A. Mohammed; Omer Mohammed; Mohamed Ibrahim; Huda G. Osman.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/khartoum-sky-trains-implementing-caterpillar-trains-in-khart.epub",
+      "source": "https://doi.org/10.1051/matecconf/202030802003",
       "author_ar": "Mohammed A. Mohammed; Omer Mohammed; Mohamed Ibrahim; Huda G. Osman",
       "citation": "Mohammed A. Mohammed; Omer Mohammed; Mohamed Ibrahim; Huda G. Osman. 2020. Khartoum sky trains network: a study on implementing caterpillar trains concept in Khartoum. MATEC Web of Conferences308,02003;ICTTE2019conference;5-page2020article. DOI:10.1051/matecconf/202030802003.",
       "citation_ar": "Mohammed A. Mohammed; Omer Mohammed; Mohamed Ibrahim; Huda G. Osman. 2020. Khartoum sky trains network: a study on implementing caterpillar trains concept in Khartoum. MATEC Web of Conferences308,02003;ICTTE2019conference;5-page2020article. DOI:10.1051/matecconf/202030802003.",
@@ -8540,7 +8614,10 @@
         "DOI": "10.1051/matecconf/202030802003"
       },
       "title_full": "Khartoum sky trains network: a study on implementing caterpillar trains concept in Khartoum",
-      "year": "2020"
+      "year": "2020",
+      "homepage_id": "4ac589f892bcbfd647a9f86003b4803bd39ac80ece9eee7604a178b4aa1d8f9b",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "Republic of Sudan Ministry of Minerals: Geological Survey",
@@ -8848,13 +8925,17 @@
       ],
       "desc": "UNCTAD investment policy review assessing Sudan's regulatory framework, investment climate, and recommendations for improvement.",
       "desc_ar": "مراجعة سياسة الاستثمار للأونكتاد تقيّم الإطار التنظيمي لاستثمار السودان ومناخ الأعمال وتوصيات التحسين.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/investment-policy-review-sudan.epub",
+      "source": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/investment-policy-review-of-the-unctad.pdf",
       "author_ar": "United Nations Conference on Trade and Development",
       "citation": "United Nations Conference on Trade and Development. 2015. Investment Policy Review: The Sudan. United Nations2015; same file as another catalog alias.",
       "citation_ar": "United Nations Conference on Trade and Development. 2015. Investment Policy Review: The Sudan. United Nations2015; same file as another catalog alias.",
       "edition": "United Nations2015; same file as another catalog alias",
       "title_full": "Investment Policy Review: The Sudan",
-      "year": "2015"
+      "year": "2015",
+      "homepage_id": "27531fe43a6dfd58eb4031d133cc40b042f25056392c3f8e7af138b58cddd0e1",
+      "download": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/investment-policy-review-of-the-unctad.pdf",
+      "source_label_en": "Download PDF",
+      "source_label_ar": "تنزيل PDF"
     },
     {
       "title": "Southern Corridor Great Lakes Region Railway: Pre-Feasibility Study",
@@ -10033,13 +10114,16 @@
       ],
       "desc": "A scholarly examination of Ottoman archival sources and 17th-century travel accounts for the Funj Sultanate of Sennar, revealing the extent of Ottoman-Funj diplomatic and religious contacts and clarifying the relationship between the two powers in the Nile Valley.",
       "desc_ar": "دراسة أكاديمية للمصادر العثمانية وروايات الرحالة من القرن 17 حول سلطنة الفونج بسنار، تكشف حجم العلاقات الدبلوماسية والدينية بين القوتين في وادي النيل.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/ottomans-funj-sultanate-sixteenth-seventeenth.pdf",
+      "source": "https://doi.org/10.1017/s0041977x11000838",
       "author_ar": "A. C. S. Peacock",
       "citation": "A. C. S. Peacock. 2012. The Ottomans and the Funj Sultanate in the sixteenth and seventeenth centuries. Bulletin of the School of Oriental and African Studies75(1),87-111; DOI10.1017/S0041977X11000838.",
       "citation_ar": "A. C. S. Peacock. 2012. The Ottomans and the Funj Sultanate in the sixteenth and seventeenth centuries. Bulletin of the School of Oriental and African Studies75(1),87-111; DOI10.1017/S0041977X11000838.",
       "edition": "Bulletin of the School of Oriental and African Studies75(1),87-111; DOI10.1017/S0041977X11000838",
       "title_full": "The Ottomans and the Funj Sultanate in the sixteenth and seventeenth centuries",
-      "year": "2012"
+      "year": "2012",
+      "homepage_id": "f87fd131e05a0332f4b7aa3efb87c98658c8fab991b7baaedf6eb0e151fc34f9",
+      "source_label_en": "View publication (DOI)",
+      "source_label_ar": "عرض المنشور (DOI)"
     },
     {
       "title": "Swan Song in the Nile Valley: The Mamluk Statelet in Dongola 1812-1820",
@@ -10159,13 +10243,17 @@
       ],
       "desc": "A sweeping narrative history of Sudan from Muhammad Ali's 1821 conquest through the post-independence era, showing how the recurrent patterns of civil war, religious-ethnic division, and failed leadership planted in the colonial period have shaped every subsequent crisis — essential background for any serious analysis of Sudan's development challenges.",
       "desc_ar": "سرد تاريخي شامل للسودان من غزو محمد علي 1821 حتى مرحلة ما بعد الاستقلال، يكشف كيف أسهمت الأنماط المتكررة من الحرب الأهلية والانقسام الديني الإثني في تشكيل كل أزمة لاحقة.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/history-of-modern-sudan-collins.pdf",
+      "source": "https://assets.cambridge.org/97805216/74959/frontmatter/9780521674959_frontmatter.pdf",
       "author_ar": "Robert O. Collins",
       "citation": "Robert O. Collins. 2008. A History of Modern Sudan. Cambridge University Press2008; frontmatter extract.",
       "citation_ar": "Robert O. Collins. 2008. A History of Modern Sudan. Cambridge University Press2008; frontmatter extract.",
       "edition": "Cambridge University Press2008; frontmatter extract",
       "title_full": "A History of Modern Sudan",
-      "year": "2008"
+      "year": "2008",
+      "homepage_id": "e86ace5379cee648769e1e4ba2f782ca137db6f0e94344b15bda08850ea734bc",
+      "download": "https://assets.cambridge.org/97805216/74959/frontmatter/9780521674959_frontmatter.pdf",
+      "source_label_en": "View front matter (PDF)",
+      "source_label_ar": "عرض الصفحات التمهيدية (PDF)"
     },
     {
       "title": "Current Status of Agriculture and Future Challenges in Sudan",
@@ -10754,7 +10842,11 @@
       ],
       "desc": "IMF working paper assessing the scale, timing, and composition of the fiscal adjustment Sudan needed following South Sudan's secession and the loss of oil revenue, weighing spending cuts against revenue mobilization.",
       "desc_ar": "ورقة عمل لصندوق النقد الدولي تقيّم حجم التعديل المالي المطلوب في السودان بعد انفصال الجنوب وفقدان عوائد النفط، موازنة بين خفض الإنفاق وتعبئة الإيرادات.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/fiscal-adjustment-sudan-size-speed-composition.pdf"
+      "source": "https://www.imf.org/external/pubs/ft/wp/2010/wp1079.pdf",
+      "homepage_id": "a1666bc5da73a9b8a98b53e0b980cec03e20860c280023db7aaf2b19a12a654e",
+      "download": "https://www.imf.org/external/pubs/ft/wp/2010/wp1079.pdf",
+      "source_label_en": "Download PDF",
+      "source_label_ar": "تنزيل PDF"
     },
     {
       "title": "Sudan: Request for a 39-Month Arrangement Under the Extended Credit Facility",
@@ -10767,7 +10859,10 @@
       ],
       "desc": "IMF Country Report No. 21/142: the staff report and press release backing Sudan's 2021 Extended Credit Facility arrangement, covering the reform program agreed after Sudan cleared its arrears and reached the HIPC decision point.",
       "desc_ar": "تقرير قطري لصندوق النقد الدولي رقم 21/142 يوثّق برنامج الإصلاح الذي اتفق عليه بعد تسوية السودان لمتأخراته المالية وبلوغه نقطة قرار مبادرة الدول الفقيرة المثقلة بالديون.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/sudan-imf-ecf-arrangement-2021.pdf"
+      "source": "https://www.imf.org/en/publications/cr/issues/2021/06/30/sudan-request-for-a-39-month-arrangement-under-the-extended-credit-facility-press-release-461358",
+      "homepage_id": "ed2835853255788e51235415257d59f52302633c8ae48a0d33cab32f91a8a8e5",
+      "source_label_en": "View publication record",
+      "source_label_ar": "عرض بيانات المنشور"
     },
     {
       "title": "Sudan: Selected Issues Paper",
@@ -10779,7 +10874,10 @@
       ],
       "desc": "IMF Country Report No. 12/299, a companion analytical paper to Sudan's 2012 Article IV consultation, examining post-secession fiscal adjustment, inflation dynamics, and exchange rate policy options.",
       "desc_ar": "تقرير قطري لصندوق النقد الدولي رقم 12/299 يرافق مشاورات المادة الرابعة لعام 2012، ويتناول التعديل المالي بعد الانفصال وديناميكيات التضخم وخيارات سياسة سعر الصرف.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/sudan-imf-selected-issues-2012.pdf"
+      "source": "https://www.imf.org/en/publications/cr/issues/2016/12/31/sudan-selected-issues-paper-40082",
+      "homepage_id": "a287d64658919af3b955740cca71127ccbc13b3b73e3e25e6310f4779bb9ecdd",
+      "source_label_en": "View publication record",
+      "source_label_ar": "عرض بيانات المنشور"
     },
     {
       "title": "The Determinants of Inflation in Sudan",
@@ -11157,7 +11255,10 @@
       ],
       "desc": "A 1933 geological and prehistoric survey (Oriental Institute Publication 17) of Paleolithic-era human habitation along the Nile in Nubia and Upper Egypt, part of the Institute's early Prehistoric Survey of Egypt and Western Asia.",
       "desc_ar": "مسح جيولوجي وأثري لعصور ما قبل التاريخ (منشورات المعهد الشرقي رقم 17، 1933) للاستيطان البشري في العصر الحجري القديم على ضفاف النيل في النوبة وصعيد مصر، ضمن المسح المبكر لما قبل التاريخ في مصر وغرب آسيا.",
-      "source": "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/oip17.pdf"
+      "source": "https://isac.uchicago.edu/publications/paleolithic-man-and-nile-faiyum-divide-pliocene-and-pleistocene",
+      "homepage_id": "b6c5db51f51854a819720e4536e7060fd5084e07022d92cd2ed7808a7628d93d",
+      "source_label_en": "View publication record",
+      "source_label_ar": "عرض بيانات المنشور"
     },
     {
       "title": "Sudan Intelligence Reports, 1889–1958 (Durham Sudan Archive digitized series)",

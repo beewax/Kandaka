@@ -38,7 +38,7 @@ class LibraryRotationTest(unittest.TestCase):
             root = Path(directory)
             (root / 'layouts/partials').mkdir(parents=True)
             (root / 'data').mkdir()
-            for name in ['library-week.html', 'library-selection.html', 'library-home-pool.html', 'library-file-label.html']:
+            for name in ['library-week.html', 'library-selection.html', 'library-home-pool.html', 'library-file-label.html', 'library-recovery.html']:
                 shutil.copyfile(REPO / 'layouts/partials' / name, root / 'layouts/partials' / name)
             (root / 'hugo.toml').write_text('baseURL="https://example.test/"\n[languages.en]\nweight=1\n[languages.ar]\nweight=2\n')
             for filename, data in [('cases.json', cases), ('library.json', {'books': [sample, unavailable, sample]}),
@@ -67,8 +67,11 @@ class LibraryRotationTest(unittest.TestCase):
         self.assertEqual(en['pool'][0]['desc'], sample['desc'])
         self.assertEqual(ar['pool'][0]['title'], sample['title_ar'])
         self.assertEqual(ar['pool'][0]['author'], sample['author_ar'])
-        self.assertEqual(en['pool'][1]['label'], 'File unavailable')
-        self.assertEqual(ar['pool'][1]['label'], 'الملف غير متاح')
+        self.assertEqual(en['pool'][1]['label'], 'Search Google Scholar')
+        self.assertEqual(ar['pool'][1]['label'], 'بحث في الباحث العلمي من Google')
+        for pool in (en['pool'], ar['pool']):
+            self.assertFalse(pool[1]['download'])
+            self.assertEqual(pool[1]['href'], 'https://scholar.google.com/scholar?q=Unavailable+file')
         results = {x['name']: x for x in en['cases']}
         self.assertEqual(results[times[0]]['selected'], results[times[2]]['selected'])
         self.assertEqual(results[times[3]]['selected'], results[times[4]]['selected'])

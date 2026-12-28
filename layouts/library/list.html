@@ -105,7 +105,11 @@
       {{- end }}
     </div>
     <div class="lib-action">
-      {{- if eq $b.access_type "external_article" }}
+      {{- $recovery := partial "library-recovery.html" (dict "book" $b "isAr" $isAr) -}}
+      {{- if $recovery }}
+      <a class="lib-btn lib-btn-src" href="{{ $recovery.href }}" target="_blank" rel="noopener noreferrer">{{ $recovery.label }}</a>
+      <a class="lib-btn lib-btn-src" href="{{ $recovery.catalog }}" target="_blank" rel="noopener noreferrer">{{ if $isAr }}بحث في فهرس WorldCat{{ else }}Search WorldCat{{ end }}</a>
+      {{- else if eq $b.access_type "external_article" }}
       <a class="lib-btn lib-btn-src" href="{{ $b.source }}" target="_blank" rel="noopener noreferrer">{{ if $isAr }}{{ $b.access_label_ar | default "قراءة المقال الأصلي (رابط خارجي)" }}{{ else }}{{ $b.access_label_en | default "Read original article (external link)" }}{{ end }}</a>
       {{- else }}
       {{- with .download }}
