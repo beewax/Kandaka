@@ -4,7 +4,8 @@ author: Kandaka
 category: Development
 description: A ten-year plan, 2027–2036, from early childhood to advanced industry and lifelong learning
 translationKey: sudan-education-superpower
-draft: true
+date: "2026-12-28T16:21:43.000Z"
+draft: false
 tags:
 - Sudan
 - education

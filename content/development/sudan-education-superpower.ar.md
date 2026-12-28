@@ -4,7 +4,8 @@ author: كنداكة
 category: تنمية
 description: خطة لعشر سنوات، من 2027 إلى 2036، تبدأ بالطفولة المبكرة وتمتد إلى الصناعات المتقدمة والتعلّم مدى الحياة
 translationKey: sudan-education-superpower
-draft: true
+date: "2026-12-28T16:21:43.000Z"
+draft: false
 tags:
 - السودان
 - التعليم
