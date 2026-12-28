@@ -1,5 +1,5 @@
 ---
-title: Could Sudan Become an Education Superpower?
+title: A Ten-Year Plan to Make Sudan a Leader in Education
 author: Kandaka
 category: Development
 description: A ten-year plan, 2027–2036, from early childhood to advanced industry and lifelong learning

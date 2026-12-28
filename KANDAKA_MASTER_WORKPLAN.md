@@ -3184,3 +3184,12 @@ Added the approved English and Arabic summaries for Sudan Multi-Sector Needs Ass
 The owner added [Midjourney](https://www.midjourney.com/) as an approved image-generation option for Kandaka and selected it for the first cover of **When Diesel Gets Dearer, Who Pays for Sudan’s Food?** in English and Arabic. Observe the existing article-specific cover review. Record the provider, selected artwork and localized alt text and label the final cover as an AI-generated editorial illustration.
 
 The published diesel article initially had no article cover. Its inline Meroë book promotion supplied the image the owner flagged. The original cover brief proposed a sack of sorghum beside a diesel container in a contemporary Sudanese grain market. See the diesel article’s cover approval for the Leonardo.Ai artwork the owner ultimately selected.
+
+## 27 December 2026 Chicago — B07 headline update and standing headline preference
+
+The owner requested optimistic, declarative headlines in both languages. Avoid question titles for future Kandaka articles. Present proposals as plans and distinguish them from adopted government policy. Preserve other reviewed packages pending any title-specific edits.
+
+Use **A Ten-Year Plan to Make Sudan a Leader in Education** / **خطة عشرية لجعل السودان رائداً في التعليم** for B07. This replaces the question titles and pre-release checksums in the earlier approval record. Only the two title fields changed. Both approved bodies, URLs, draft protection and the 28 December 10:15 a.m. Chicago schedule with 48-hour minimum spacing remain unchanged.
+
+- EN SHA-256 `9aa88afb7d204b7dacb1f336f546dc5e8c968019377d038a3fd873567f5860e7`
+- AR SHA-256 `1d66ad8cce6d506f584b1858ce52e0068fd5116172d47e8955b51efc6b63e32c`
