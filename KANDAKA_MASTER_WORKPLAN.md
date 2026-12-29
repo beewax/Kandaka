@@ -3217,3 +3217,8 @@ https://kandaka.com/ar/development/sudan-education-superpower/
 
 ## B07 workshop cover verified live / غلاف ورشة الأبيض
 28 December 2026 Chicago. Owner approved the OpenAI illustration education-workshop-el-obeid.png for both editions, captions and alt localized. Commit b5fb8e431147b15542d5308d17c71b786c99bfb3, production 6b3308bab82a59c2e6e24468 published 2026-12-29T01:13:06.580Z. Verified 01:13:40Z, exact SHA256 a367a5c86f4591048ec8eee700ada5fe70303ce19a133bde83a52b30043615f2. Both pages, homepage carousel and cards, sharing image tags checked, bodies and publication date unchanged. No scheduling changes.
+
+
+## Approved OneDrive Library pair — Ghaba and Muweis
+
+Owner explicitly approved publication of Ghaba in Context (Salvatori and Usai, 2016, pp.121–134) and Maillot's The Palace of Muweis and the Early Meroitic Levels (Dotawo 3, 2016, pp.179–200), in English and Arabic with original-source links. Catalog commit c4bba241085490929f4831d46666d71ce8992a28 increases 674 to 676 records; all previous records retained. Approved bilingual summaries preserved. Exact titles and source URLs rechecked for duplicates. The existing Palace of Muweis in the Shendi Reach is a separate work and remains unchanged. Selected local passages reviewed, not every figure or the complete Ghaba book. Source-linked entries only: https://www.academia.edu/37540954/Ghaba_in_Context and https://digitalcommons.fairfield.edu/djns/vol3/iss1/10/ . Zero PDF uploads; redistribution/figure rights remain unverified. OneDrive originals preserved. No article publication, editorial approval or schedule changed. Production verification to be recorded in the local release receipt.
