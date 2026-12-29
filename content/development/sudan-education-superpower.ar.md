@@ -5,6 +5,11 @@ category: تنمية
 description: تقترح كنداكة للفترة من ٢٠٢٧ إلى ٢٠٣٦ ربط التعليم المدرسي والتلمذة المهنية والبحث الجامعي بما تحتاج إليه مزارع السودان وورشه ومصانعه لتواصل الإنتاج.
 translationKey: sudan-education-superpower
 date: "2026-12-28T16:21:43.000Z"
+cover:
+  image: /images/uploads/education-workshop-el-obeid.png
+  alt: مدرّبة سودانية تشرح لمتدرّب موضع المحمل في محرّك كهربائي داخل ورشة بجوار معصرة سمسم.
+  caption: ورشة تدريب متخيّلة في الأبيض. رسم توضيحي أُنتج لكنداكة بالذكاء الاصطناعي باستخدام أدوات OpenAI.
+  relative: false
 draft: false
 tags:
 - السودان

@@ -5,6 +5,11 @@ category: Development
 description: Kandaka’s proposal for 2027–2036 connects school, apprenticeships and university research to the work of keeping Sudan’s farms, workshops and factories running.
 translationKey: sudan-education-superpower
 date: "2026-12-28T16:21:43.000Z"
+cover:
+  image: /images/uploads/education-workshop-el-obeid.png
+  alt: A Sudanese instructor shows an apprentice the bearing of an electric motor in a workshop beside a sesame oil press.
+  caption: An imagined training workshop in El Obeid. AI-generated editorial illustration by OpenAI for Kandaka.
+  relative: false
 draft: false
 tags:
 - Sudan
