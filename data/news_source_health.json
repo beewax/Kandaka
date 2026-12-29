@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:13:19.646812+00:00",
+  "updated": "2026-12-29T06:40:20.592593+00:00",
   "sources": [
     {
       "id": "dabanga-en",
@@ -26,15 +26,15 @@
       "id": "bbc-africa",
       "language": "en",
       "status": "ok",
-      "items": 32,
-      "accepted": 2
+      "items": 33,
+      "accepted": 3
     },
     {
       "id": "aljazeera-en",
       "language": "en",
       "status": "ok",
       "items": 25,
-      "accepted": 2
+      "accepted": 1
     },
     {
       "id": "guardian-world",
@@ -46,9 +46,9 @@
     {
       "id": "france24-africa",
       "language": "en",
-      "status": "ok",
-      "items": 30,
-      "accepted": 4
+      "status": "fetch_failed",
+      "items": 0,
+      "accepted": 0
     },
     {
       "id": "african-arguments",
@@ -89,15 +89,15 @@
       "id": "alaraby-ar",
       "language": "ar",
       "status": "ok",
-      "items": 171,
-      "accepted": 3
+      "items": 167,
+      "accepted": 2
     },
     {
       "id": "un-news-ar",
       "language": "ar",
       "status": "ok",
       "items": 30,
-      "accepted": 3
+      "accepted": 4
     },
     {
       "id": "altaghyeer-en",
