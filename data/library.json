@@ -1,6 +1,45 @@
 {
   "books": [
     {
+      "title": "Sudan advances nationwide polio outbreak response in 12 states",
+      "title_ar": "السودان يوسّع الاستجابة لتفشّي شلل الأطفال في ١٢ ولاية",
+      "author": "UNICEF",
+      "author_ar": "اليونيسف",
+      "year": "2026",
+      "publication_date": "2026-12-23",
+      "source": "https://www.unicef.org/sudan/press-releases/sudan-advances-nationwide-polio-outbreak-response-12-states",
+      "desc": "Sudan’s Ministry of Health launched a second polio vaccination round scheduled for 21–24 December, targeting around 6.6 million children under five. The announcement also describes plans to give measles and rubella vaccine to more than 120,000 children in five previously inaccessible South Kordofan localities. Blue Nile’s campaign was to begin once logistical supplies became available. The release identifies the planned reach and operational constraints as of December 23. It reports that the October round reached 6.6 million children, while December’s figures are targets whose achievement requires later verification.",
+      "desc_ar": "أطلقت وزارة الصحة السودانية جولة ثانية للتطعيم ضد شلل الأطفال، مقرّرة من ٢١ إلى ٢٤ ديسمبر، تستهدف نحو ٦٫٦ ملايين طفل دون الخامسة. ويعرض الإعلان أيضاً خطة لتطعيم أكثر من ١٢٠ ألف طفل ضد الحصبة والحصبة الألمانية في خمس محليات بجنوب كردفان تعذّر الوصول إليها سابقاً. وكان بدء حملة النيل الأزرق مشروطاً بتوفّر الإمدادات اللوجستية. ويوثّق البيان الأهداف والقيود التشغيلية حتى ٢٣ ديسمبر. ويفيد بأن جولة أكتوبر وصلت إلى ٦٫٦ ملايين طفل، بينما تمثّل أرقام ديسمبر أهدافاً يحتاج تحقّقها إلى متابعة لاحقة.",
+      "tags": [
+        "Health",
+        "Humanitarian"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original UN publication linked."
+    },
+    {
+      "title": "Statement on escalation of conflict in Gedaref",
+      "title_ar": "بيان بشأن تصاعد النزاع في القضارف",
+      "author": "Denise Brown, UN Resident and Humanitarian Coordinator in Sudan",
+      "author_ar": "دينيس براون، المنسّقة المقيمة ومنسّقة الشؤون الإنسانية للأمم المتحدة في السودان",
+      "year": "2026",
+      "publication_date": "2026-12-27",
+      "source": "https://www.unocha.org/publications/report/sudan/statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-escalation-conflict-gedaref",
+      "desc": "Denise Brown warns that an apparent escalation in Gedaref threatens civilians and has forced thousands to flee in recent days. She identifies more than 55,000 refugees and 150,000 displaced people already living in the state as populations at risk. The statement calls for civilian protection as the war spreads. Those figures describe populations already present in Gedaref and should not be added to the unspecified number newly displaced. The short statement gives no detailed incident list, displacement methodology or assessment of the full humanitarian needs.",
+      "desc_ar": "تحذّر دينيس براون من أن تصعيداً ظاهراً في القضارف يهدّد المدنيين ودفع آلاف الأشخاص إلى الفرار خلال الأيام السابقة. وتشير إلى أن أكثر من ٥٥ ألف لاجئ و١٥٠ ألف نازح كانوا يقيمون بالفعل في الولاية معرّضون للخطر. ويدعو البيان إلى حماية المدنيين مع اتساع الحرب. وتصف هذه الأرقام فئات موجودة مسبقاً في القضارف، ولا تُجمع مع العدد غير المحدّد للنازحين الجدد. ولا يقدّم البيان القصير قائمة تفصيلية بالحوادث أو منهجية لتقدير النزوح أو تقييماً شاملاً للاحتياجات الإنسانية.",
+      "tags": [
+        "Humanitarian"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original source",
+      "access_label_ar": "قراءة المصدر الأصلي",
+      "pdf_stored": false,
+      "rights_note": "Original UN publication linked."
+    },
+    {
       "title": "More Food, More Jobs, More Hope — World Bank Expands Support for Sudanese Families",
       "title_ar": "مزيد من الغذاء والعمل والأمل — البنك الدولي يوسّع دعمه للأسر السودانية",
       "author": "World Bank",
