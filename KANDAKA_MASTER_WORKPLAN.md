@@ -3214,3 +3214,6 @@ Educating Sudan for an Industrial Future / تعليم السودان من أجل
 Cover audit and minified Hugo 0.160.0 passed. Release f2483b91727aff10ccd8400dd049343341a8d82e. Netlify production 6b32a9367b8f6a4e00fea3fb published 2026-12-28T18:25:18.930Z. Verified 2026-12-28T18:25:24.669Z. HTTP 200 and full text and links matched build, 47 distinct editorial sources each.
 https://kandaka.com/development/sudan-education-superpower/
 https://kandaka.com/ar/development/sudan-education-superpower/
+
+## B07 workshop cover verified live / غلاف ورشة الأبيض
+28 December 2026 Chicago. Owner approved the OpenAI illustration education-workshop-el-obeid.png for both editions, captions and alt localized. Commit b5fb8e431147b15542d5308d17c71b786c99bfb3, production 6b3308bab82a59c2e6e24468 published 2026-12-29T01:13:06.580Z. Verified 01:13:40Z, exact SHA256 a367a5c86f4591048ec8eee700ada5fe70303ce19a133bde83a52b30043615f2. Both pages, homepage carousel and cards, sharing image tags checked, bodies and publication date unchanged. No scheduling changes.
