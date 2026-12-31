@@ -1,0 +1,42 @@
+{{/* Select once from the English publication dates, then localize the same
+     ordered bilingual pairs. Production RegularPages excludes protected drafts
+     and future/expired content. One newest article per section + weekly archive. */}}
+{{- $lang := .Site.Language.Lang -}}
+{{- $sections := slice "ideas" "development" "history" "culture" -}}
+{{- $eligible := slice -}}
+{{- range hugo.Sites -}}
+  {{- if eq .Language.Lang "en" -}}
+    {{- range .RegularPages -}}
+      {{- if and (in $sections .Section) (not .Draft) (not (.Date.After now)) -}}
+        {{- $ar := where .Translations "Language.Lang" "ar" -}}
+        {{- if $ar -}}
+          {{- $other := index $ar 0 -}}
+          {{- if and (not $other.Draft) (not ($other.Date.After now)) -}}
+            {{- $eligible = $eligible | append . -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $ordered := sort (sort $eligible "Path") "Date" "desc" -}}
+{{- $chosen := slice -}}
+{{- $seen := slice -}}
+{{- $older := slice -}}
+{{- range $ordered -}}
+  {{- if not (in $seen .Section) -}}
+    {{- $chosen = $chosen | append . -}}
+    {{- $seen = $seen | append .Section -}}
+  {{- else -}}
+    {{- $older = $older | append (dict "id" .Path "since" (.Date.Format "2006-01-02T15:04:05Z07:00") "value" .) -}}
+  {{- end -}}
+{{- end -}}
+{{- $weekly := partial "weekly-visual-selection.html" (dict "items" $older "limit" 1 "stride" 1) -}}
+{{- $chosen = $chosen | append $weekly -}}
+{{- $localized := slice -}}
+{{- range $chosen -}}
+  {{- range where .AllTranslations "Language.Lang" $lang -}}
+    {{- $localized = $localized | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $localized -}}

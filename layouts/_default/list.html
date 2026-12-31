@@ -530,10 +530,7 @@ html[data-theme="dark"] .k-nile-home-kicker { color: #ffd84d; }
 </section>
 
 {{/* ══════════════════ AUTOMATED FEATURED CAROUSEL ══════════════════ */}}
-{{- $latestIdeas := first 1 (sort (where .Site.RegularPages "Section" "ideas") "Date" "desc") }}
-{{- $latestDevelopment := first 1 (sort (where .Site.RegularPages "Section" "development") "Date" "desc") }}
-{{- $latestHistory := first 1 (sort (where .Site.RegularPages "Section" "history") "Date" "desc") }}
-{{- $latestCulture := first 1 (sort (where .Site.RegularPages "Section" "culture") "Date" "desc") }}
+{{- $carouselArticles := partial "homepage-carousel-articles.html" . }}
 {{- $homepagePhotoItems := partial "homepage-photo-pool.html" . }}
 {{- $homepagePhotos := partial "weekly-visual-selection.html" (dict "items" $homepagePhotoItems "limit" 3) }}
 {{- $carouselImageCandidates := first 1 $homepagePhotos }}
@@ -541,62 +538,26 @@ html[data-theme="dark"] .k-nile-home-kicker { color: #ffd84d; }
 <section class="k-featured" aria-labelledby="featured-heading" data-k-carousel>
   <p class="k-featured-kicker" id="featured-heading">{{ if $isAr }}الأحدث في كاندكة{{ else }}Latest on Kandaka{{ end }}</p>
   <div class="k-featured-viewport" aria-live="off">
-    {{- range $latestIdeas }}
-    <article class="k-featured-slide is-active" data-k-slide aria-hidden="false">
-      {{- $ideaImage := .Params.cover.image | default "/images/uploads/kandaka-nubian-queens.jpg" }}
-      <img class="k-featured-media" src="{{ $ideaImage | relURL }}" alt="" loading="eager">
-      <div class="k-featured-content">
-        <span class="k-featured-label">{{ if $isAr }}أفكار{{ else }}Ideas{{ end }}</span>
-        <h2 class="k-featured-title">{{ .Title }}</h2>
-        {{- with .Description }}<p class="k-featured-summary">{{ . }}</p>{{- end }}
-        <a class="k-featured-link" href="{{ .RelPermalink }}">{{ if $isAr }}اقرأ المقال ←{{ else }}Read the article →{{ end }}</a>
-      </div>
-    </article>
-    {{- end }}
-
-    {{- range $latestDevelopment }}
-    <article class="k-featured-slide k-featured-slide--development" data-k-slide aria-hidden="true">
-      {{- $developmentImage := .Params.cover.image | default "/images/uploads/rebuilding-khartoum.jpg" }}
-      <img class="k-featured-media" src="{{ $developmentImage | relURL }}" alt="" loading="lazy">
-      <div class="k-featured-content">
-        <span class="k-featured-label">{{ if $isAr }}التنمية{{ else }}Development{{ end }}</span>
-        <h2 class="k-featured-title">{{ .Title }}</h2>
-        {{- with .Description }}<p class="k-featured-summary">{{ . }}</p>{{- end }}
-        <a class="k-featured-link" href="{{ .RelPermalink }}">{{ if $isAr }}اقرأ التحليل ←{{ else }}Read the analysis →{{ end }}</a>
-      </div>
-    </article>
-    {{- end }}
-
-    {{- range $latestHistory }}
-    <article class="k-featured-slide" data-k-slide aria-hidden="true">
-      {{- $historyImage := .Params.cover.image | default "/images/uploads/funj-sultanate-01-sennar-1821.jpg" }}
-      <img class="k-featured-media" src="{{ $historyImage | relURL }}" alt="" loading="lazy">
-      <div class="k-featured-content">
-        <span class="k-featured-label">{{ if $isAr }}التاريخ{{ else }}History{{ end }}</span>
-        <h2 class="k-featured-title">{{ .Title }}</h2>
-        {{- with .Description }}<p class="k-featured-summary">{{ . }}</p>{{- end }}
-        <a class="k-featured-link" href="{{ .RelPermalink }}">{{ if $isAr }}اقرأ المقال ←{{ else }}Read the article →{{ end }}</a>
-      </div>
-    </article>
-    {{- end }}
-
-    {{- range $latestCulture }}
-    <article class="k-featured-slide" data-k-slide aria-hidden="true">
-      {{- if not .Params.text_only_images }}
-      {{- $cultureImage := .Params.cover.image | default "/images/uploads/kandaka-nubian-queens.jpg" }}
-      <img class="k-featured-media" src="{{ $cultureImage | relURL }}" alt="" loading="lazy">
+    {{- range $index, $article := $carouselArticles }}
+    {{- $section := $article.Section }}
+    {{- $labels := dict "ideas" (cond $isAr "أفكار" "Ideas") "development" (cond $isAr "التنمية" "Development") "history" (cond $isAr "التاريخ" "History") "culture" (cond $isAr "الثقافة" "Culture") }}
+    {{- $fallbacks := dict "ideas" "/images/uploads/kandaka-nubian-queens.jpg" "development" "/images/uploads/rebuilding-khartoum.jpg" "history" "/images/uploads/funj-sultanate-01-sennar-1821.jpg" "culture" "/images/uploads/kandaka-nubian-queens.jpg" }}
+    <article class="k-featured-slide{{ if eq $section "development" }} k-featured-slide--development{{ end }}{{ if eq $index 0 }} is-active{{ end }}" data-k-slide aria-hidden="{{ if eq $index 0 }}false{{ else }}true{{ end }}">
+      {{- if not (and (eq $section "culture") $article.Params.text_only_images) }}
+      {{- $image := $article.Params.cover.image | default (index $fallbacks $section) }}
+      <img class="k-featured-media" src="{{ $image | relURL }}" alt="" loading="{{ if eq $index 0 }}eager{{ else }}lazy{{ end }}">
       {{- end }}
       <div class="k-featured-content">
-        <span class="k-featured-label">{{ if $isAr }}الثقافة{{ else }}Culture{{ end }}</span>
-        <h2 class="k-featured-title">{{ .Title }}</h2>
-        {{- with .Description }}<p class="k-featured-summary">{{ . }}</p>{{- end }}
-        <a class="k-featured-link" href="{{ .RelPermalink }}">{{ if $isAr }}اقرأ المقال ←{{ else }}Read the article →{{ end }}</a>
+        <span class="k-featured-label">{{ index $labels $section }}</span>
+        <h2 class="k-featured-title">{{ $article.Title }}</h2>
+        {{- with $article.Description }}<p class="k-featured-summary">{{ . }}</p>{{- end }}
+        <a class="k-featured-link" href="{{ $article.RelPermalink }}">{{ if eq $section "development" }}{{ if $isAr }}اقرأ التحليل ←{{ else }}Read the analysis →{{ end }}{{ else }}{{ if $isAr }}اقرأ المقال ←{{ else }}Read the article →{{ end }}{{ end }}</a>
       </div>
     </article>
     {{- end }}
 
     {{- range $carouselImageCandidates }}
-    <article class="k-featured-slide" data-k-slide data-photo-feature data-photo-id="{{ .File.TranslationBaseName }}" aria-hidden="true">
+    <article class="k-featured-slide{{ if not $carouselArticles }} is-active{{ end }}" data-k-slide data-photo-feature data-photo-id="{{ .File.TranslationBaseName }}" aria-hidden="{{ if $carouselArticles }}true{{ else }}false{{ end }}">
       <img class="k-featured-media" src="{{ .Params.image_url }}" alt="" loading="lazy" referrerpolicy="no-referrer">
       <div class="k-featured-content">
         <span class="k-featured-label">{{ if $isAr }}السودان بالصور{{ else }}Sudan in Images{{ end }}</span>
