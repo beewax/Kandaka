@@ -660,7 +660,7 @@ html[data-theme="dark"] .k-nile-home-kicker { color: #ffd84d; }
 {{- end }}
 {{- $articlePages = sort $articlePages "Date" "desc" }}
 {{- $leadURL := "" }}
-{{- range $latestIdeas }}{{- $leadURL = .RelPermalink }}{{- end }}
+{{- range first 1 $carouselArticles }}{{- $leadURL = .RelPermalink }}{{- end }}
 {{- $nonLeadArticles := slice }}
 {{- range $articlePages }}
   {{- if ne .RelPermalink $leadURL }}
