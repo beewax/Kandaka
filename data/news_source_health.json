@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:46:09.512698+00:00",
+  "updated": "2026-12-31T19:42:01.440643+00:00",
   "sources": [
     {
       "id": "dabanga-en",
@@ -18,9 +18,9 @@
     {
       "id": "ayin-en",
       "language": "en",
-      "status": "ok",
-      "items": 30,
-      "accepted": 8
+      "status": "fetch_failed",
+      "items": 0,
+      "accepted": 0
     },
     {
       "id": "bbc-africa",
@@ -55,14 +55,14 @@
       "language": "en",
       "status": "ok",
       "items": 10,
-      "accepted": 6
+      "accepted": 5
     },
     {
       "id": "un-news-en",
       "language": "en",
-      "status": "invalid_feed",
-      "items": 0,
-      "accepted": 0
+      "status": "ok",
+      "items": 30,
+      "accepted": 7
     },
     {
       "id": "dabanga-ar",
@@ -75,22 +75,22 @@
       "id": "bbc-ar",
       "language": "ar",
       "status": "ok",
-      "items": 25,
-      "accepted": 1
+      "items": 23,
+      "accepted": 2
     },
     {
       "id": "france24-ar",
       "language": "ar",
       "status": "ok",
       "items": 24,
-      "accepted": 1
+      "accepted": 3
     },
     {
       "id": "alaraby-ar",
       "language": "ar",
       "status": "ok",
-      "items": 137,
-      "accepted": 2
+      "items": 149,
+      "accepted": 5
     },
     {
       "id": "un-news-ar",
@@ -116,9 +116,9 @@
     {
       "id": "ayin-ar",
       "language": "ar",
-      "status": "ok",
-      "items": 30,
-      "accepted": 20
+      "status": "fetch_failed",
+      "items": 0,
+      "accepted": 0
     },
     {
       "id": "sudanile-ar",
@@ -153,14 +153,14 @@
       "language": "en",
       "status": "ok",
       "items": 12,
-      "accepted": 8
+      "accepted": 5
     },
     {
       "id": "tamazuj-ar",
       "language": "ar",
       "status": "ok",
       "items": 12,
-      "accepted": 2
+      "accepted": 4
     }
   ]
 }
