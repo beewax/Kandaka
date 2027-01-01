@@ -3420,3 +3420,17 @@ Other corrections:
 - Skills/technology development item: Samia Mohamed Nour’s chapter2, pp15–74, DOI10.1007/978-3-642-32811-4_2. Publisher recommended citation2013; first-online17October2012 preserved separately. Record now links to chapter metadata/abstract rather than whole-book page; full access conditional.
 
 No new sources, articles, PDFs/images or original-file changes. Pending uncertain pairs from earlier audits remain unmerged, including sorghum and Strangers Everywhere versions. Before/after snapshots, original five flags and source evidence: local deliverables/library-batch6-audit-changes.json, library-batch6-source-inspection.json and library-batch6-audit-report.md. Bilingual production receipt follows deployment in library-batch6-audit-live-receipt.json, including all five preserved flagged cards. Long-text hashing is not full reading or independent validation of scientific findings. Acquisitions remain paused.
+
+
+## Library audit batch 7 — 1 January 2027
+Existing records only; no new acquisitions, PDF uploads, article changes or original-file changes.
+Catalog commit: 68eb4a0bd793686888e142a436d334079998a4b5.
+
+- Merge the duplicate low-resolution Sudan Political Map browser print into UN Map 4458 Rev.2 (March 2012). The June 2021 browser timestamp is not a new map edition. Official UN record retained: https://digitallibrary.un.org/record/722494
+- Identify Black Kings material as Krzysztof Grzymski's April 2008 AJA 112(2) book review, not a whole book by David A. Price. Book authors Bonnet and Valbelle remain distinct from reviewer. DOI 10.3764/ajaonline1122.Grzymski; https://ajaonline.org/book-review/553/
+- Correct El-Khiday to the seven printed chapter authors: Sandro Salvatori, Donatella Usai, Mohamed Faroug Abdelrahman, Antonietta Di Matteo, Paola Iacumin, Veerle Linseele, Mongeda Khaleb Magzoub. Chapter in The Fourth Cataract and Beyond (2014), pp. 243–257; Anderson and Welsby are volume editors. Author-upload link may require an account: https://www.academia.edu/8007341/Archaeology_at_El_Khiday_new_insight_on_the_prehistory_and_history_of_Central_Sudan
+- Correct B 500's location to Jebel Barkal. Remove unsupported Dean Buonomano credit. No visible byline/date verified; PDF metadata naming Timothy Kendall is insufficient to establish authorship. Hosted EPUB identity remains unverified. This additional explicit byline limitation is not a resolved attribution.
+- Confirmed Joseph Lafayette Gaston's printed byline; left it unchanged. No matching original established for Advances on Remote Sensing; no speculative correction.
+- English and Arabic descriptions revised together. Five pre-existing unresolved flagged objects preserved byte-for-byte under JSON serialization. 645 existing records unchanged; 650 -> 649 records through one duplicate merge.
+
+Local evidence/manifest: deliverables/library-batch7-source-inspection.json and library-batch7-audit-changes.json. Production verification recorded separately in library-batch7-audit-live-receipt.json. Continue auditing remaining records; do not represent the full catalog as cleared. Keep acquisitions paused.
