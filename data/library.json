@@ -4726,26 +4726,6 @@
       "source_label_ar": "تصفح العدد 23: 28 ملف PDF لدى الناشر"
     },
     {
-      "title": "Sudan Political Map (with Cities, Roads and Rivers)",
-      "title_ar": "خريطة السودان السياسية (بالمدن والطرق والأنهار)",
-      "author": "United Nations, Department of Field Support, Cartographic Section",
-      "tags": [
-        "Maps & Reference"
-      ],
-      "desc_ar": "خريطة سياسية رسمية للسودان صادرة عن قسم الخرائط في الأمم المتحدة، تُحدد المدن الرئيسية وشبكات الطرق والأنهار والحدود الإدارية بمستوى عالٍ من الدقة الجغرافية.",
-      "download": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/sudan-political-map-with-citie-unknown.pdf",
-      "desc": "Cartographic reference showing administrative boundaries and infrastructure networks.",
-      "source": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/sudan-political-map-with-citie-unknown.pdf",
-      "author_ar": "United Nations, Department of Field Support, Cartographic Section",
-      "citation": "United Nations, Department of Field Support, Cartographic Section. 2012. Sudan. Map No. 4458 Rev. 2, March 2012; low-resolution map in June 2021 browser print.",
-      "citation_ar": "United Nations, Department of Field Support, Cartographic Section. 2012. Sudan. Map No. 4458 Rev. 2, March 2012; low-resolution map in June 2021 browser print.",
-      "edition": "Map No. 4458 Rev. 2, March 2012; low-resolution map in June 2021 browser print",
-      "title_full": "Sudan",
-      "year": "2012",
-      "source_label_en": "Download saved map PDF (1 page)",
-      "source_label_ar": "تنزيل نسخة الخريطة المحفوظة PDF (صفحة واحدة)"
-    },
-    {
       "title": "Sudan's Challenges and Opportunities: A Renaissance Project for Sudan",
       "title_ar": "تحديات السودان وفرصه: مشروع نهضة للسودان",
       "author": "Ibrahim Elbadawi; Abdelrazig Elbashir; Abdelrahman Osman; Amir Hamid Elobaid; Elfatih Eltahir; Alzaki Alhelo; Kabbashi M. Suliman",
@@ -5749,15 +5729,27 @@
       "source_limitations": "HTTP 401 from existing hosted source. No access restrictions bypassed; no replacement author inferred."
     },
     {
-      "title": "Archaeology at Al Khiday: New Insights on Sudan's Ancient Past",
-      "title_ar": "الآثار في الخيداي: رؤى جديدة حول الماضي القديم للسودان",
-      "author": "Rémy Lentzner",
+      "title": "Archaeology at El-Khiday: New Insight on the Prehistory and History of Central Sudan",
+      "title_ar": "الآثار في الخيداي: رؤى جديدة حول ما قبل التاريخ وتاريخ وسط السودان",
+      "author": "Sandro Salvatori; Donatella Usai; Mohamed Faroug Abdelrahman; Antonietta Di Matteo; Paola Iacumin; Veerle Linseele; Mongeda Khaleb Magzoub",
       "tags": [
         "Archaeology & Heritage"
       ],
-      "desc": "Excavation findings from Al Khiday site in Sudan revealing human occupation from the Mesolithic through the Meroitic periods.",
-      "desc_ar": "نتائج التنقيب في موقع الخيداي بالسودان تكشف استيطاناً بشرياً من العصر الحجري الأوسط حتى الحقبة المروية.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/archaeology-at-al-khiday-new-insights-on-sudan-s-ancient-pas.epub"
+      "desc": "A seven-author chapter in The Fourth Cataract and Beyond (2014), pp. 243–257. It presents survey and excavation evidence from El-Khiday south of Omdurman, including prehistoric sites and a post-Meroitic cemetery, alongside preliminary studies of pottery, stone tools, animal remains and human skeletal isotopes. It is a chapter, not the whole proceedings. The seven names follow its printed byline; Anderson and Welsby edited the containing volume. The source link is an author-upload platform and access may require an account.",
+      "desc_ar": "فصل لسبعة باحثين في كتاب «الشلال الرابع وما بعده» الصادر عام 2014، الصفحات 243–257. يعرض أدلة المسح والتنقيب في الخيداي جنوب أم درمان، ومنها مواقع من عصور ما قبل التاريخ ومقبرة من فترة ما بعد مروي، مع دراسات أولية للفخار والأدوات الحجرية وبقايا الحيوانات والنظائر في الهياكل البشرية. المادة فصل وليست أعمال المؤتمر كاملة. تتبع أسماء المؤلفين الترويسة المطبوعة، بينما أندرسون وويلسبي محررا المجلد. يحيل الرابط إلى منصة لرفع أبحاث المؤلفين وقد يتطلب الوصول حساباً.",
+      "source": "https://www.academia.edu/8007341/Archaeology_at_El_Khiday_new_insight_on_the_prehistory_and_history_of_Central_Sudan",
+      "author_ar": "ساندرو سلفاتوري؛ دوناتيلا أوزاي؛ محمد فاروق عبد الرحمن؛ أنطونييتا دي ماتيو؛ باولا ياكومين؛ فيرله لينسيله؛ Mongeda Khaleb Magzoub",
+      "year": "2014",
+      "access_type": "external_article",
+      "access_label_en": "View chapter source",
+      "access_label_ar": "عرض مصدر الفصل",
+      "citation": "Salvatori, S.; Usai, D.; Faroug Abdelrahman, M.; Di Matteo, A.; Iacumin, P.; Linseele, V.; Magzoub, M. K. 2014. Archaeology at El-Khiday: New Insight on the Prehistory and History of Central Sudan. In J. R. Anderson and D. A. Welsby (eds), The Fourth Cataract and Beyond, pp. 243–257. Peeters.",
+      "previous_catalog_titles": [
+        "Archaeology at Al Khiday: New Insights on Sudan's Ancient Past"
+      ],
+      "previous_catalog_titles_ar": [
+        "الآثار في الخيداي: رؤى جديدة حول الماضي القديم للسودان"
+      ]
     },
     {
       "title": "Archaeology of Sudan and Nubia",
@@ -5793,15 +5785,23 @@
       "source_label_ar": "قراءة المقال في متحف بنسلفانيا"
     },
     {
-      "title": "B 500: The Statue Cache at Meroe",
-      "title_ar": "B 500: مخبأ التماثيل في مروي",
-      "author": "Dean Buonomano",
+      "title": "B 500: The Statue Cache at Jebel Barkal",
+      "title_ar": "B 500: مخبأ التماثيل في جبل البركل",
+      "author": "Individual author unverified; PDF metadata names Timothy Kendall",
       "tags": [
         "Archaeology & Heritage"
       ],
-      "desc": "Documentation of the famous cache of royal Kushite statues discovered at the B 500 structure at Meroe.",
-      "desc_ar": "توثيق المخبأ الشهير لتماثيل الكوشيين الملكية المكتشفة في المبنى B 500 في مروي.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/b-500-the-statue-cache-at-meroe.epub"
+      "desc": "A seven-page illustrated excerpt headed “B 500: The Statue cache,” concerning the royal statue caches at Jebel Barkal and Reisner’s 1916 discoveries. The text and captions identify Jebel Barkal, not Meroe. No visible byline or publication date has been verified. PDF metadata names Timothy Kendall, but that alone does not establish authorship; the former Dean Buonomano attribution is unsupported. The existing hosted EPUB has not been verified as identical to this local PDF.",
+      "desc_ar": "مقتطف مصور من سبع صفحات بعنوان «B 500: مخبأ التماثيل»، يتناول مخابئ التماثيل الملكية في جبل البركل واكتشافات رايزنر عام 1916. يحدد النص وتعليقات الصور جبل البركل، لا مروي. لم تُوثق ترويسة ظاهرة باسم المؤلف أو تاريخ النشر. تسمي بيانات ملف PDF تيموثي كندال، لكن ذلك وحده لا يثبت التأليف؛ ولا يسند النص النسبة السابقة إلى دين بونومانو. لم يُتحقق من تطابق ملف EPUB المستضاف الحالي مع هذا الملف المحلي.",
+      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/b-500-the-statue-cache-at-meroe.epub",
+      "author_ar": "المؤلف الفردي غير موثق؛ تسمي بيانات ملف PDF تيموثي كندال",
+      "metadata_status": "identified_excerpt_author_unverified",
+      "previous_catalog_titles": [
+        "B 500: The Statue Cache at Meroe"
+      ],
+      "previous_catalog_titles_ar": [
+        "B 500: مخبأ التماثيل في مروي"
+      ]
     },
     {
       "title": "Between Valorization and Devaluation: World Heritage in Sudan",
@@ -5825,16 +5825,29 @@
       "source_label_ar": "عرض المنشور (DOI)"
     },
     {
-      "title": "Black Kings on the Nile: The Nubian Pharaohs",
-      "title_ar": "الملوك السود على النيل: الفراعنة النوبيون",
-      "author": "David A. Price",
+      "title": "Review of The Nubian Pharaohs: Black Kings on the Nile",
+      "title_ar": "مراجعة كتاب «الفراعنة النوبيون: الملوك السود على النيل»",
+      "author": "Krzysztof Grzymski (reviewer)",
       "tags": [
         "Archaeology & Heritage",
         "History"
       ],
-      "desc": "Accessible account of the Nubian Black Pharaohs of the 25th Dynasty who ruled both Kush and Egypt.",
-      "desc_ar": "رواية ميسّرة عن الفراعنة السود النوبيين من الأسرة الخامسة والعشرين الذين حكموا كلاً من كوش ومصر.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/black-kings-on-the-nile-the-nubian-pharaohs.epub"
+      "desc": "A two-page book review by Krzysztof Grzymski in the April 2008 American Journal of Archaeology, discussing Charles Bonnet and Dominique Valbelle’s book on the Nubian pharaohs. The local files are the review, not the complete book. Bonnet and Valbelle are the authors of the reviewed book; Grzymski wrote this review. Its assessments are a reviewer’s discussion of that book, not a separate excavation report.",
+      "desc_ar": "مراجعة من صفحتين كتبها كشيشتوف غجيمسكي في عدد أبريل 2008 من المجلة الأمريكية لعلم الآثار، وتناقش كتاب شارل بونيه ودومينيك فالبيل عن الفراعنة النوبيين. الملفات المحلية هي المراجعة وليست الكتاب كاملاً. بونيه وفالبيل مؤلفا الكتاب، أما غجيمسكي فهو كاتب المراجعة. وتمثل أحكام النص مناقشة نقدية للكتاب، وليست تقرير تنقيب مستقلاً.",
+      "source": "https://ajaonline.org/book-review/553/",
+      "author_ar": "كشيشتوف غجيمسكي (Krzysztof Grzymski)، كاتب المراجعة",
+      "year": "2008",
+      "publication_date": "2008-04",
+      "access_type": "external_article",
+      "access_label_en": "Read the publisher’s review",
+      "access_label_ar": "قراءة المراجعة لدى الناشر",
+      "citation": "Krzysztof Grzymski. 2008. Review of Charles Bonnet and Dominique Valbelle, The Nubian Pharaohs: Black Kings on the Nile. American Journal of Archaeology 112(2), online book review. DOI: 10.3764/ajaonline1122.Grzymski.",
+      "previous_catalog_titles": [
+        "Black Kings on the Nile: The Nubian Pharaohs"
+      ],
+      "previous_catalog_titles_ar": [
+        "الملوك السود على النيل: الفراعنة النوبيون"
+      ]
     },
     {
       "title": "By Nile and Tigris: Journeys in Egypt and Mesopotamia",
@@ -9760,14 +9773,18 @@
       "publication_date": "2012-03",
       "citation": "United Nations, Department of Field Support, Cartographic Section (March 2012). Sudan. Map No.4458 Rev.2.",
       "previous_catalog_titles": [
-        "Sudan Rail Roads, Roads and Infrastructure Map"
+        "Sudan Rail Roads, Roads and Infrastructure Map",
+        "Sudan Political Map (with Cities, Roads and Rivers)"
       ],
       "previous_catalog_titles_ar": [
-        "خريطة السكك الحديدية والطرق والبنية التحتية في السودان"
+        "خريطة السكك الحديدية والطرق والبنية التحتية في السودان",
+        "خريطة السودان السياسية (بالمدن والطرق والأنهار)"
       ],
       "access_type": "external_article",
       "access_label_en": "View source record",
-      "access_label_ar": "عرض سجل المصدر"
+      "access_label_ar": "عرض سجل المصدر",
+      "edition_note": "The duplicate local browser print reproduces the same Map 4458 Rev.2 (March 2012). Its June 2021 browser timestamp is not a new map edition.",
+      "edition_note_ar": "تعيد نسخة الطباعة المحلية من المتصفح إنتاج الخريطة نفسها، رقم 4458، التنقيح الثاني، مارس 2012. تاريخ المتصفح في يونيو 2021 لا يعني صدور طبعة جديدة."
     },
     {
       "title": "Continuation of the National Emergency With Respect to Sudan 2023",
