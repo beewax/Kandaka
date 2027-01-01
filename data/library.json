@@ -3050,14 +3050,14 @@
     {
       "title": "It is Possible to Increase by Over Thirty Per Cent the Nile Water Availability",
       "title_ar": "يمكن زيادة موارد مياه النيل المتاحة بأكثر من ثلاثين بالمئة",
-      "author": "F. Lemperière",
+      "author": "F. Lempérière",
       "tags": [
         "Water & Nile"
       ],
-      "desc_ar": "مقال ف. لامبريير الكامل بصيغة HTML، مؤرخ في يناير 2011 ونشره موقع HydroCoop في أغسطس 2013. يختلف تاريخ الوثيقة عن تاريخ رفعها إلى الموقع.",
-      "desc": "F. Lemperière’s January 2011 full HTML article, posted by HydroCoop in August 2013. The document date and website posting date differ.",
+      "desc_ar": "يعرض ف. لامبريير في وثيقة مؤرخة في يناير 2011 مقترحات هندسية لتعديل القنوات والسدود وتشغيل الخزانات بهدف زيادة المياه المتاحة للسودان ومصر في المصب. نشر موقع HydroCoop النص في 16 أغسطس 2013. وتمثل كميات المياه والتكاليف والمنافع البيئية تقديرات مقترحة من المؤلف، لا نتائج تحقق منها بصورة مستقلة. والملف المحلي الذي سُمّي سابقاً «إنقاذ المياه من السُّد» نسخة من العمل نفسه، وليس منشوراً مستقلاً. روجعت بيانات الهوية ومقاطع افتتاحية مختارة، دون تحقق مستقل من المقترح أو افتراضاته البيئية.",
+      "desc": "F. Lempérière's January 2011 engineering proposal discusses modifying canals, dams and reservoir operations to increase water available to downstream Sudan and Egypt. HydroCoop posted it on 16 August 2013. Water-saving quantities, costs and environmental benefits are the author's proposed estimates, not independently verified outcomes. The local file formerly labeled Saving Water from the Sudd is another copy of this work, not a separate publication. Selected identity and opening passages reviewed; the proposal and its environmental assumptions were not independently validated.",
       "source": "https://www.hydrocoop.org/nile-water-availability-increase/",
-      "author_ar": "F. Lemperière",
+      "author_ar": "ف. لامبريير",
       "citation": "F. Lemperière. January 2011. It is possible to increase by over thirty per cent the Nile water availability. HydroCoop; posted 16 August 2013.",
       "citation_ar": "F. Lemperière. January 2011. It is possible to increase by over thirty per cent the Nile water availability. HydroCoop; posted 16 August 2013.",
       "title_full": "It is possible to increase by over thirty per cent the Nile water availability",
@@ -3067,7 +3067,14 @@
       "source_label_en": "Read full article (HTML)",
       "source_label_ar": "قراءة المقال كاملاً (HTML)",
       "year": "2011",
-      "publication_date": "2011-01"
+      "publication_date": "2011-01",
+      "alternate_titles": [
+        "Saving Water from the Sudd: The Jonglei Canal Debate"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "Read original proposal (HTML)",
+      "access_label_ar": "قراءة المقترح الأصلي (HTML)",
+      "pdf_stored": false
     },
     {
       "title": "Distortions to Agricultural Incentives in Sudan",
@@ -3481,16 +3488,24 @@
       "desc": "Global economic geography study with urban productivity data and development policy implications."
     },
     {
-      "title": "Suakin: On Reviving an Ancient Red Sea Port",
-      "title_ar": "سواكن: حول إحياء ميناء قديم على البحر الأحمر",
-      "author": "Mohamed Awad",
-      "year": "2010",
+      "title": "Suakin: On Reviving an Ancient Red Sea Port City",
+      "title_ar": "سواكن: حول إحياء مدينة ساحلية قديمة على البحر الأحمر",
+      "author": "Abdel Rahim Salim",
+      "year": "1997",
       "tags": [
         "History"
       ],
-      "desc_ar": "دراسة تاريخية وعمرانية تتناول مدينة سواكن ومرفأها العثماني المتميز على البحر الأحمر، وتطرح رؤى لإحياء هذا الإرث المعماري الفريد وإعادة توظيفه اقتصاديًا.",
+      "desc_ar": "يناقش عبد الرحيم سالم تدهور مباني سواكن التاريخية ومقترحاً لإحياء المدينة عبر الصون وإعادة الاستخدام. وتتناول الورقة، المنشورة عام 1997، عقبات التمويل والقانون التي واجهت محاولات الحفظ السابقة. وهي تعرض مقترحاً، ولا تثبت تنفيذه. تحققت المراجعة من المؤلف والتاريخ وبيانات النشر في الصفحة الأولى للأصل المحلي، دون تقييم مستقل لبرنامج الصون كاملاً. والرابط الخارجي سجل ببليوغرافي؛ ولم يُتحقق في هذا التدقيق من إتاحة PDF عام.",
       "source": "https://www.semanticscholar.org/paper/Suakin:-On-Reviving-an-Ancient-Red-Sea-Port-City-Salim/4a2ef6e8b1a8d0dc414ca274e251c89fd2274eee",
-      "desc": "Heritage conservation and economic revitalization proposal for Sudan's historic Ottoman-era port island."
+      "desc": "Abdel Rahim Salim discusses the deterioration of Suakin's historic buildings and a proposal for reviving the port city through conservation and reuse. Published in 1997, the paper addresses funding and legal obstacles affecting earlier preservation efforts. It describes a proposal, not evidence that it was implemented. Author, date and citation verified against the local original's first page; the complete conservation programme was not independently evaluated. The external link is a bibliographic record; public PDF access was not verified in this audit.",
+      "author_ar": "عبد الرحيم سالم",
+      "citation": "Salim, Abdel Rahim (1997). Field Report: Suakin: On Reviving an Ancient Red Sea Port City. Traditional Dwellings and Settlements Review, 8(2), pp. 63–74.",
+      "access_type": "external_article",
+      "access_label_en": "View bibliographic record",
+      "access_label_ar": "عرض السجل الببليوغرافي",
+      "pdf_stored": false,
+      "review_level": "Local first-page byline, publication details and abstract inspected; complete paper and implementation history not independently evaluated.",
+      "rights_note": "No redistribution licence verified. Bibliographic record linked; no new PDF/figure upload."
     },
     {
       "title": "Sudan Plans $640 Million Railway Revamp as It Relinks With World",
@@ -7074,19 +7089,6 @@
       "download": "https://nilebasin.org/sites/default/files/2023-09/sudan_best_practices.pdf"
     },
     {
-      "title": "Saving Water from the Sudd: The Jonglei Canal Debate",
-      "title_ar": "إنقاذ المياه من السود: الجدل حول قناة جونقلي",
-      "author": "Grace Gershuny; Deborah, L. Martin",
-      "tags": [
-        "Water & Nile",
-        "Infrastructure",
-        "Environment & Climate"
-      ],
-      "desc": "Study of the proposed Jonglei Canal to bypass the Sudd swamps and reduce Nile evaporation losses.",
-      "desc_ar": "دراسة قناة جونقلي المقترحة لتجاوز مستنقعات السود والحد من خسائر التبخر من النيل.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/saving-water-from-the-sudd-the-jonglei-canal-debate.epub"
-    },
-    {
       "title": "The History of the Nile Region",
       "title_ar": "تاريخ منطقة النيل",
       "author": "Muriel Mirak-Weissbach",
@@ -7563,22 +7565,32 @@
       "edition_note": null
     },
     {
-      "title": "Nile Basin Neolithic: Parts 1, 2 and 3",
-      "title_ar": "العصر الحجري الحديث في حوض النيل: الأجزاء 1 و2 و3",
+      "title": "The Neolithic of the Middle Nile Region: An Archeology of Central Sudan and Nubia",
+      "title_ar": "العصر الحجري الحديث في منطقة النيل الأوسط: آثار وسط السودان والنوبة",
       "author": "Azhari Mustafa Sadig",
       "tags": [
         "Archaeology & Heritage",
         "Environment & Climate"
       ],
-      "desc": "Three-part archaeological study of Neolithic cultures across the Nile Basin from Sudan to Egypt.",
-      "desc_ar": "دراسة أثرية ثلاثية الأجزاء للثقافات الحجرية الحديثة عبر حوض النيل من السودان إلى مصر.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/nile-basin-neolithic-parts-1-2-and-3.epub",
-      "author_ar": "Azhari Mustafa Sadig",
+      "desc": "Azhari Mustafa Sadig's 2010 monograph on Neolithic archaeology in central Sudan and Nubia. The three local PDF parts are segments of one book, not three separate publications. Title, author, first-edition year and ISBN verified from the local title/copyright pages; contents and part boundaries inspected. The complete book was not analytically reviewed. Link opens the author's institutional publication record, not a verified public full-text download.",
+      "desc_ar": "كتاب أزهري مصطفى صادق الصادر عام 2010 عن آثار العصر الحجري الحديث في وسط السودان والنوبة. وتمثل ملفات PDF المحلية الثلاثة أجزاء مجزأة من كتاب واحد، لا ثلاثة منشورات مستقلة. تحققت المراجعة من العنوان والمؤلف وسنة الطبعة الأولى والرقم المعياري من صفحتي العنوان وحقوق النشر، وفحصت المحتويات وحدود الأجزاء. ولم تُراجع الكتاب كاملاً تحليلياً. يفتح الرابط سجل النشر المؤسسي للمؤلف، وليس تنزيلاً عاماً مؤكداً للنص الكامل.",
+      "source": "https://faculty.ksu.edu.sa/en/asadig/publication/28041",
+      "author_ar": "أزهري مصطفى صادق",
       "citation": "Azhari Mustafa Sadig. 2010. The Neolithic of the Middle Nile Region: An Archaeology of Central Sudan and Nubia. Fountain Publishers, first published 2010; ISBN 978-9970-25-000-4.",
       "citation_ar": "Azhari Mustafa Sadig. 2010. The Neolithic of the Middle Nile Region: An Archaeology of Central Sudan and Nubia. Fountain Publishers, first published 2010; ISBN 978-9970-25-000-4.",
       "edition": "Fountain Publishers, first published 2010; ISBN 978-9970-25-000-4",
       "title_full": "The Neolithic of the Middle Nile Region: An Archaeology of Central Sudan and Nubia",
-      "year": "2010"
+      "year": "2010",
+      "alternate_titles": [
+        "Nile Basin Neolithic: Parts 1, 2 and 3"
+      ],
+      "isbn": "978-9970-25-000-4",
+      "access_type": "external_article",
+      "access_label_en": "View institutional book record",
+      "access_label_ar": "عرض السجل المؤسسي للكتاب",
+      "pdf_stored": false,
+      "review_level": "Title/copyright pages, contents and boundaries of three local PDF segments checked; not full-book analytical reading.",
+      "rights_note": "Local edition states all rights reserved. Institutional bibliographic record linked; no PDF/EPUB mirrored in this correction."
     },
     {
       "title": "Northern Sudan and the Perception of Their Christian Legacy",
@@ -7887,7 +7899,7 @@
     },
     {
       "title": "Reconsidering the Mesolithic and Neolithic in Sudan",
-      "title_ar": "إعادة النظر في العصر الحجري الأوسط والحجري الحديث في السودان",
+      "title_ar": "إعادة النظر في العصر الحجري الوسيط والعصر الحجري الحديث في السودان",
       "author": "Azhari Mustafa Sadig",
       "tags": [
         "Archaeology & Heritage"
