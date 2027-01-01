@@ -2725,16 +2725,35 @@
       "desc": "Critical analysis of Gulf-style mega-development projects in African capitals and their socio-economic impacts."
     },
     {
-      "title": "City Making in Africa: Urban Planning and Development",
-      "title_ar": "صناعة المدن في أفريقيا: التخطيط العمراني والتنمية",
+      "title": "City-making in Africa: Urban Planning and the Reconfiguration of Tuti Island, Khartoum, Sudan",
+      "title_ar": "صناعة المدينة في أفريقيا: التخطيط العمراني وإعادة تشكيل جزيرة توتي، الخرطوم، السودان",
       "author": "Azza Mustafa Babikir Ahmed",
-      "year": "2022",
+      "year": "2020",
       "tags": [
         "Urban Planning"
       ],
-      "desc_ar": "دراسة أكاديمية تبحث في مسارات التخطيط العمراني وبناء المدن في أفريقيا جنوب الصحراء، مع الإشارة إلى التوترات بين النماذج المستوردة والاحتياجات المحلية.",
-      "source": "https://www.academia.edu/93221616/City_making_in_Africa_Urban_planning_and_the_reconfiguration_of_Tuti_Island_Khartoum_Sudan",
-      "desc": "Exploration of African urbanism challenges, informal settlements, and participatory planning approaches across the continent."
+      "desc_ar": "تبحث ورقة عزة مصطفى بابكر أحمد الصادرة عام 2020 في الرؤى المتنافسة لتخطيط جزيرة توتي بالخرطوم. وتتناول، من خلال مقاربة إثنوغرافية، تفاعل خطط الدولة والاستثمار وممارسات السكان اليومية في إعادة تشكيل المجال العمراني. وهي دراسة محددة عن توتي، وليست دليلاً عاماً لإدارة المدن. ومحررو السلسلة ليسوا مؤلفين مشاركين في الورقة.",
+      "source": "https://natmus.dk/fileadmin/user_upload/Editor/natmus/forskning/billeder/Middle_Class_Urbanism/Filer/Working_Papers/Working_Paper_1.pdf",
+      "desc": "Azza Mustafa Babikir Ahmed’s 2020 working paper examines competing visions for planning Tuti Island in Khartoum. Its ethnographic account considers the interaction of state plans, investment and residents’ everyday practices in reshaping urban space. This is a specific Tuti Island study, rather than a general city-management manual. The series editors are not additional authors of the paper.",
+      "author_ar": "عزة مصطفى بابكر أحمد",
+      "citation": "Ahmed, Azza Mustafa Babikir (December 2020). City-making in Africa: Urban planning and the reconfiguration of Tuti Island, Khartoum, Sudan. Middle Class Urbanism Working Papers 1/2020.",
+      "citation_ar": "Azza Mustafa Babikir Ahmed. 2020. City-making in Africa: Urban planning and the reconfiguration of Tuti Island, Khartoum, Sudan. Middle Class Urbanism Working Papers1/2020; series editors not article authors.",
+      "edition": "Middle Class Urbanism Working Papers1/2020; series editors not article authors",
+      "title_full": "City-making in Africa: Urban planning and the reconfiguration of Tuti Island, Khartoum, Sudan",
+      "title_aliases": [
+        "City Making in Africa: Urban Planning and Development",
+        "City Making in Africa: Urban Planning and City Management"
+      ],
+      "title_aliases_ar": [
+        "صناعة المدن في أفريقيا: التخطيط العمراني والتنمية",
+        "صنع المدينة في أفريقيا: التخطيط العمراني وإدارة المدن"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "View original source",
+      "access_label_ar": "عرض المصدر الأصلي",
+      "source_label_en": "View original source",
+      "source_label_ar": "عرض المصدر الأصلي",
+      "rights_note": "Metadata and external links only; this audit grants no permission to rehost copyrighted files."
     },
     {
       "title": "Six Ways Cities Can Reach Their Economic Potential",
@@ -3046,7 +3065,8 @@
       "title_ar": "استراتيجية وخطة عمل الزراعة الإلكترونية في السودان 2018–2022",
       "author": "Republic of Sudan, Ministry of Agriculture and Forests",
       "tags": [
-        "Agriculture"
+        "Agriculture",
+        "Economy & Development"
       ],
       "desc_ar": "استراتيجية وزارة الزراعة والغابات السودانية، نُشرت في ديسمبر 2017، وتحدد استراتيجية الزراعة الإلكترونية وخطة العمل للفترة 2018–2022. يربط المستودع بالنص الكامل.",
       "desc": "Sudan’s Ministry of Agriculture and Forests strategy, published in December 2017, sets out the e-agriculture strategy and action plan for 2018–2022. The repository links the complete document.",
@@ -3061,8 +3081,16 @@
       "identifiers": {
         "faolex_record": "LEX-FAOC201587"
       },
-      "rights_note": "External publisher/institutional link only. No rehosting or redistribution authorized by this repair.",
-      "citation_ar": "جمهورية السودان، وزارة الزراعة والغابات. 2017. استراتيجية وخطة عمل الزراعة الإلكترونية في السودان 2018–2022. المرجع الكامل باللغة الأصلية: Republic of Sudan, Ministry of Agriculture and Forests. 2017. Sudan E-Agriculture Strategy and Action Plan (2018–2022). December 2017."
+      "rights_note": "Metadata and external links only; this audit grants no permission to rehost copyrighted files.",
+      "citation_ar": "جمهورية السودان، وزارة الزراعة والغابات. 2017. استراتيجية وخطة عمل الزراعة الإلكترونية في السودان 2018–2022. المرجع الكامل باللغة الأصلية: Republic of Sudan, Ministry of Agriculture and Forests. 2017. Sudan E-Agriculture Strategy and Action Plan (2018–2022). December 2017.",
+      "edition": "December2017strategy for2018-2022",
+      "download": "https://faolex.fao.org/docs/pdf/sud201587E.pdf",
+      "title_aliases": [
+        "Sudan E-Agriculture Strategy and Action Plan 2018-2022"
+      ],
+      "title_aliases_ar": [
+        "استراتيجية الزراعة الإلكترونية وخطة العمل للسودان 2018-2022"
+      ]
     },
     {
       "title": "It is Possible to Increase by Over Thirty Per Cent the Nile Water Availability",
@@ -3151,17 +3179,31 @@
       "title_ar": "أفريقيا والقوى الأربع: السودان يدشن سكة حديد قارية",
       "author": "Hussein Askary",
       "tags": [
-        "Infrastructure"
+        "Infrastructure",
+        "Regional & Geopolitics",
+        "Economy & Development"
       ],
-      "desc_ar": "مقالة تحليلية تتناول مشروع السكة الحديدية الأفريقية القارية وتضع تدشين السودان لمسار سكك جديد في سياق التنافس الجيوسياسي بين القوى الكبرى في القارة.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/africa-and-the-four-powers-sudan-inaugurates-continental-rai.epub",
-      "desc": "Analysis of Sudan's role in pan-African rail infrastructure connecting East, West, and North Africa.",
-      "author_ar": "Hussein Askary",
+      "desc_ar": "يناقش مقال حسين عسكري المنشور في EIR في يناير 2010 دور السودان في مقترحات خط داكار–بورتسودان والربط القاري بالسكك الحديدية. ويعرض حجج الكاتب الجيوسياسية والتنموية في مطبوعة مرتبطة بتيار لاروش. وهو تعليق سياسي معاصر لتلك المقترحات، وليس تقييماً رسمياً للمشروع أو دليلاً على اكتمال الشبكة القارية المقترحة. يحيل الرابط إلى العدد الأصلي. ويرد رابط العدد الأصلي داخل نسخة PDF المفحوصة، لكن تعذّر تأكيد إتاحته أثناء هذا التدقيق.",
+      "source": "https://www.larouchepub.com/eiw/public/2010/eirv37n03-20100122/index.html",
+      "desc": "Hussein Askary’s January 2010 EIR article discusses Sudan’s role in proposals for a Dakar–Port Sudan railway and continental connections. It presents the author’s geopolitical and development arguments from a LaRouche-associated publication. It should be read as contemporary political commentary, not an official project appraisal or evidence that the proposed continental network was completed. The source link points to the original issue. The original issue URL is embedded in the inspected PDF, but its availability could not be confirmed during this audit.",
+      "author_ar": "حسين عسكري",
       "citation": "Hussein Askary. 2010. Africa and the Four Powers: Sudan Inaugurates Continental Railway. EIR 37(3), 22 January 2010, printed 9-14.",
       "citation_ar": "Hussein Askary. 2010. Africa and the Four Powers: Sudan Inaugurates Continental Railway. EIR 37(3), 22 January 2010, printed 9-14.",
       "edition": "EIR 37(3), 22 January 2010, printed 9-14",
       "title_full": "Africa and the Four Powers: Sudan Inaugurates Continental Railway",
-      "year": "2010"
+      "year": "2010",
+      "title_aliases": [
+        "Africa and the Four Powers: Sudan Inaugurates the Continental Railway"
+      ],
+      "title_aliases_ar": [
+        "Africa and the Four Powers: Sudan Inaugurates the Continental Railway"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "View original source",
+      "access_label_ar": "عرض المصدر الأصلي",
+      "source_label_en": "View original source",
+      "source_label_ar": "عرض المصدر الأصلي",
+      "rights_note": "Metadata and external links only; this audit grants no permission to rehost copyrighted files."
     },
     {
       "title": "Skills Development in Sudan",
@@ -3194,11 +3236,33 @@
       "author": "Ibrahim Zakaria Bahreldin",
       "year": "2020",
       "tags": [
-        "Urban Planning"
+        "Urban Planning",
+        "Environment & Climate"
       ],
-      "desc_ar": "رؤية تخطيطية بديلة لتطوير الواجهة النهرية للخرطوم تُولي الأولوية للاستدامة البيئية وحاجات السكان المحليين بدلًا من مشاريع التطوير الفاخرة المنفصلة عن النسيج الاجتماعي.",
-      "source": "https://www.hrpub.org/journals/article_info.php?aid=9200",
-      "desc": "Urban design proposal for ecological riverfront regeneration with public space and flood resilience."
+      "desc_ar": "يقترح مقال إبراهيم زكريا بهاء الدين الصادر عام 2020 إطاراً مفاهيمياً لتطوير واجهة الخرطوم النهرية، يربط وظائفها المكانية والاجتماعية والثقافية والبيئية. ويهدف إلى تعزيز التفاعل بين حياة المدينة والنيل. وهو مقترح تخطيطي، وليس دليلاً على تنفيذ التطوير المقترح أو قياس فوائده.",
+      "source": "https://doi.org/10.13189/cea.2020.080209",
+      "desc": "Ibrahim Zakaria Bahreldin’s 2020 article proposes a conceptual framework for Khartoum’s riverfront development, linking its spatial, social, cultural and environmental functions. It seeks stronger interaction between city life and the Nile. This is a planning proposal, not evidence that the proposed regeneration has been built or its benefits measured.",
+      "author_ar": "إبراهيم زكريا بهاء الدين",
+      "citation": "Ibrahim Zakaria Bahreldin. 2020. Beyond the Riverside: An Alternative Sustainable Vision for Khartoum Riverfront Development. Civil Engineering and Architecture8(2),113-126,2020;14-page publisher article.",
+      "citation_ar": "Ibrahim Zakaria Bahreldin. 2020. Beyond the Riverside: An Alternative Sustainable Vision for Khartoum Riverfront Development. Civil Engineering and Architecture8(2),113-126,2020;14-page publisher article.",
+      "edition": "Civil Engineering and Architecture8(2),113-126,2020;14-page publisher article",
+      "identifiers": {
+        "DOI": "10.13189/cea.2020.080209"
+      },
+      "title_full": "Beyond the Riverside: An Alternative Sustainable Vision for Khartoum Riverfront Development",
+      "homepage_id": "65e79bf7913ae42d7f8f708dffc07186ddb67c4d6eace7a44855569778d19dd3",
+      "source_label_en": "View original source",
+      "source_label_ar": "عرض المصدر الأصلي",
+      "title_aliases": [
+        "Beyond the Riverside: Alternative Sustainable Vision for Khartoum Riverfront"
+      ],
+      "title_aliases_ar": [
+        "ما وراء الضفة: رؤية بديلة مستدامة لواجهة الخرطوم النهرية"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "View original source",
+      "access_label_ar": "عرض المصدر الأصلي",
+      "rights_note": "Metadata and external links only; this audit grants no permission to rehost copyrighted files."
     },
     {
       "title": "Sudan Infrastructure Sector Overview",
@@ -3544,17 +3608,40 @@
       "desc": "Post-sanctions infrastructure investment and regional rail connectivity plans news report."
     },
     {
-      "title": "Khartoum Sky Trains Network: Implementing the Caterpillar Trains Concept in Khartoum",
-      "title_ar": "شبكة قطارات الخرطوم المعلقة: تطبيق مفهوم القطارات اليرقية في الخرطوم",
-      "author": "Mohammed Mohammed A. et al.",
+      "title": "Khartoum Sky Trains Network: A Study on Implementing Caterpillar Trains Concept in Khartoum",
+      "title_ar": "شبكة قطارات الخرطوم المعلّقة: دراسة تطبيق مفهوم القطارات اليرقية في الخرطوم",
+      "author": "Mohammed A. Mohammed; Omer Mohammed; Mohamed Ibrahim; Huda G. Osman",
       "year": "2020",
       "tags": [
         "Infrastructure",
         "Urban Planning"
       ],
-      "desc_ar": "ورقة بحثية تُقدّم مقترح شبكة القطارات المعلقة للخرطوم استنادًا إلى مفهوم «القطارات اليرقية»، وتُقيّم جدواه في حل إشكاليات التنقل الحضري في العاصمة السودانية.",
-      "source": "https://www.matec-conferences.org/articles/matecconf/abs/2020/04/matecconf_ictte2019_02003/matecconf_ictte2019_02003.html",
-      "desc": "Public transit feasibility study for elevated rail system to address capital city congestion."
+      "desc_ar": "تدرس ورقة مؤتمر منشورة عام 2020، لمحمد أ. محمد وعمر محمد ومحمد إبراهيم وهدى ج. عثمان، مقترح شبكة نقل في الخرطوم تجمع القطارات اليرقية المعلّقة بالقطار الخفيف. وتقارن بدائل النقل وتبحث التمويل بنظام البناء والتشغيل والتحويل. وتتعلق استنتاجاتها بمقترح خضع للنمذجة، لا بسكة حديد عاملة أو نتائج خدمة قِيست بصورة مستقلة.",
+      "source": "https://doi.org/10.1051/matecconf/202030802003",
+      "desc": "A 2020 conference paper by Mohammed A. Mohammed, Omer Mohammed, Mohamed Ibrahim and Huda G. Osman studies a proposed Khartoum transit network combining elevated Caterpillar Trains with light rail. It compares transport options and considers financing through Build-Operate-Transfer. Its conclusions concern a modelled proposal, not an operating railway or independently measured service outcomes.",
+      "author_ar": "محمد أ. محمد؛ عمر محمد؛ محمد إبراهيم؛ هدى ج. عثمان",
+      "citation": "Mohammed A. Mohammed; Omer Mohammed; Mohamed Ibrahim; Huda G. Osman. 2020. Khartoum sky trains network: a study on implementing caterpillar trains concept in Khartoum. MATEC Web of Conferences308,02003;ICTTE2019conference;5-page2020article. DOI:10.1051/matecconf/202030802003.",
+      "citation_ar": "Mohammed A. Mohammed; Omer Mohammed; Mohamed Ibrahim; Huda G. Osman. 2020. Khartoum sky trains network: a study on implementing caterpillar trains concept in Khartoum. MATEC Web of Conferences308,02003;ICTTE2019conference;5-page2020article. DOI:10.1051/matecconf/202030802003.",
+      "edition": "MATEC Web of Conferences308,02003;ICTTE2019conference;5-page2020article",
+      "identifiers": {
+        "DOI": "10.1051/matecconf/202030802003"
+      },
+      "title_full": "Khartoum sky trains network: a study on implementing caterpillar trains concept in Khartoum",
+      "homepage_id": "4ac589f892bcbfd647a9f86003b4803bd39ac80ece9eee7604a178b4aa1d8f9b",
+      "source_label_en": "View original source",
+      "source_label_ar": "عرض المصدر الأصلي",
+      "title_aliases": [
+        "Khartoum Sky Trains Network: Implementing the Caterpillar Trains Concept in Khartoum",
+        "Khartoum Sky Trains: Implementing Caterpillar Trains in Khartoum"
+      ],
+      "title_aliases_ar": [
+        "شبكة قطارات الخرطوم المعلقة: تطبيق مفهوم القطارات اليرقية في الخرطوم",
+        "قطارات الخرطوم السماوية: تطبيق مفهوم قطارات الجسر في الخرطوم"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "View original source",
+      "access_label_ar": "عرض المصدر الأصلي",
+      "rights_note": "Metadata and external links only; this audit grants no permission to rehost copyrighted files."
     },
     {
       "title": "The Gezira Scheme: Sudan's Struggle for Food Self-Sufficiency",
@@ -3789,23 +3876,36 @@
       "download": "https://thedocs.worldbank.org/en/doc/f8ad0f48d265c066d19f7a5c0f62f854-0050022023/original/acgncanals202301.pdf"
     },
     {
-      "title": "The Horn of Africa–Persian Gulf Nexus: Inter-Regional Dynamics in Geopolitical Flux",
-      "title_ar": "محور القرن الأفريقي والخليج: ديناميكيات إقليمية في خضم التحولات الجيوسياسية",
+      "title": "The Horn of Africa–Persian Gulf Nexus: Inter-Regional Dynamics and the Reshaping of Regional Order in Geopolitical Flux",
+      "title_ar": "محور القرن الأفريقي والخليج: الديناميكيات بين الأقاليم وإعادة تشكيل النظام الإقليمي في ظل التحولات الجيوسياسية",
       "author": "Faith Mabera",
       "tags": [
-        "Regional & Geopolitics"
+        "Regional & Geopolitics",
+        "Economy & Development"
       ],
-      "desc_ar": "«محور القرن الأفريقي والخليج: ديناميكيات إقليمية في خضم التحولات الجيوسياسية». سنة النشر 2020. الجهة أو الأسماء الواردة في النسخة الأصلية: Faith Mabera.",
-      "download": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/the-horn-of-africa-persian-gulf-scott-firsing.pdf",
-      "desc": "The Horn of Africa-Persian Gulf Nexus: Inter-Regional Dynamics and the Reshaping of Regional Order in Geopolitical Flux. Published in 2020. By Faith Mabera.",
-      "source": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/the-horn-of-africa-persian-gulf-scott-firsing.pdf",
-      "author_ar": "Faith Mabera",
+      "desc_ar": "تبحث ورقة فيث مابيرا المنشورة في عدد أبريل 2020 من سلسلة Global Insight الروابط التاريخية والتنافس الخليجي وتحولات العلاقات الأمنية بين القرن الأفريقي والخليج. ويشكّل الانتقال السياسي في السودان جزءاً من تحليلها الإقليمي. وهذه ورقة سياسات من عشر صفحات تعكس سياق عام 2020، وليست وصفاً راهناً لحرب السودان. يؤكد سجل JSTOR المفتوح اسم المؤلفة والتاريخ؛ ولا تعني إتاحة القراءة ترخيصاً غير مقيد بإعادة التوزيع.",
+      "desc": "Faith Mabera’s April 2020 Global Insight briefing examines historical connections, Gulf competition and shifting security relationships across the Horn of Africa and the Gulf. Sudan’s political transition forms part of its regional analysis. This is a ten-page policy briefing reflecting its 2020 context, not a current account of Sudan’s war. The open JSTOR record confirms the author and date; open access does not authorize unrestricted redistribution.",
+      "source": "https://www.jstor.org/stable/resrep30635",
+      "author_ar": "فيث مابيرا",
       "citation": "Faith Mabera. 2020. The Horn of Africa-Persian Gulf Nexus: Inter-Regional Dynamics and the Reshaping of Regional Order in Geopolitical Flux.",
       "citation_ar": "Faith Mabera. 2020. The Horn of Africa-Persian Gulf Nexus: Inter-Regional Dynamics and the Reshaping of Regional Order in Geopolitical Flux.",
       "title_full": "The Horn of Africa-Persian Gulf Nexus: Inter-Regional Dynamics and the Reshaping of Regional Order in Geopolitical Flux",
       "year": "2020",
-      "source_label_en": "Download PDF (10 pages)",
-      "source_label_ar": "تنزيل PDF (10 صفحة)"
+      "source_label_en": "View original source",
+      "source_label_ar": "عرض المصدر الأصلي",
+      "edition": "Global Insight, Issue 136, April 2020",
+      "title_aliases": [
+        "The Horn of Africa–Persian Gulf Nexus: Inter-Regional Dynamics in Geopolitical Flux",
+        "The Horn of Africa-Persian Gulf Nexus: Inter-Regional Dynamics"
+      ],
+      "title_aliases_ar": [
+        "محور القرن الأفريقي والخليج: ديناميكيات إقليمية في خضم التحولات الجيوسياسية",
+        "محور القرن الأفريقي-الخليج الفارسي: الديناميكيات بين الأقاليم"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "View original source",
+      "access_label_ar": "عرض المصدر الأصلي",
+      "rights_note": "Metadata and external links only; this audit grants no permission to rehost copyrighted files."
     },
     {
       "title": "Wrestling in Ancient Nubia",
@@ -4264,22 +4364,23 @@
     {
       "title": "Food-Poverty-Vulnerability Index Analysis for the Nile Basin Region: Sudan",
       "title_ar": "تحليل مؤشر الغذاء والفقر والهشاشة لمنطقة حوض النيل: السودان",
-      "author": "Nile Basin Initiative, Socio-economic Development and Benefit Sharing Project",
+      "author": "Ismail Elkhalifa Suleiman; Ali Abdel Azziz Salih; Abel Rauof Suleiman Bello; Kabbashi Medani Suleiman",
       "year": "2009",
       "tags": [
         "Agriculture"
       ],
-      "desc_ar": "تحليل المعهد الدولي لبحوث السياسات الغذائية يُنشئ مؤشرًا مركبًا لقياس الهشاشة الغذائية والفقر في حوض النيل السوداني، ويُحدد المناطق الأكثر حرجًا لاستهداف التدخلات.",
+      "desc_ar": "تقرير السودان ضمن دراسة مبادرة حوض النيل عن الغذاء والفقر والهشاشة، أعدّه أربعة باحثين في معهد الدراسات والبحوث الإنمائية. تحدد صفحة العنوان السودان بوصفه محور هذا المجلد، رغم ورود إثيوبيا وكينيا في العنوان العام. يحمل الغلاف عبارة «التقرير النهائي 2008»، فيما تنص بيانات النشر على صدوره أول مرة عام 2009. شمل هذا التدقيق العنوان وأسماء معدّي التقرير وبيانات النشر، ولم يشمل جميع نتائج الملف المكوّن من 132 صفحة. وكان إسناد الملخص العربي السابق إلى المعهد الدولي لبحوث السياسات الغذائية غير صحيح.",
       "download": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/food-poverty-vulnerability-inde-unknown.pdf",
-      "desc": "Food security mapping and vulnerability assessment for humanitarian targeting.",
+      "desc": "The Sudan report in the Nile Basin Initiative’s food-poverty-vulnerability study, prepared by four researchers at the Development Studies and Research Institute. The title page identifies Sudan as this volume’s focus, despite Ethiopia and Kenya appearing in the umbrella title. The cover says Final Report 2008, while the imprint states First Published 2009. This audit checked the title, byline and imprint, not every result in the 132-page file. The previous Arabic attribution to IFPRI was incorrect.",
       "source": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/food-poverty-vulnerability-inde-unknown.pdf",
-      "author_ar": "Nile Basin Initiative, Socio-economic Development and Benefit Sharing Project",
-      "citation": "Nile Basin Initiative, Socio-economic Development and Benefit Sharing Project. 2009. Food-Poverty-Vulnerability Index Analysis for the Nile Basin Region (Ethiopia, Kenya and Sudan): Sudan. First Published 2009; older 2007/2008 cover wording is not substituted for imprint.",
-      "citation_ar": "Nile Basin Initiative, Socio-economic Development and Benefit Sharing Project. 2009. Food-Poverty-Vulnerability Index Analysis for the Nile Basin Region (Ethiopia, Kenya and Sudan): Sudan. First Published 2009; older 2007/2008 cover wording is not substituted for imprint.",
+      "author_ar": "إسماعيل الخليفة سليمان؛ علي عبد العزيز صالح؛ عبد الرؤوف سليمان بيلو؛ كباشي مدني سليمان",
+      "citation": "Suleiman, Ismail Elkhalifa; Ali Abdel Azziz Salih; Abel Rauof Suleiman Bello; Kabbashi Medani Suleiman (2009). Food-Poverty-Vulnerability Index Analysis for the Nile Basin Region (Ethiopia, Kenya and Sudan): Sudan. Development Studies and Research Institute; Nile Basin Initiative, Socio-economic Development and Benefit Sharing Project. Cover: Final Report 2008; imprint: First Published 2009.",
+      "citation_ar": "إسماعيل الخليفة سليمان، وعلي عبد العزيز صالح، وعبد الرؤوف سليمان بيلو، وكباشي مدني سليمان (2009). تحليل مؤشر الغذاء والفقر والهشاشة لمنطقة حوض النيل (إثيوبيا وكينيا والسودان): السودان. معهد الدراسات والبحوث الإنمائية؛ مبادرة حوض النيل، مشروع التنمية الاجتماعية والاقتصادية وتقاسم المنافع. يحمل الغلاف عبارة «التقرير النهائي 2008»، بينما تنص بيانات النشر على صدوره أول مرة عام 2009.",
       "edition": "First Published 2009; older 2007/2008 cover wording is not substituted for imprint",
       "title_full": "Food-Poverty-Vulnerability Index Analysis for the Nile Basin Region (Ethiopia, Kenya and Sudan): Sudan",
       "source_label_en": "Download PDF (132 pages)",
-      "source_label_ar": "تنزيل PDF (132 صفحة)"
+      "source_label_ar": "تنزيل PDF (132 صفحة)",
+      "publisher": "Nile Basin Initiative, Socio-economic Development and Benefit Sharing Project"
     },
     {
       "title": "The Law of Elephants and the Justice of Monkeys: Two Cases of Anti-Colonialism in the Sudan",
@@ -4587,24 +4688,36 @@
       "publication_date": "2011-09"
     },
     {
-      "title": "Sudan-Darfur Infrastructure Development Report",
-      "title_ar": "تقرير تنمية البنية التحتية في السودان ودارفور",
+      "title": "Sudan: Darfur Infrastructure Development Report",
+      "title_ar": "السودان: تقرير تنمية البنية التحتية في دارفور",
       "author": "African Development Bank Group",
       "year": "2016",
       "tags": [
-        "Infrastructure"
+        "Infrastructure",
+        "Governance & Politics"
       ],
-      "desc_ar": "«تقرير تنمية البنية التحتية في السودان ودارفور». سنة النشر 2016. الجهة أو الأسماء الواردة في النسخة الأصلية: African Development Bank Group.",
-      "download": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/sudan-darfur-infrastructure-dev-unknown.pdf",
-      "desc": "Sudan: Darfur Infrastructure Development Report. Published in 2016. 2016publication;online release February2017;79-page report.",
-      "source": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/sudan-darfur-infrastructure-dev-unknown.pdf",
-      "author_ar": "African Development Bank Group",
-      "citation": "African Development Bank Group. 2016. Sudan: Darfur Infrastructure Development Report. 2016publication;online release February2017;79-page report.",
-      "citation_ar": "African Development Bank Group. 2016. Sudan: Darfur Infrastructure Development Report. 2016publication;online release February2017;79-page report.",
-      "edition": "2016publication;online release February2017;79-page report",
+      "desc_ar": "تقرير لمجموعة البنك الأفريقي للتنمية عن احتياجات البنية التحتية وأولويات تنميتها في دارفور. يحمل غلاف التقرير تاريخ 2016، بينما تؤرَّخ صفحة الوثيقة الرسمية في 22 مايو 2017. ولا يثبت اختلاف التاريخين وجود طبعتين منفصلتين. وتعكس تقييماته سياق إعداد التقرير، ولا تمثل مسحاً راهناً لحالة البنية التحتية بعد الحرب اللاحقة.",
+      "desc": "An African Development Bank Group report on Darfur’s infrastructure needs and development priorities. The report cover is dated 2016; the official document page is dated 22 May 2017. These dates do not establish two separate editions. Its assessments describe the report’s historical context and should not be treated as a current survey of infrastructure after the subsequent war.",
+      "source": "https://www.afdb.org/en/documents/document/sudan-darfur-infrastructure-development-report-95397",
+      "author_ar": "مجموعة البنك الأفريقي للتنمية",
+      "citation": "African Development Bank Group (2016). Sudan: Darfur Infrastructure Development Report. Report cover dated 2016; official document page dated 22 May 2017.",
+      "citation_ar": "مجموعة البنك الأفريقي للتنمية (2016). السودان: تقرير تنمية البنية التحتية في دارفور. الغلاف مؤرَّخ في 2016؛ وصفحة الوثيقة الرسمية مؤرَّخة في 22 مايو 2017.",
+      "edition": "Report dated 2016; official AfDB document page dated 22 May 2017.",
       "title_full": "Sudan: Darfur Infrastructure Development Report",
-      "source_label_en": "Download PDF (79 pages)",
-      "source_label_ar": "تنزيل PDF (79 صفحة)"
+      "source_label_en": "View original source",
+      "source_label_ar": "عرض المصدر الأصلي",
+      "title_aliases": [
+        "Sudan-Darfur Infrastructure Development Report",
+        "Darfur Infrastructure Development Report 2017"
+      ],
+      "title_aliases_ar": [
+        "تقرير تنمية البنية التحتية في السودان ودارفور",
+        "تقرير التنمية البنية التحتية في دارفور 2017"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "View original source",
+      "access_label_ar": "عرض المصدر الأصلي",
+      "rights_note": "Metadata and external links only; this audit grants no permission to rehost copyrighted files."
     },
     {
       "title": "Sudan: Agricultural Problems",
@@ -4672,19 +4785,29 @@
     {
       "title": "Unearthing Pan-African Crossroad: Significance of the Middle Nile Valley in Prehistory",
       "title_ar": "استكشاف مفترق الطرق الأفريقي: أهمية وادي النيل الأوسط في عصور ما قبل التاريخ",
-      "author": "Piotr Osypiński (principal investigator); National Science Centre, Poland",
+      "author": "Piotr Osypiński (principal investigator)",
       "tags": [
-        "Archaeology & Heritage"
+        "Archaeology & Heritage",
+        "History"
       ],
-      "desc_ar": "ملخص من صفحة واحدة لمشروع بحثي يقوده بيوتر أوسيبيـنسكي حول التنقل البشري والتفاعل الثقافي في وادي النيل الأوسط خلال عصور ما قبل التاريخ؛ ليس تقريراً لليونسكو.",
-      "download": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/unearthing-pan-african-crossroa-unknown.pdf",
-      "desc": "A one-page summary of a research project led by Piotr Osypiński on prehistoric movement and cultural interaction in the Middle Nile Valley.",
-      "source": "https://pub-0c3bb637d5f54b239fe4a4ef9b08bfe3.r2.dev/unearthing-pan-african-crossroa-unknown.pdf",
-      "author_ar": "بيوتر أوسيبيـنسكي، الباحث الرئيسي؛ المركز الوطني للعلوم في بولندا",
+      "desc_ar": "وصف من صفحة واحدة لمشروع يقوده بيوتر أوسيبيـنسكي، رقم 2020/37/B/HS3/00519، عن التنقل والاستيطان في وادي النيل الأوسط بالسودان خلال عصور ما قبل التاريخ. ويعرض العمل الميداني والتحليلات المخطط لها في منطقة دنقلا الجنوبية. وهو وصف مشروع، وليس بحثاً محكّماً يعرض نتائج مكتملة. ويميّز سجل المركز الوطني للعلوم بين المقترح والمنشورات اللاحقة.",
+      "desc": "A one-page description of the research project led by Piotr Osypiński, project 2020/37/B/HS3/00519, on prehistoric movement and settlement in Sudan’s Middle Nile Valley. It outlines planned fieldwork and analyses in the Southern Dongola Reach. This is a project description, not a peer-reviewed paper reporting completed findings. The National Science Centre’s project record distinguishes the proposal from later publications.",
+      "source": "https://projekty.ncn.gov.pl/en/?projekt_id=480275",
+      "author_ar": "بيوتر أوسيبيـنسكي (الباحث الرئيسي)",
       "title_full": "Unearthing Pan-African crossroad? Significance of the middle Nile valley in prehistory",
       "edition": "One-page research-project summary, project 2020/37/B/HS3/00519",
-      "source_label_en": "Download project summary PDF (1 page)",
-      "source_label_ar": "تنزيل ملخص المشروع PDF (صفحة واحدة)"
+      "source_label_en": "View original source",
+      "source_label_ar": "عرض المصدر الأصلي",
+      "title_aliases": [
+        "Unearthing a Pan-African Crossroad: The Middle Nile Valley in Prehistory"
+      ],
+      "title_aliases_ar": [
+        "كشف ملتقى أفريقي شامل: وسط وادي النيل في عصور ما قبل التاريخ"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "View original source",
+      "access_label_ar": "عرض المصدر الأصلي",
+      "rights_note": "Metadata and external links only; this audit grants no permission to rehost copyrighted files."
     },
     {
       "title": "Upper Nubian Vernacular Architecture",
@@ -5412,21 +5535,38 @@
       "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/advances-on-remote-sensing-for-archaeology-in-sudan.epub"
     },
     {
-      "title": "Africa in Antiquity: The Arts of Ancient Nubia and the Sudan",
-      "title_ar": "أفريقيا في العصور القديمة: فنون نوبة القديمة والسودان",
+      "title": "Africa in Antiquity: The Arts of Ancient Nubia and the Sudan, Volume II: The Catalogue",
+      "title_ar": "أفريقيا في العصور القديمة: فنون النوبة والسودان القديمين، المجلد الثاني: الكتالوج",
       "author": "Steffen Wenig",
       "tags": [
-        "Archaeology & Heritage"
+        "Archaeology & Heritage",
+        "Ancient Sudan",
+        "History",
+        "Arts & Culture",
+        "Nubian History"
       ],
-      "desc": "Museum catalogue and scholarly study of Nubian and Sudanese artistic production from prehistoric times through the Meroitic period.",
-      "desc_ar": "كتالوج متحفي ودراسة أكاديمية للإنتاج الفني النوبي والسوداني من عصور ما قبل التاريخ حتى الحقبة المروية.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/africa-in-antiquity-the-arts-of-ancient-nubia-and-the-sudan.epub",
-      "author_ar": "Steffen Wenig",
+      "desc": "Steffen Wenig’s 1978 catalogue volume for the Brooklyn Museum exhibition on the arts of ancient Nubia and Sudan. Both former records identify Volume II, not the separate essay volume. The inspected PDF confirms the author, volume and translators. A local EPUB bearing the book’s title actually contains an unrelated cybersecurity book; it is not a usable copy of this catalogue. The external HathiTrust holding is linked, with access subject to its terms.",
+      "desc_ar": "مجلد الكتالوج الذي أعدّه شتيفن فينيغ عام 1978 لمعرض متحف بروكلين عن فنون النوبة والسودان القديمين. يشير السجلان السابقان إلى المجلد الثاني نفسه، وليس إلى مجلد المقالات المنفصل. تؤكد نسخة PDF المفحوصة اسم المؤلف والمجلد والمترجمين. أما ملف EPUB المحلي الذي يحمل عنوان الكتاب فيحتوي فعلياً على كتاب غير ذي صلة عن الأمن السيبراني، ولا يصلح نسخةً لهذا الكتالوج. يحيل الرابط إلى نسخة هاثي ترست، وفق شروط الوصول الخاصة بها.",
+      "source": "https://hdl.handle.net/2027/mdp.39015051614165",
+      "author_ar": "شتيفن فينيغ",
       "citation": "Steffen Wenig. 1978. Africa in Antiquity: The Arts of Ancient Nubia and the Sudan. Volume II: The Catalogue. Brooklyn Museum, 1978; translators Diana S. Peters and Charles M. Stern; editors Sylvia Hochfield and Elizabeth Riefstahl.",
       "citation_ar": "Steffen Wenig. 1978. Africa in Antiquity: The Arts of Ancient Nubia and the Sudan. Volume II: The Catalogue. Brooklyn Museum, 1978; translators Diana S. Peters and Charles M. Stern; editors Sylvia Hochfield and Elizabeth Riefstahl.",
       "edition": "Brooklyn Museum, 1978; translators Diana S. Peters and Charles M. Stern; editors Sylvia Hochfield and Elizabeth Riefstahl",
       "title_full": "Africa in Antiquity: The Arts of Ancient Nubia and the Sudan. Volume II: The Catalogue",
-      "year": "1978"
+      "year": "1978",
+      "title_aliases": [
+        "Africa in Antiquity: The Arts of Ancient Nubia and the Sudan"
+      ],
+      "title_aliases_ar": [
+        "أفريقيا في العصور القديمة: فنون نوبة القديمة والسودان",
+        "Africa in Antiquity: The Arts of Ancient Nubia and the Sudan"
+      ],
+      "access_type": "external_article",
+      "access_label_en": "View original source",
+      "access_label_ar": "عرض المصدر الأصلي",
+      "source_label_en": "View original source",
+      "source_label_ar": "عرض المصدر الأصلي",
+      "rights_note": "Metadata and external links only; this audit grants no permission to rehost copyrighted files."
     },
     {
       "title": "Aksum and Nubia: Warfare, Commerce, and Political Fictions",
@@ -5453,14 +5593,17 @@
     {
       "title": "Ancient Egypt and Nubia: Cultural Connections",
       "title_ar": "مصر ونوبة القديمة: الروابط الحضارية",
-      "author": "Mansur Hasib",
+      "author": "Unverified attribution: Mansur Hasib",
       "tags": [
         "Archaeology & Heritage",
         "History"
       ],
-      "desc": "Comparative study of shared cultural elements between ancient Egypt and Nubia spanning art, religion, and kingship.",
-      "desc_ar": "دراسة مقارنة للعناصر الثقافية المشتركة بين مصر القديمة ونوبة في الفن والدين والحكم.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/ancient-egypt-and-nubia-cultural-connections.epub"
+      "desc": "Unverified catalog record. The title and attribution to Mansur Hasib could not be confirmed from an original publication. The existing hosted file returned an authorization error during this audit and was not inspected. The previous summary should not be treated as verified research findings; the record remains pending source identification.",
+      "desc_ar": "سجل فهرسي لم يُتحقق من هويته. تعذّر تأكيد العنوان ونسبته إلى منصور حسيب بالرجوع إلى منشور أصلي. وأعاد الملف المستضاف القائم خطأً متعلقاً بالتصريح بالوصول أثناء هذا التدقيق، لذلك لم يُفحص محتواه. ولا ينبغي التعامل مع الملخص السابق بوصفه نتائج بحثية موثقة؛ ويظل السجل معلّقاً إلى حين تحديد المصدر.",
+      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/ancient-egypt-and-nubia-cultural-connections.epub",
+      "author_ar": "نسبة غير موثقة: منصور حسيب",
+      "metadata_status": "unverified_identity",
+      "source_limitations": "HTTP 401 from existing hosted source. No access restrictions bypassed; no replacement author inferred."
     },
     {
       "title": "Archaeology at Al Khiday: New Insights on Sudan's Ancient Past",
@@ -6522,14 +6665,17 @@
     {
       "title": "Ijtihad and Islamic Law Reform in Sudan",
       "title_ar": "الاجتهاد وإصلاح الشريعة الإسلامية في السودان",
-      "author": "Alan Pearce",
+      "author": "Unverified attribution: Alan Pearce",
       "tags": [
         "Religion & Society",
         "Governance & Politics"
       ],
-      "desc": "Study of the concept of ijtihad and its potential role in reforming Sudanese Islamic law.",
-      "desc_ar": "دراسة مفهوم الاجتهاد ودوره المحتمل في إصلاح الشريعة الإسلامية السودانية.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/ijtihad-and-islamic-law-reform-in-sudan.epub"
+      "desc": "Unverified catalog record. The title and attribution to Alan Pearce could not be confirmed from an original publication. The existing hosted file returned an authorization error during this audit and was not inspected. The previous summary should not be treated as verified research findings; the record remains pending source identification.",
+      "desc_ar": "سجل فهرسي لم يُتحقق من هويته. تعذّر تأكيد العنوان ونسبته إلى آلان بيرس بالرجوع إلى منشور أصلي. وأعاد الملف المستضاف القائم خطأً متعلقاً بالتصريح بالوصول أثناء هذا التدقيق، لذلك لم يُفحص محتواه. ولا ينبغي التعامل مع الملخص السابق بوصفه نتائج بحثية موثقة؛ ويظل السجل معلّقاً إلى حين تحديد المصدر.",
+      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/ijtihad-and-islamic-law-reform-in-sudan.epub",
+      "author_ar": "نسبة غير موثقة: آلان بيرس",
+      "metadata_status": "unverified_identity",
+      "source_limitations": "HTTP 401 from existing hosted source. No access restrictions bypassed; no replacement author inferred."
     },
     {
       "title": "Managing Conflict Over Natural Resources in Greater Kordofan",
@@ -6984,7 +7130,7 @@
       "desc": "Farida Mahgoub’s complete 2014 Nordic Africa Institute report, Current African Issues 57, including references, appendix and concluding series list.",
       "desc_ar": "تقرير فريدة محجوب الكامل لعام 2014 عن وضع الزراعة وتحدياتها في السودان، الصادر عن المعهد الأفريقي لدول الشمال، سلسلة Current African Issues رقم 57، مع المراجع والملحق وقائمة السلسلة الختامية.",
       "source": "https://nai.diva-portal.org/smash/record.jsf?pid=diva2:712485",
-      "author_ar": "Farida Mahgoub",
+      "author_ar": "فريدة محجوب",
       "citation": "Farida Mahgoub. 2014. Current Status of Agriculture and Future Challenges in Sudan.",
       "citation_ar": "Farida Mahgoub. 2014. Current Status of Agriculture and Future Challenges in Sudan.",
       "title_full": "Current Status of Agriculture and Future Challenges in Sudan",
@@ -6998,11 +7144,17 @@
         "pages": 98
       },
       "source_format": "PDF",
-      "rights_note": "External publisher/repository link only; no rehosting or redistribution authorized by this repair.",
+      "rights_note": "Metadata and external links only; this audit grants no permission to rehost copyrighted files.",
       "source_label_en": "Read PDF",
       "source_label_ar": "قراءة PDF",
       "year": "2014",
-      "download": "https://nai.diva-portal.org/smash/get/diva2%3A712485/fulltext01.pdf"
+      "download": "https://nai.diva-portal.org/smash/get/diva2%3A712485/fulltext01.pdf",
+      "edition": "Current African Issues 57; ISBN 978-91-7106-748-7",
+      "edition_note": null,
+      "title_aliases": [],
+      "title_aliases_ar": [
+        "Current Status of Agriculture and Future Challenges in Sudan"
+      ]
     },
     {
       "title": "Is Agroforestry a Solution to Food Insecurity in Sudan?",
@@ -8811,18 +8963,6 @@
       "year": "2020"
     },
     {
-      "title": "Unearthing a Pan-African Crossroad: The Middle Nile Valley in Prehistory",
-      "title_ar": "كشف ملتقى أفريقي شامل: وسط وادي النيل في عصور ما قبل التاريخ",
-      "author": "Michaela Riva Gaaserud",
-      "tags": [
-        "Archaeology & Heritage",
-        "History"
-      ],
-      "desc": "Study of the central Nile Valley as a key corridor of human migration and cultural exchange in African prehistory.",
-      "desc_ar": "دراسة وادي النيل الأوسط بوصفه ممراً رئيسياً للهجرة البشرية والتبادل الثقافي في عصور أفريقيا ما قبل التاريخ.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/unearthing-a-pan-african-crossroad-the-middle-nile-valley-in.epub"
-    },
-    {
       "title": "Victory in Nubia and Egypt: Pharaonic Military Campaigns",
       "title_ar": "النصر في نوبة ومصر: الحملات العسكرية الفرعونية",
       "author": "Michaela Riva Gaaserud",
@@ -8947,47 +9087,6 @@
       "download": "https://www.soleb.com/pdf/soudan/Histoire-et-civilisations-du-Soudan-pdf-bd.zip"
     },
     {
-      "title": "Beyond the Riverside: Alternative Sustainable Vision for Khartoum Riverfront",
-      "title_ar": "ما وراء الضفة: رؤية بديلة مستدامة لواجهة الخرطوم النهرية",
-      "author": "Ibrahim Zakaria Bahreldin",
-      "tags": [
-        "Urban Planning",
-        "Environment & Climate"
-      ],
-      "desc": "Ibrahim Zakaria Bahreldin’s2020article proposes a sustainable approach to developing Khartoum’s riverfront.",
-      "desc_ar": "مقال لإبراهيم زكريا بهاء الدين صدر عام 2020، يقترح تصوراً مستداماً لتطوير واجهة الخرطوم النهرية؛ مجلة الهندسة المدنية والعمارة 8(2)، ص 113–126.",
-      "source": "https://doi.org/10.13189/cea.2020.080209",
-      "author_ar": "Ibrahim Zakaria Bahreldin",
-      "citation": "Ibrahim Zakaria Bahreldin. 2020. Beyond the Riverside: An Alternative Sustainable Vision for Khartoum Riverfront Development. Civil Engineering and Architecture8(2),113-126,2020;14-page publisher article.",
-      "citation_ar": "Ibrahim Zakaria Bahreldin. 2020. Beyond the Riverside: An Alternative Sustainable Vision for Khartoum Riverfront Development. Civil Engineering and Architecture8(2),113-126,2020;14-page publisher article.",
-      "edition": "Civil Engineering and Architecture8(2),113-126,2020;14-page publisher article",
-      "identifiers": {
-        "DOI": "10.13189/cea.2020.080209"
-      },
-      "title_full": "Beyond the Riverside: An Alternative Sustainable Vision for Khartoum Riverfront Development",
-      "year": "2020",
-      "homepage_id": "65e79bf7913ae42d7f8f708dffc07186ddb67c4d6eace7a44855569778d19dd3",
-      "source_label_en": "View publication (DOI)",
-      "source_label_ar": "عرض المنشور (DOI)"
-    },
-    {
-      "title": "City Making in Africa: Urban Planning and City Management",
-      "title_ar": "صنع المدينة في أفريقيا: التخطيط العمراني وإدارة المدن",
-      "author": "Azza Mustafa Babikir Ahmed",
-      "tags": [
-        "Urban Planning"
-      ],
-      "desc": "Study of urban planning processes, governance, and city management challenges across African cities including Khartoum.",
-      "desc_ar": "دراسة عمليات التخطيط العمراني وتحديات الحوكمة وإدارة المدن في المدن الأفريقية بما فيها الخرطوم.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/city-making-in-africa-urban-planning-and-city-management.epub",
-      "author_ar": "Azza Mustafa Babikir Ahmed",
-      "citation": "Azza Mustafa Babikir Ahmed. 2020. City-making in Africa: Urban planning and the reconfiguration of Tuti Island, Khartoum, Sudan. Middle Class Urbanism Working Papers1/2020; series editors not article authors.",
-      "citation_ar": "Azza Mustafa Babikir Ahmed. 2020. City-making in Africa: Urban planning and the reconfiguration of Tuti Island, Khartoum, Sudan. Middle Class Urbanism Working Papers1/2020; series editors not article authors.",
-      "edition": "Middle Class Urbanism Working Papers1/2020; series editors not article authors",
-      "title_full": "City-making in Africa: Urban planning and the reconfiguration of Tuti Island, Khartoum, Sudan",
-      "year": "2020"
-    },
-    {
       "title": "Khartoum 2030: Towards an Environmentally Sustainable City",
       "title_ar": "الخرطوم 2030: نحو مدينة مستدامة بيئياً",
       "author": "Gamal M. Hamid; Ibrahim Z. Bahreldin",
@@ -9028,38 +9127,15 @@
         "Economy & Development",
         "Water & Nile"
       ],
-      "desc": "Spatial analysis of food poverty and vulnerability across Ethiopia, Kenya, and Sudan in the Nile Basin region.",
-      "desc_ar": "تحليل مكاني للفقر الغذائي والهشاشة عبر إثيوبيا وكينيا والسودان في منطقة حوض النيل.",
+      "desc": "Possible duplicate requiring source identification. This older record’s title resembles the separately cataloged Sudan food-poverty-vulnerability report, but its citation names a broader Socio-economic Development and Benefit Sharing publication. The hosted EPUB returned an authorization error, so the two records have not been merged and this record’s scope and findings remain unverified.",
+      "desc_ar": "سجل قد يكون مكرراً ويحتاج إلى تحديد المصدر. يشبه عنوانه عنوان تقرير السودان عن الغذاء والفقر والهشاشة المفهرس بصورة منفصلة، لكن مرجعه يسمي منشوراً أوسع عن التنمية الاجتماعية والاقتصادية وتقاسم المنافع. وأعاد ملف EPUB المستضاف خطأً متعلقاً بالتصريح بالوصول؛ لذلك لم يُدمج السجلان، وما زال نطاق هذه الوثيقة ونتائجها غير موثقين.",
       "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/food-poverty-and-vulnerability-index-for-the-nile-basin-regi.epub",
       "author_ar": "Nile Basin Initiative, Socio-economic Development and Benefit Sharing Project",
       "citation": "Nile Basin Initiative, Socio-economic Development and Benefit Sharing Project. 2009. Socio-economic Development and Benefit Sharing in the Nile Basin. First published2009; institutional report, not McManus/Butler authorship.",
       "citation_ar": "Nile Basin Initiative, Socio-economic Development and Benefit Sharing Project. 2009. Socio-economic Development and Benefit Sharing in the Nile Basin. First published2009; institutional report, not McManus/Butler authorship.",
       "edition": "First published2009; institutional report, not McManus/Butler authorship",
-      "title_full": "Socio-economic Development and Benefit Sharing in the Nile Basin"
-    },
-    {
-      "title": "Khartoum Sky Trains: Implementing Caterpillar Trains in Khartoum",
-      "title_ar": "قطارات الخرطوم السماوية: تطبيق مفهوم قطارات الجسر في الخرطوم",
-      "author": "Mohammed A. Mohammed; Omer Mohammed; Mohamed Ibrahim; Huda G. Osman",
-      "tags": [
-        "Infrastructure",
-        "Urban Planning"
-      ],
-      "desc": "Khartoum sky trains network: a study on implementing caterpillar trains concept in Khartoum. Published in 2020. MATEC Web of Conferences308,02003;ICTTE2019conference;5-page2020article.",
-      "desc_ar": "«قطارات الخرطوم السماوية: تطبيق مفهوم قطارات الجسر في الخرطوم». سنة النشر 2020. الجهة أو الأسماء الواردة في النسخة الأصلية: Mohammed A. Mohammed; Omer Mohammed; Mohamed Ibrahim; Huda G. Osman.",
-      "source": "https://doi.org/10.1051/matecconf/202030802003",
-      "author_ar": "Mohammed A. Mohammed; Omer Mohammed; Mohamed Ibrahim; Huda G. Osman",
-      "citation": "Mohammed A. Mohammed; Omer Mohammed; Mohamed Ibrahim; Huda G. Osman. 2020. Khartoum sky trains network: a study on implementing caterpillar trains concept in Khartoum. MATEC Web of Conferences308,02003;ICTTE2019conference;5-page2020article. DOI:10.1051/matecconf/202030802003.",
-      "citation_ar": "Mohammed A. Mohammed; Omer Mohammed; Mohamed Ibrahim; Huda G. Osman. 2020. Khartoum sky trains network: a study on implementing caterpillar trains concept in Khartoum. MATEC Web of Conferences308,02003;ICTTE2019conference;5-page2020article. DOI:10.1051/matecconf/202030802003.",
-      "edition": "MATEC Web of Conferences308,02003;ICTTE2019conference;5-page2020article",
-      "identifiers": {
-        "DOI": "10.1051/matecconf/202030802003"
-      },
-      "title_full": "Khartoum sky trains network: a study on implementing caterpillar trains concept in Khartoum",
-      "year": "2020",
-      "homepage_id": "4ac589f892bcbfd647a9f86003b4803bd39ac80ece9eee7604a178b4aa1d8f9b",
-      "source_label_en": "View publication (DOI)",
-      "source_label_ar": "عرض المنشور (DOI)"
+      "title_full": "Socio-economic Development and Benefit Sharing in the Nile Basin",
+      "metadata_status": "possible_duplicate_identity_unverified"
     },
     {
       "title": "Republic of Sudan Ministry of Minerals: Geological Survey",
@@ -9236,24 +9312,6 @@
       "publication_date": "1990-05"
     },
     {
-      "title": "The Horn of Africa-Persian Gulf Nexus: Inter-Regional Dynamics",
-      "title_ar": "محور القرن الأفريقي-الخليج الفارسي: الديناميكيات بين الأقاليم",
-      "author": "Faith Mabera",
-      "tags": [
-        "Regional & Geopolitics",
-        "Economy & Development"
-      ],
-      "desc": "The Horn of Africa-Persian Gulf nexus: inter-regional dynamics and the reshaping of regional order in geopolitical flux. Published in 2020. Global Insight, Issue 136, April 2020.",
-      "desc_ar": "«محور القرن الأفريقي-الخليج الفارسي: الديناميكيات بين الأقاليم». سنة النشر 2020. الجهة أو الأسماء الواردة في النسخة الأصلية: Faith Mabera.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/the-horn-of-africa-persian-gulf-nexus-inter-regional-dynamic.epub",
-      "author_ar": "Faith Mabera",
-      "citation": "Faith Mabera. 2020. The Horn of Africa-Persian Gulf nexus: inter-regional dynamics and the reshaping of regional order in geopolitical flux. Global Insight, Issue 136, April 2020.",
-      "citation_ar": "Faith Mabera. 2020. The Horn of Africa-Persian Gulf nexus: inter-regional dynamics and the reshaping of regional order in geopolitical flux. Global Insight, Issue 136, April 2020.",
-      "edition": "Global Insight, Issue 136, April 2020",
-      "title_full": "The Horn of Africa-Persian Gulf nexus: inter-regional dynamics and the reshaping of regional order in geopolitical flux",
-      "year": "2020"
-    },
-    {
       "title": "The Urban Environment of Khartoum",
       "title_ar": "البيئة الحضرية للخرطوم",
       "author": "Osman M. El Kheir",
@@ -9320,24 +9378,6 @@
       "source_label_en": "Read terms of reference (15-page PDF)",
       "source_label_ar": "قراءة الشروط المرجعية (PDF، 15 صفحة)",
       "rights_note": "External official ICGLR PDF link; no new rehosting or licence grant."
-    },
-    {
-      "title": "Darfur Infrastructure Development Report 2017",
-      "title_ar": "تقرير التنمية البنية التحتية في دارفور 2017",
-      "author": "African Development Bank Group",
-      "year": "2016",
-      "tags": [
-        "Infrastructure",
-        "Governance & Politics"
-      ],
-      "desc": "Sudan: Darfur Infrastructure Development Report. Published in 2016. 2016publication;online release February2017;79-page report.",
-      "desc_ar": "«تقرير التنمية البنية التحتية في دارفور 2017». سنة النشر 2016. الجهة أو الأسماء الواردة في النسخة الأصلية: African Development Bank Group.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/darfur-infrastructure-development-report-2017.epub",
-      "author_ar": "African Development Bank Group",
-      "citation": "African Development Bank Group. 2016. Sudan: Darfur Infrastructure Development Report. 2016publication;online release February2017;79-page report.",
-      "citation_ar": "African Development Bank Group. 2016. Sudan: Darfur Infrastructure Development Report. 2016publication;online release February2017;79-page report.",
-      "edition": "2016publication;online release February2017;79-page report",
-      "title_full": "Sudan: Darfur Infrastructure Development Report"
     },
     {
       "title": "Sudan's Normalization with Israel: In Whose Interests?",
@@ -9581,27 +9621,6 @@
       "source_label_ar": "قراءة الفصل بصيغة PDF",
       "year": "2011",
       "download": "https://mel.cgiar.org/reporting/download/hash/2tScqBmK"
-    },
-    {
-      "title": "Sudan E-Agriculture Strategy and Action Plan 2018-2022",
-      "title_ar": "استراتيجية الزراعة الإلكترونية وخطة العمل للسودان 2018-2022",
-      "author": "Republic of Sudan, Ministry of Agriculture and Forests",
-      "year": "2017",
-      "tags": [
-        "Agriculture",
-        "Economy & Development"
-      ],
-      "desc": "Sudan E-Agriculture Strategy and Action Plan (2018–2022). Published in 2017. December2017strategy for2018-2022.",
-      "desc_ar": "استراتيجية وزارة الزراعة والغابات السودانية الصادرة في ديسمبر 2017، وتغطي خطة الزراعة الإلكترونية للفترة 2018–2022.",
-      "source": "https://faolex.fao.org/docs/pdf/sud201587E.pdf",
-      "author_ar": "Republic of Sudan, Ministry of Agriculture and Forests",
-      "citation": "Republic of Sudan, Ministry of Agriculture and Forests. 2017. Sudan E-Agriculture Strategy and Action Plan (2018–2022). December2017strategy for2018-2022.",
-      "citation_ar": "Republic of Sudan, Ministry of Agriculture and Forests. 2017. Sudan E-Agriculture Strategy and Action Plan (2018–2022). December2017strategy for2018-2022.",
-      "edition": "December2017strategy for2018-2022",
-      "title_full": "Sudan E-Agriculture Strategy and Action Plan (2018–2022)",
-      "download": "https://faolex.fao.org/docs/pdf/sud201587E.pdf",
-      "source_label_en": "Download institutional PDF (30 pages)",
-      "source_label_ar": "تنزيل نسخة المؤسسة PDF (30 صفحة)"
     },
     {
       "title": "Sudan's Agricultural Problems",
@@ -9875,26 +9894,32 @@
     {
       "title": "Ijtihad in Islamic Law",
       "title_ar": "الاجتهاد في الشريعة الإسلامية",
-      "author": "Alan Pearce",
+      "author": "Unverified attribution: Alan Pearce",
       "tags": [
         "Religion & Society",
         "Governance & Politics"
       ],
-      "desc": "Study of ijtihad (independent legal reasoning) in Islamic jurisprudence and its role in adapting Islamic law to contemporary challenges.",
-      "desc_ar": "دراسة الاجتهاد في الفقه الإسلامي ودوره في تكييف الشريعة الإسلامية مع التحديات المعاصرة.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/ijtihad-in-islamic-law.epub"
+      "desc": "Unverified catalog record. The title and attribution to Alan Pearce could not be confirmed from an original publication. The existing hosted file returned an authorization error during this audit and was not inspected. The previous summary should not be treated as verified research findings; the record remains pending source identification.",
+      "desc_ar": "سجل فهرسي لم يُتحقق من هويته. تعذّر تأكيد العنوان ونسبته إلى آلان بيرس بالرجوع إلى منشور أصلي. وأعاد الملف المستضاف القائم خطأً متعلقاً بالتصريح بالوصول أثناء هذا التدقيق، لذلك لم يُفحص محتواه. ولا ينبغي التعامل مع الملخص السابق بوصفه نتائج بحثية موثقة؛ ويظل السجل معلّقاً إلى حين تحديد المصدر.",
+      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/ijtihad-in-islamic-law.epub",
+      "author_ar": "نسبة غير موثقة: آلان بيرس",
+      "metadata_status": "unverified_identity",
+      "source_limitations": "HTTP 401 from existing hosted source. No access restrictions bypassed; no replacement author inferred."
     },
     {
       "title": "Ancient Egypt and Nubia",
       "title_ar": "مصر القديمة ونوبة",
-      "author": "James Weldon Johnson",
+      "author": "Unverified attribution: James Weldon Johnson",
       "tags": [
         "Archaeology & Heritage",
         "History"
       ],
-      "desc": "Overview of the relationship between ancient Egypt and Nubia covering trade, warfare, cultural exchange, and shared religious traditions.",
-      "desc_ar": "نظرة عامة على العلاقة بين مصر القديمة ونوبة تغطي التجارة والحرب والتبادل الثقافي والتقاليد الدينية المشتركة.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/ancient-egypt-and-nubia.epub"
+      "desc": "Unverified catalog record. The title and attribution to James Weldon Johnson could not be confirmed from an original publication. The existing hosted file returned an authorization error during this audit and was not inspected. The previous summary should not be treated as verified research findings; the record remains pending source identification.",
+      "desc_ar": "سجل فهرسي لم يُتحقق من هويته. تعذّر تأكيد العنوان ونسبته إلى جيمس ويلدون جونسون بالرجوع إلى منشور أصلي. وأعاد الملف المستضاف القائم خطأً متعلقاً بالتصريح بالوصول أثناء هذا التدقيق، لذلك لم يُفحص محتواه. ولا ينبغي التعامل مع الملخص السابق بوصفه نتائج بحثية موثقة؛ ويظل السجل معلّقاً إلى حين تحديد المصدر.",
+      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/ancient-egypt-and-nubia.epub",
+      "author_ar": "نسبة غير موثقة: جيمس ويلدون جونسون",
+      "metadata_status": "unverified_identity",
+      "source_limitations": "HTTP 401 from existing hosted source. No access restrictions bypassed; no replacement author inferred."
     },
     {
       "title": "Industrialization in Iran: Lessons for Developing Economies",
@@ -10474,14 +10499,17 @@
     {
       "title": "Challenges of Agricultural Technology Transfer and Productivity Increase in Sudan",
       "title_ar": "تحديات نقل التكنولوجيا الزراعية وزيادة الإنتاجية في السودان",
-      "author": "Jeff Carlson",
+      "author": "Unverified attribution: Jeff Carlson",
       "tags": [
         "Agriculture",
         "Economy & Development"
       ],
-      "desc": "A policy-oriented analysis showing that Sudanese crop yields reach only 30% of research-station potential, diagnosing the systemic failures in technology transfer — from input delivery delays in the Gezira to rain-fed sector neglect — and recommending targeted investments in extension services and vertical productivity gains.",
-      "desc_ar": "تحليل سياساتي يكشف أن محاصيل السودان لا تتجاوز 30% من طاقتها البحثية، ويشخّص أوجه القصور الهيكلية في نقل التكنولوجيا ويقدم توصيات للتوسع الرأسي.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/challenges-agricultural-technology-transfer-sudan.pdf"
+      "desc": "Unverified catalog record. The title and attribution to Jeff Carlson could not be confirmed from an original publication. The existing hosted file returned an authorization error during this audit and was not inspected. The previous summary should not be treated as verified research findings; the record remains pending source identification.",
+      "desc_ar": "سجل فهرسي لم يُتحقق من هويته. تعذّر تأكيد العنوان ونسبته إلى جيف كارلسون بالرجوع إلى منشور أصلي. وأعاد الملف المستضاف القائم خطأً متعلقاً بالتصريح بالوصول أثناء هذا التدقيق، لذلك لم يُفحص محتواه. ولا ينبغي التعامل مع الملخص السابق بوصفه نتائج بحثية موثقة؛ ويظل السجل معلّقاً إلى حين تحديد المصدر.",
+      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/challenges-agricultural-technology-transfer-sudan.pdf",
+      "author_ar": "نسبة غير موثقة: جيف كارلسون",
+      "metadata_status": "unverified_identity",
+      "source_limitations": "HTTP 401 from existing hosted source. No access restrictions bypassed; no replacement author inferred."
     },
     {
       "title": "Impact of Changing Policies on Agricultural Productivity: The Gezira Scheme",
@@ -10518,31 +10546,6 @@
       "download": "https://assets.cambridge.org/97805216/74959/frontmatter/9780521674959_frontmatter.pdf",
       "source_label_en": "View front matter (PDF)",
       "source_label_ar": "عرض الصفحات التمهيدية (PDF)"
-    },
-    {
-      "title": "Current Status of Agriculture and Future Challenges in Sudan",
-      "title_ar": "Current Status of Agriculture and Future Challenges in Sudan",
-      "author": "Farida Mahgoub",
-      "tags": [
-        "Agriculture",
-        "Economy & Development"
-      ],
-      "desc": "Farida Mahgoub’s 2014 institute report on Sudanese agriculture and future challenges; the complete report is available from the institutional repository.",
-      "desc_ar": "تقرير فريدة محجوب الصادر عام 2014 عن الزراعة في السودان وتحدياتها المستقبلية؛ يتوفر التقرير الكامل في المستودع المؤسسي.",
-      "source": "https://nai.diva-portal.org/smash/get/diva2%3A712485/fulltext01.pdf",
-      "author_ar": "Farida Mahgoub",
-      "citation": "Farida Mahgoub. 2014. Current Status of Agriculture and Future Challenges in Sudan.",
-      "citation_ar": "Farida Mahgoub. 2014. Current Status of Agriculture and Future Challenges in Sudan.",
-      "title_full": "Current Status of Agriculture and Future Challenges in Sudan",
-      "identifiers": {},
-      "source_format": "PDF",
-      "rights_note": "External publisher/repository link only; no rehosting or redistribution authorized by this repair.",
-      "source_label_en": "Download PDF",
-      "source_label_ar": "قراءة النص الكامل (PDF)",
-      "year": "2014",
-      "edition": "Current African Issues 57; ISBN 978-91-7106-748-7",
-      "edition_note": null,
-      "download": "https://nai.diva-portal.org/smash/get/diva2%3A712485/fulltext01.pdf"
     },
     {
       "title": "The Impact of Human Capital on Economic Growth: Empirical Evidence from Sudan",
@@ -10613,39 +10616,6 @@
       "edition": "Chapter3 in On The Fault Line: Managing Tensions and Divisions Within Societies; Brenthurst Foundation2012",
       "title_full": "Overcoming the Past: War and Peace in Sudan and South Sudan",
       "year": "2012"
-    },
-    {
-      "title": "Africa and the Four Powers: Sudan Inaugurates the Continental Railway",
-      "title_ar": "Africa and the Four Powers: Sudan Inaugurates the Continental Railway",
-      "author": "Hussein Askary",
-      "tags": [
-        "Infrastructure",
-        "Regional & Geopolitics",
-        "Economy & Development"
-      ],
-      "desc": "An analysis of Sudan's strategic role in African continental railway integration, situating Sudan's network within the broader geopolitical competition between major powers and the AU infrastructure agenda.",
-      "desc_ar": "تحليل للدور الاستراتيجي للسودان في تكامل شبكة السكك الحديدية الأفريقية القارية، ضمن التنافس الجيوسياسي بين القوى الكبرى.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/africa-four-powers-sudan-continental-railway.epub"
-    },
-    {
-      "title": "Africa in Antiquity: The Arts of Ancient Nubia and the Sudan",
-      "title_ar": "Africa in Antiquity: The Arts of Ancient Nubia and the Sudan",
-      "author": "Steffen Wenig",
-      "tags": [
-        "Ancient Sudan",
-        "History",
-        "Arts & Culture",
-        "Nubian History"
-      ],
-      "desc": "A major survey of the visual arts of ancient Nubia and Sudan from the Kerma period through the Meroitic Kingdom, documenting the sophisticated artistic traditions that developed independently of Egyptian influence.",
-      "desc_ar": "مسح شامل للفنون البصرية في النوبة والسودان القديمين من حقبة كرمة حتى المملكة المروية، يوثّق التقاليد الفنية الراقية التي تطورت باستقلالية عن التأثير المصري.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/africa-antiquity-arts-ancient-nubia-sudan.epub",
-      "author_ar": "Steffen Wenig",
-      "citation": "Steffen Wenig. 1978. Africa in Antiquity: The Arts of Ancient Nubia and the Sudan, VolumeII: The Catalogue. Brooklyn Museum1978; translators Diana S. Peters/Charles M. Stern; editors Sylvia Hochfield/Elizabeth Riefstahl.",
-      "citation_ar": "Steffen Wenig. 1978. Africa in Antiquity: The Arts of Ancient Nubia and the Sudan, VolumeII: The Catalogue. Brooklyn Museum1978; translators Diana S. Peters/Charles M. Stern; editors Sylvia Hochfield/Elizabeth Riefstahl.",
-      "edition": "Brooklyn Museum1978; translators Diana S. Peters/Charles M. Stern; editors Sylvia Hochfield/Elizabeth Riefstahl",
-      "title_full": "Africa in Antiquity: The Arts of Ancient Nubia and the Sudan, VolumeII: The Catalogue",
-      "year": "1978"
     },
     {
       "title": "Challenges to Economic Development in Developing Countries: Case Study of Sudan's Economic Conundrum",
