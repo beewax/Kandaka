@@ -3339,3 +3339,22 @@ Merged the two Tim Niblock Sudan's Economic Nightmare cards (same MERIP article,
 Reidentified two misleading book-titled local files as chapter offprints: Dietrich Klemm and Rosemarie Klemm, New Kingdom and early Kushite gold mining in Nubia (2017,259–270), and Adam Łajtar, A Survey of Christian Textual Finds from Gebel Adda in the Collections of the Royal Ontario Museum, Toronto (2014,951–959). Containing-volume editors are separately credited in the citations. Old labels are previous_catalog_titles rather than equivalent aliases. Linked institutional/distributor volume records do not promise complete-book or free-chapter access. Gebel Adda is explicitly identified as Egyptian Nubia, relevant through the wider Christian Nubian context.
 
 Kept different IOM updates, dated IFPRI reports, Sudan & Nubia journal issues and distinct newsletter contributions separate. The sorghum pair still needs author/date and hosted-file identity verification despite apparently matching local drafts; no guessed author or merge. Full evidence, before/after snapshots and pending leads: local deliverables/library-next-audit-changes.json, library-next-source-inspection.json and library-next-audit-report.md. Bilingual production receipt follows deployment in library-next-audit-live-receipt.json, including checks of the five unchanged flagged cards. Originals untouched; no full reading of the long volumes claimed. Acquisitions remain paused.
+
+
+## Historical Library audit — duplicate/byline batch 4, 1 January 2027
+
+User requested continued checks while preserving the five unresolved flags and pausing acquisitions. Catalog commit cb0d3159e339e4fae0cd76af892c6b66e2fe10de changes 659→655: four verified duplicate pairs merged, two other existing records repaired, 649 records exactly unchanged. All five previously unresolved records remain exactly unchanged.
+
+Merged:
+- The October 2021 updated first NDC pair. Both identify the same update, not separate NDC editions. Original UNFCCC PDF linked; storage-folder date is not publication date.
+- The Old Dongola mosque paper pair. Original publisher offprint and institutional archive confirm Artur Obłuski, Włodzimierz Godlewski, Wojciech Kołątaj, Stanisław Medeksza and Cristobal Calaforra-Rzepka, 2013, PAM22 (Research2010),248–272. Removed Richard A. Lobban Jr. attribution and unsupported cathedral shorthand; summary distinguishes proposed conservation from completed works.
+- The Red Sea surface-temperature preprint pair: both arXiv1912.05657v3. Preserved 18October2020 posting versus 20October2020 manuscript date; not merged with later journal edition or first2019 version.
+- Remaining Lost Nubia alias: same John A. Larson 2006 OIMP24 book and institutional PDF. Existing canonical identifiers retained.
+
+Other repairs:
+- Sudan transport map: United Nations Department of Field Support, Cartographic Section, Map4458Rev.2, March2012, replacing Alan Pearce. Historical boundary disclaimers retained; not presented as current transport-condition evidence.
+- Kingdom of Kush/Fourth Cataract report: Geoff Emberling and Bruce Williams (PartI), Carol Meyer (PartII), Randy Shonkwiler (PartIII), published2010 on the2007 field season. Local bundle includes additional separately authored material, which is not attributed to these four. Removed Gaaserud attribution. External author-upload record may require sign-in; no reproduction rights inferred.
+
+The two ERF Renaissance documents remain separate: PRR40 (seven authors,July2022) versus PolicyBrief99 (four authors,November2022). The two sorghum local PDFs have identical normalized text but lack an inspected author/title page; hosted-file identity remains unproven, so their catalog cards remain unmerged. The Royal Baths brochure is already correctly credited to SimoneWolf/Hans-UlrichOnasch/KéréArchitecture, January2016. Its colophon does not identify the separate pyramids card; that possible match was narrowed and left untouched before mutation.
+
+No new sources, PDFs/images or articles; originals untouched. Local before/after manifest and evidence: deliverables/library-batch4-audit-changes.json, library-batch4-source-inspection.json, library-batch4-duplicate-evidence.json and library-batch4-audit-report.md. Independent bilingual production receipt follows deployment in library-batch4-audit-live-receipt.json, including all five preserved flagged cards. Long works were not fully reviewed. Acquisitions remain paused.
