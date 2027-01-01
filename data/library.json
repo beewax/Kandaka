@@ -2634,18 +2634,28 @@
         "Regional & Geopolitics",
         "Infrastructure"
       ],
-      "desc_ar": "الخبر الكامل في عرب نيوز بصيغة HTML، نُشر في 24 نوفمبر 2017 وحُدّث في 25 نوفمبر. هو تقرير صحفي وليس ملف مقترح لمشروع سكة حديد.",
-      "desc": "The complete Arab News HTML news article, published 24 November 2017 and updated 25 November. It is a news report, not a railway proposal PDF.",
+      "desc_ar": "تقرير لعرب نيوز عن إعلان منظمة التعاون الإسلامي مقترح ممر سكك حديد داكار–بورتسودان ومساعي تأمين التعاون الإقليمي والتمويل. يعيد الملف المحلي ذو الصفحتين إنتاج هذا الخبر، وليس دراسة جدوى لأندرو نيوبرغ ومارك روبرت والدمان. نُشر في 24 نوفمبر 2017 وحُدث في اليوم التالي؛ ويسجل مقترحات ومنافع متوقعة، ولا يثبت تمويل الخط أو تشييده أو تشغيله.",
+      "desc": "An Arab News report on the OIC’s announcement of a proposed Dakar–Port Sudan rail corridor and efforts to secure regional cooperation and financing. The two-page local file reproduces this news text, not a feasibility study by Andrew Newberg and Mark Robert Waldman. Published 24 November 2017 and updated the next day, it records proposals and expected benefits; it does not establish that the railway was financed, constructed or operating.",
       "source": "https://www.arabnews.com/world/west-and-east-africa-linked-by-oic-rail-project-1198586",
-      "author_ar": "Arab News",
-      "citation": "Arab News. 2017. “West and East Africa linked by OIC rail project.” 24 November; updated 25 November.",
+      "author_ar": "عرب نيوز",
+      "citation": "Arab News. 24 November 2017 (updated 25 November 2017). West and East Africa linked by OIC rail project.",
       "citation_ar": "Arab News. 2017. “West and East Africa linked by OIC rail project.” 24 November; updated 25 November.",
       "title_full": "West and East Africa linked by OIC rail project",
       "identifiers": {},
       "source_format": "HTML",
       "rights_note": "External publisher/repository link only; no rehosting or redistribution authorized by this repair.",
       "source_label_en": "Read full text (HTML)",
-      "source_label_ar": "قراءة النص الكامل (HTML)"
+      "source_label_ar": "قراءة النص الكامل (HTML)",
+      "publication_date": "2017-11-24",
+      "access_type": "external_article",
+      "access_label_en": "Read the original news report",
+      "access_label_ar": "قراءة التقرير الإخباري الأصلي",
+      "previous_catalog_titles": [
+        "Sahel Rail: Connecting the Sahel by Rail"
+      ],
+      "previous_catalog_titles_ar": [
+        "سكة حديد الساحل: ربط منطقة الساحل بالسكك الحديدية"
+      ]
     },
     {
       "title": "The Agricultural Revolution",
@@ -5547,16 +5557,29 @@
       "source_limitations": "Individual author and date uncredited. Local source inspected; hosted EPUB byte identity not independently established."
     },
     {
-      "title": "The 25th Dynasty: Nubian Pharaohs of Egypt",
-      "title_ar": "الأسرة الخامسة والعشرون: الفراعنة النوبيون في مصر",
-      "author": "Jason Test",
+      "title": "25th Dynasty — UCLA Encyclopedia of Egyptology",
+      "title_ar": "الأسرة الخامسة والعشرون — موسوعة جامعة كاليفورنيا بلوس أنجلوس لعلم المصريات",
+      "author": "Jeremy Pope",
       "tags": [
         "Archaeology & Heritage",
         "History"
       ],
-      "desc": "Overview of the Nubian 25th Dynasty rulers who governed Egypt from Kush, restoring Egyptian cultural traditions.",
-      "desc_ar": "نظرة عامة على حكام الأسرة الخامسة والعشرين النوبيين الذين حكموا مصر من كوش مستعيدين التقاليد المصرية.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/the-25th-dynasty-nubian-pharaohs-of-egypt.epub"
+      "desc": "Jeremy Pope’s encyclopedia article reviews debates about the Kushite dynasty’s origins, chronology and statecraft. It examines how the order of discovery and the political assumptions of earlier scholars shaped interpretations of textual and archaeological evidence. This is a 2019 scholarly overview, not a newly excavated dataset. The institutional PDF includes the complete article and references; editors are distinct from the author.",
+      "desc_ar": "مقال موسوعي لجيريمي بوب يراجع النقاشات المتعلقة بأصول الأسرة الكوشية الخامسة والعشرين وتسلسلها الزمني وإدارة دولتها. يبحث أثر ترتيب اكتشاف الأدلة والافتراضات السياسية للباحثين السابقين في تفسير النصوص والآثار. وهو عرض علمي صدر عام 2019، وليس مجموعة بيانات من تنقيب جديد. يتضمن ملف المستودع الجامعي المقال كاملاً ومراجعه، مع التمييز بين المؤلف والمحررين.",
+      "source": "https://escholarship.org/content/qt69w5x557/qt69w5x557.pdf",
+      "author_ar": "جيريمي بوب",
+      "year": "2019",
+      "publication_date": "2019-12-27",
+      "access_type": "external_article",
+      "access_label_en": "Read the institutional full text",
+      "access_label_ar": "قراءة النص الكامل في المستودع الجامعي",
+      "citation": "Pope, Jeremy. 2019. 25th Dynasty. In Wolfram Grajetzki and Willeke Wendrich (eds.), UCLA Encyclopedia of Egyptology. Version 1, December 2019; repository publication date 27 December 2019.",
+      "previous_catalog_titles": [
+        "The 25th Dynasty: Nubian Pharaohs of Egypt"
+      ],
+      "previous_catalog_titles_ar": [
+        "الأسرة الخامسة والعشرون: الفراعنة النوبيون في مصر"
+      ]
     },
     {
       "title": "A Bronze Statue of a Meroitic Archer-King",
@@ -6020,16 +6043,28 @@
       "year_status": "Publication year not established from reviewed local edition; printing, upload, release and cited-reference dates are not substituted."
     },
     {
-      "title": "Kingdom and Civilization of Kush and North Africa",
-      "title_ar": "مملكة وحضارة كوش وشمال أفريقيا",
-      "author": "Mark Twain",
+      "title": "The Kingdom and Civilization of Kush in Northeast Africa",
+      "title_ar": "مملكة كوش وحضارتها في شمال شرق أفريقيا",
+      "author": "William Y. Adams",
       "tags": [
         "History",
         "Archaeology & Heritage"
       ],
-      "desc": "Study of the Kingdom of Kush's cultural and political influence across north Africa.",
-      "desc_ar": "دراسة التأثير الثقافي والسياسي لمملكة كوش عبر شمال أفريقيا.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/kingdom-and-civilization-of-kush-and-north-africa.epub"
+      "desc": "William Y. Adams’s chapter surveys Kush’s geography, historical sources and Napatan and Meroitic civilization. The locally inspected 15-page excerpt carries his printed byline and pages 775–789; it is not a work by Mark Twain. The title concerns northeast Africa, not all of North Africa. The linked university bibliography corroborates the chapter’s identity but does not provide its full text. Interpretations reflect the scholarship of the 1995 publication.",
+      "desc_ar": "فصل لويليام واي. آدامز يستعرض جغرافية كوش ومصادر تاريخها وحضارتها في العصرين النبتي والمروي. يحمل المقتطف المحلي المفحوص، المؤلف من 15 صفحة، اسمه المطبوع وترقيم الصفحات 775–789؛ وليس عملاً لمارك توين. يتناول العنوان شمال شرق أفريقيا، لا شمال أفريقيا بأكمله. تؤيد الببليوغرافيا الجامعية المرتبطة هوية الفصل، لكنها لا تتيح نصه الكامل. وتعكس تفسيراته المعرفة العلمية عند نشره عام 1995.",
+      "source": "https://piccionep.people.charleston.edu/kush270/hist270biblio.html",
+      "author_ar": "ويليام واي. آدامز",
+      "year": "1995",
+      "citation": "Adams, William Y. 1995. The Kingdom and Civilization of Kush in Northeast Africa. In Jack M. Sasson (ed.), Civilizations of the Ancient Near East, vol. II, pp. 775–789. Charles Scribner’s Sons.",
+      "access_type": "external_article",
+      "access_label_en": "View university bibliography (not full text)",
+      "access_label_ar": "عرض الببليوغرافيا الجامعية (ليست النص الكامل)",
+      "previous_catalog_titles": [
+        "Kingdom and Civilization of Kush and North Africa"
+      ],
+      "previous_catalog_titles_ar": [
+        "مملكة وحضارة كوش وشمال أفريقيا"
+      ]
     },
     {
       "title": "Lost Nubia: A Centennial Exhibit from the Breasted Expeditions",
@@ -6070,27 +6105,51 @@
       "download": "https://isac-assets.s3.amazonaws.com/isac-publications/oimp24.pdf?VersionId=qfuDLHg1dtTdynplzt7As1MQ6pFO2Ca1"
     },
     {
-      "title": "Master Architects of Ancient Nubia: Space, Structure and Landscape",
-      "title_ar": "أساتذة العمارة في نوبة القديمة: الفضاء والبنية والمشهد الطبيعي",
-      "author": "James Watkins",
+      "title": "Master Architects of Ancient Nubia: Space-Saving Solutions in Middle Kingdom Fortresses",
+      "title_ar": "معماريو النوبة القديمة: حلول لتوفير المساحة في حصون الدولة الوسطى",
+      "author": "Carola Vogel",
       "tags": [
         "Archaeology & Heritage"
       ],
-      "desc": "Architectural analysis of Nubian monumental building traditions including pyramids, temples, and urban planning.",
-      "desc_ar": "تحليل معماري لتقاليد البناء التذكاري النوبي بما يشمل الأهرامات والمعابد والتخطيط العمراني.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/master-architects-of-ancient-nubia-space-structure-and-lands.epub"
+      "desc": "Carola Vogel examines how Middle Kingdom fortress plans in Nubia accommodated barracks, administrative buildings, storage and workshops within restricted space. The local offprint contains the chapter on printed pages 421–430 plus proceedings contents. It is a focused architectural study of fortresses, not a general survey of Nubian pyramids and cities. The DOI identifies the chapter; availability of full text through the resolver was not confirmed during this audit.",
+      "desc_ar": "تبحث كارولا فوغل كيفية استيعاب مخططات حصون الدولة الوسطى في النوبة للثكنات والمباني الإدارية والمخازن والورش ضمن مساحات محدودة. يتضمن الملف المحلي الفصل في الصفحات المطبوعة 421–430 مع فهرس أعمال المؤتمر. وهي دراسة معمارية مركزة عن الحصون، وليست مسحاً عاماً لأهرامات النوبة ومدنها. يحدد المعرّف الرقمي هوية الفصل؛ ولم تُؤكد إتاحة النص الكامل عبره أثناء التدقيق.",
+      "source": "https://doi.org/10.31338/uw.9788323533429.pp.421-430",
+      "author_ar": "كارولا فوغل",
+      "year": "2010",
+      "citation": "Vogel, Carola. 2010. Master Architects of Ancient Nubia: Space-Saving Solutions in Middle Kingdom Fortresses. In W. Godlewski and A. Łajtar (eds.), Between the Cataracts, Part 2, fasc. 2, PAM Supplement Series 2.2/2, pp. 421–430. DOI: 10.31338/uw.9788323533429.pp.421-430.",
+      "access_type": "external_article",
+      "access_label_en": "View chapter DOI (access conditional)",
+      "access_label_ar": "عرض معرّف الفصل (الإتاحة مشروطة)",
+      "previous_catalog_titles": [
+        "Master Architects of Ancient Nubia: Space, Structure and Landscape"
+      ],
+      "previous_catalog_titles_ar": [
+        "أساتذة العمارة في نوبة القديمة: الفضاء والبنية والمشهد الطبيعي"
+      ]
     },
     {
       "title": "Meroe: A Civilization of the Sudan",
       "title_ar": "مروي: حضارة السودان",
-      "author": "Donna Kornhaber",
+      "author": "P. L. Shinnie",
       "tags": [
         "Archaeology & Heritage",
         "History"
       ],
-      "desc": "Comprehensive account of the ancient city of Meroe its role as a trade hub its iron industry and its art and architecture.",
-      "desc_ar": "رواية شاملة عن مدينة مروي القديمة ودورها مركزاً تجارياً وصناعتها الحديدية وفنّها ومعمارها.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/meroe-a-civilization-of-the-sudan.epub"
+      "desc": "Bibliographic reference to P. L. Shinnie’s 1967 book on Meroe, replacing the incorrect Donna Kornhaber credit. The four-page local file is a download-promotion sheet containing unrelated search snippets, not the book, a verified excerpt or a reliable substantive summary. No claim of full reading is made. The source link is a bibliographic record; this entry does not promise an available full-text copy or establish the edition of a book file.",
+      "desc_ar": "إحالة ببليوغرافية إلى كتاب بيتر ل. شيني الصادر عام 1967 عن مروي، تصحح النسبة الخاطئة إلى دونا كورنهابر. الملف المحلي ذو الصفحات الأربع ورقة ترويج للتنزيل تتضمن مقتطفات بحث غير مترابطة، وليس الكتاب أو مقتطفاً موثقاً منه أو ملخصاً موضوعياً موثوقاً. لا يُدّعى الاطلاع على الكتاب كاملاً. يحيل الرابط إلى سجل ببليوغرافي؛ ولا يَعِد هذا المدخل بنسخة كاملة متاحة ولا يحدد طبعة ملف كتاب.",
+      "source": "https://openlibrary.org/books/OL5588049M/Meroe_a_civilization_of_the_Sudan.",
+      "author_ar": "بيتر ل. شيني",
+      "year": "1967",
+      "citation": "Shinnie, P. L. 1967. Meroe: A Civilization of the Sudan. Ancient Peoples and Places 55. London: Thames & Hudson. A Praeger edition also appeared in 1967; the local promotional sheet does not establish its edition.",
+      "access_type": "external_article",
+      "access_label_en": "View bibliographic record (not a book download)",
+      "access_label_ar": "عرض السجل الببليوغرافي (ليس تنزيل الكتاب)",
+      "previous_catalog_titles": [
+        "Meroe: A Civilization of the Sudan"
+      ],
+      "previous_catalog_titles_ar": [
+        "مروي: حضارة السودان"
+      ]
     },
     {
       "title": "Meroe and the Sudanic Kingdoms",
@@ -7139,18 +7198,6 @@
       "edition": "Chapter in Monitoring and Evaluation Capacity Development in Africa,pp21-28;2000workshop;publication year unestablished",
       "title_full": "Good governance and the policy challenge: the African Development Bank perspective",
       "year_status": "Publication year not established from verified evidence;event,upload and file dates are not substituted."
-    },
-    {
-      "title": "Sahel Rail: Connecting the Sahel by Rail",
-      "title_ar": "سكة حديد الساحل: ربط منطقة الساحل بالسكك الحديدية",
-      "author": "Andrew Newberg; Mark Robert Waldman",
-      "tags": [
-        "Infrastructure",
-        "Regional & Geopolitics"
-      ],
-      "desc": "Proposal and feasibility overview for a trans-Sahel railway network connecting landlocked West African states to ports.",
-      "desc_ar": "اقتراح ونظرة عامة على جدوى شبكة سكك حديدية عابرة للساحل تربط دول غرب أفريقيا الحبيسة بالموانئ.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/sahel-rail-connecting-the-sahel-by-rail.epub"
     },
     {
       "title": "Agricultural Potential in the Sudans: Past Experience and Future Outlook",
