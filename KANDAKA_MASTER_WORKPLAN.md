@@ -3434,3 +3434,20 @@ Catalog commit: 68eb4a0bd793686888e142a436d334079998a4b5.
 - English and Arabic descriptions revised together. Five pre-existing unresolved flagged objects preserved byte-for-byte under JSON serialization. 645 existing records unchanged; 650 -> 649 records through one duplicate merge.
 
 Local evidence/manifest: deliverables/library-batch7-source-inspection.json and library-batch7-audit-changes.json. Production verification recorded separately in library-batch7-audit-live-receipt.json. Continue auditing remaining records; do not represent the full catalog as cleared. Keep acquisitions paused.
+
+
+# Kandaka Library audit — batch 8
+
+649 -> 648 records: one duplicate pair merged and four other existing records corrected. 643 records remain unchanged, including all five original unresolved flagged records. No acquisitions, uploads, articles or changes to original OneDrive/Calibre files.
+
+- Merge Sahel Rail: Connecting the Sahel by Rail into existing West and East Africa Linked by OIC Rail Project. Local two-page PDF reproduces the title and news text of the Arab News report of 24 November 2017, updated 25 November. Newberg/Waldman credit removed. It reports a proposal, not a feasibility study or evidence of completion. https://www.arabnews.com/world/west-and-east-africa-linked-by-oic-rail-project-1198586
+- 25th Dynasty: Jeremy Pope, UCLA Encyclopedia of Egyptology, 2019; version 1 December 2019, institutional publication date 27 December. Local byline and full institutional PDF agree. Replaces Jason Test. https://escholarship.org/content/qt69w5x557/qt69w5x557.pdf
+- The Kingdom and Civilization of Kush in Northeast Africa: William Y. Adams, Civilizations of the Ancient Near East II, 1995, 775–789. Local printed byline verified visually; correct northeast-African scope and remove Mark Twain credit. University bibliography corroborates chapter identity; link is not full text. https://piccionep.people.charleston.edu/kush270/hist270biblio.html
+- Master Architects of Ancient Nubia: Space-Saving Solutions in Middle Kingdom Fortresses: Carola Vogel, 2010, PAM Supplement Series 2.2/2, 421–430. Local printed byline and pagination verified visually, bibliography corroborates year; replaces James Watkins and generic pyramid/city scope. DOI identified in bibliographic citations, but resolver full-text access not confirmed: https://doi.org/10.31338/uw.9788323533429.pp.421-430
+- Meroe: A Civilization of the Sudan: P. L. Shinnie, 1967, replaces Donna Kornhaber. The four-page local file is a download-promotion sheet with unrelated snippets, not a book or reliable excerpt. Entry explicitly bibliographic only; no full reading or exact local book edition claimed. 1967 Thames & Hudson and Praeger editions distinguished in citation. https://openlibrary.org/books/OL5588049M/Meroe_a_civilization_of_the_Sudan.
+
+English and Arabic summaries, author credits and access limitations corrected together. Prior false titles retained as audit history, not independent works. Full before/after records in library-batch8-audit-changes.json; source inspection in library-batch8-source-inspection.json. First twelve pages/last page extracted where applicable; this is not a claim to have read all long documents.
+
+Tarikh variants inspected but not merged: edition/scan reconciliation remains pending. No speculative author edits to these records. The five original unresolved flags remain unchanged; B500's separately documented byline limitation also remains unresolved. Wider audit continues; acquisitions paused.
+
+Catalog correction commit: 3a5005c2a27d91c9cb8e1cb1986fb41a92fac538
