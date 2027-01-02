@@ -2483,16 +2483,27 @@
       "source_label_ar": "تنزيل PDF (9 صفحة)"
     },
     {
-      "title": "Ta'rikh al-Sudan",
-      "title_ar": "تاريخ السودان",
-      "author": "Abd al-Rahman al-Sa'di",
+      "title": "Ta'rikh al-Sudan — Selected English Translations",
+      "title_ar": "تاريخ السودان للسعدي — ترجمات إنجليزية مختارة",
+      "author": "Abd al-Rahman al-Sa'di; Muhammad Shareef (translator of linked selections)",
       "tags": [
         "History",
         "Arts & Culture"
       ],
-      "desc_ar": "مصدر تاريخي كلاسيكي يروي تاريخ بلاد السودان وممالكها وحضاراتها منذ العصور الوسطى، ويُعدّ من أهم المراجع في التاريخ الأفريقي المكتوب.",
+      "desc_ar": "تاريخ من القرن السابع عشر لمراكز غرب أفريقية، منها تمبكتو وجني ومالي وصنغاي. يشير «السودان» هنا إلى بلاد السودان التاريخية، وليس جمهورية السودان الحديثة أو تاريخ النيل. تعرض الصفحة المرتبطة ترجمات إنجليزية مختارة لمحمد شريف؛ ولا تثبت اكتمال ترجمة أخرى أُعلن عنها. يُحتفظ به بوصفه مرجعاً سياقياً موجوداً في الفهرس، مع بيان حدوده الجغرافية صراحة.",
       "source": "https://siiasi.org/digital-archive/shaykh-muhammad-shareef/tarikh-as-sudan/",
-      "desc": "A classic Arabic chronicle of Sudanese history from the 17th century, documenting the rise and fall of kingdoms, Islamic scholarship, and daily life along the Nile."
+      "desc": "A seventeenth-century chronicle of West African centres including Timbuktu, Djenné, Mali and Songhay. Here “Sudan” refers to the historical Bilad al-Sudan, not the modern Republic of Sudan or a history of the Nile. The linked archive presents selected English translations by Muhammad Shareef; completeness of a separately announced translation is not established by this page. Retained as an existing contextual reference, with its geographic limitation made explicit.",
+      "author_ar": "عبد الرحمن السعدي؛ محمد شريف (مترجم المختارات المرتبطة)",
+      "citation": "Abd al-Rahman al-Sa'di. Ta'rikh al-Sudan. Selected chapters translated by Muhammad Shareef, SIIASI digital archive; date of this web edition not established.",
+      "access_type": "external_article",
+      "access_label_en": "Read selected translated chapters",
+      "access_label_ar": "قراءة فصول مختارة مترجمة",
+      "previous_catalog_titles": [
+        "Ta'rikh al-Sudan"
+      ],
+      "previous_catalog_titles_ar": [
+        "تاريخ السودان"
+      ]
     },
     {
       "title": "Governance and Policy in Africa",
@@ -3328,14 +3339,26 @@
     {
       "title": "Architecture and Planning under Different Political Systems",
       "title_ar": "العمارة والتخطيط في ظل الأنظمة السياسية المختلفة",
-      "author": "IADPSR",
-      "year": "2015",
+      "author": "Dick Urban Vestbro (editor)",
+      "year": "2014",
       "tags": [
         "Urban Planning"
       ],
-      "desc_ar": "دراسة مقارنة تبحث في كيفية تأثير الأنظمة السياسية المختلفة على توجهات التخطيط العمراني والعمارة، مستعرضةً حالات من مناطق متعددة.",
+      "desc_ar": "كتاب جماعي من ARC•PEACE حرره ديك أوربان فيستبرو، ويتضمن فصل عثمان م. الخير عن أم درمان والخرطوم. كتب بيتر أ. ماكاتشيا فصل الإسكان في المدينة الأفريقية؛ ولا يظهر عبد الله أحمد عبد الله مؤلفاً له. يحتوي ملف الإسكان ذي الاسم المضلل الكتاب كاملاً. تحمل النسختان المحلية ذات 110 صفحات والإلكترونية ذات 120 صفحة بيانات نشر 2014 مع اختلاف الترقيم؛ وتذكر النسخة الإلكترونية أوسكار مارغينيت نادال محرراً لها بصورة مستقلة.",
       "source": "https://arcpeaceinternational.org/wp-content/uploads/2019/04/Architecture_and_planning_under_different_political_systems.pdf",
-      "desc": "Comparative study of how governance structures shape urban form, housing policy, and public space."
+      "desc": "An ARC•PEACE anthology edited by Dick Urban Vestbro, including Osman M. Elkheir’s chapter on Omdurman and Khartoum. Peter A. Makachia wrote the African-city housing chapter; Abdalla Ahmed Abdalla is not its printed author. The misnamed housing file contains this whole book. The 110-page local layout and 120-page website layout share the 2014 imprint but use different pagination; the linked website version credits Oscar Margenet Nadal separately.",
+      "author_ar": "ديك أوربان فيستبرو (محرر)",
+      "citation": "Vestbro, Dick Urban (ed.). 2014. Architecture and Planning under Different Political Systems. ARC•PEACE. Website version credits Oscar Margenet Nadal as website editor.",
+      "access_type": "external_article",
+      "access_label_en": "Read the publisher’s anthology",
+      "access_label_ar": "قراءة الكتاب الجماعي لدى الناشر",
+      "edition_note": "Same anthology, two layouts: local 110-page version, housing chapter pp.64–71 and Omdurman/Khartoum pp.72–79; 120-page website layout starts these chapters on pp.70 and79. No claim of byte identity or exhaustive textual equivalence.",
+      "previous_catalog_titles": [
+        "The Politics and Architecture of Housing in Postcolonial Sudan"
+      ],
+      "previous_catalog_titles_ar": [
+        "سياسات وعمارة الإسكان في السودان ما بعد الاستعمار"
+      ]
     },
     {
       "title": "The Railways of Africa: Visions 2025",
@@ -6632,18 +6655,6 @@
       "download": "https://www.collectionscanada.ca/obj/s4/f2/dsk3/ftp04/NQ35429.pdf"
     },
     {
-      "title": "The Politics and Architecture of Housing in Postcolonial Sudan",
-      "title_ar": "سياسات وعمارة الإسكان في السودان ما بعد الاستعمار",
-      "author": "Abdalla Ahmed Abdalla",
-      "tags": [
-        "Urban Planning",
-        "Governance & Politics"
-      ],
-      "desc": "Examination of housing policy, public building programmes, and the politics of urban shelter in postcolonial Sudan.",
-      "desc_ar": "فحص سياسة الإسكان وبرامج البناء العام وسياسات المأوى الحضري في السودان ما بعد الاستعمار.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/the-politics-and-architecture-of-housing-in-postcolonial-sud.epub"
-    },
-    {
       "title": "A Tropical Dependency: An Outline of the Ancient History of the Western Sudan",
       "title_ar": "تبعية استوائية: موجز تاريخ السودان الغربي القديم",
       "author": "Flora L. Shaw (Lady Lugard)",
@@ -6727,15 +6738,27 @@
       "download": "https://journals.lib.unb.ca/index.php/IFR/article/download/14324/15401"
     },
     {
-      "title": "Tarikh El Sudan: Classic Arabic Chronicle",
-      "title_ar": "تاريخ السودان: الرواية العربية الكلاسيكية",
-      "author": "Clarkson Potter",
+      "title": "Tarikh es-Soudan — Arabic Text, Houdas Edition (1898)",
+      "title_ar": "تاريخ السودان للسعدي — النص العربي، طبعة هوداس (1898)",
+      "author": "Abd al-Rahman al-Sa'di; O. Houdas (editor), with Edm. Benoist",
       "tags": [
         "History"
       ],
-      "desc": "Historic Arabic-language chronicle of Sudan's kingdoms, rulers, and peoples — a primary source for Sudanese medieval history.",
-      "desc_ar": "مخطوطة تاريخية باللغة العربية عن ممالك السودان وحكامه وشعوبه مصدر أولي لتاريخ السودان الوسيط.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/tarikh-el-sudan-classic-arabic-chronicle.epub"
+      "desc": "The Arabic text of al-Sa'di’s West African chronicle, edited by Octave Houdas with Edmond Benoist and published by Ernest Leroux in 1898. Local title pages verify these roles and replace the false Clarkson Potter credit. It concerns historical Bilad al-Sudan, not modern Sudan’s Nile history. Kept distinct from the selected English web translations. The link is a catalog record, not a full-text download; local scans differ in pagination and completeness has not been certified.",
+      "desc_ar": "النص العربي لتاريخ السعدي عن غرب أفريقيا، حققه أوكتاف هوداس بمشاركة إدمون بنوا ونشره إرنست لورو عام 1898. تثبت صفحات العنوان المحلية هذه الأدوار وتصحح النسبة الخاطئة إلى كلاركسون بوتر. يتناول بلاد السودان التاريخية، لا تاريخ النيل في السودان الحديث. يُحفظ منفصلاً عن الترجمات الإنجليزية المختارة. الرابط سجل فهرسة وليس تنزيلاً للنص الكامل؛ وتختلف ملفات المسح المحلية في عدد صفحاتها ولم تُثبت سلامتها الكاملة.",
+      "source": "https://ccfr.bnf.fr/portailccfr/ark:/16871/0019461487",
+      "author_ar": "عبد الرحمن السعدي؛ أوكتاف هوداس (محقق النص)، بمشاركة إدمون بنوا",
+      "year": "1898",
+      "citation": "Al-Sa'di, Abd al-Rahman. 1898. Tarikh es-Soudan, texte arabe édité par O. Houdas, avec la collaboration de Edm. Benoist. Paris: Ernest Leroux. Publications de l’École des langues orientales vivantes, IVe série, vol. XII.",
+      "access_type": "external_article",
+      "access_label_en": "View the edition’s bibliographic record",
+      "access_label_ar": "عرض السجل الببليوغرافي للطبعة",
+      "previous_catalog_titles": [
+        "Tarikh El Sudan: Classic Arabic Chronicle"
+      ],
+      "previous_catalog_titles_ar": [
+        "تاريخ السودان: الرواية العربية الكلاسيكية"
+      ]
     },
     {
       "title": "Sudan's Constitution of 1998",
@@ -10535,17 +10558,31 @@
       "download": "https://rcin.org.pl/Content/67584/PDF/WA308_87895_PIII348_Clothing-the-Elite_I.pdf"
     },
     {
-      "title": "Building Textile Archaeology in Ancient Sudan: The TexMeroe Project",
-      "title_ar": "بناء علم آثار المنسوجات في السودان القديم: مشروع تيكسميروي",
-      "author": "Zander Brumbaugh",
+      "title": "Building Textile Archaeology in Ancient Sudan: The Example of the TexMeroe Project",
+      "title_ar": "بناء علم آثار المنسوجات في السودان القديم: مثال مشروع تيكسميروي",
+      "author": "Elsa Yvanez",
       "tags": [
         "Ancient Sudan",
         "History",
         "Nubian History"
       ],
-      "desc": "A report on the TexMeroe Project's systematic documentation of 235 Meroitic textiles and 244 tools, identifying three distinctive techniques — openwork borders, pile weave, and dye production — that mark Meroitic textile craft as uniquely developed and economically significant within the ancient world.",
-      "desc_ar": "تقرير عن مشروع تيكسميروي لتوثيق  235 منسوجاً مروياً و244 أداة، يكشف ثلاثة تقنيات مميزة تؤكد أهمية صناعة المنسوجات المروية بوصفها نظاماً اقتصادياً حرفياً متطوراً.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/building-textile-archaeology-ancient-sudan-texmeroe.pdf"
+      "desc": "Elsa Yvanez reviews TexMeroe’s study of textiles, tools and production contexts, reporting 235 textiles and 244 tools. She discusses weaving, colour and elite dress while stressing selective case studies and gaps in the surviving evidence. This is a project overview, not a census of all Meroitic clothing. The linked ten-page publisher article prints issue year 2020; the university record cites 2021.",
+      "desc_ar": "تراجع إلسا إيفانيز دراسة مشروع تيكسميروي للمنسوجات والأدوات وسياقات الإنتاج، وتذكر فحص 235 قطعة نسيج و244 أداة. تناقش النسيج والألوان وملابس النخبة، مع تأكيد انتقائية دراسات الحالة ونقص الأدلة الباقية. وهو عرض للمشروع لا حصر لجميع الملابس المروية. يحمل مقال الناشر، المؤلف من عشر صفحات، عام العدد 2020؛ ويسجل المرجع الجامعي سنة 2021.",
+      "source": "https://www.sudarchrs.org.uk/wp-content/uploads/2021/10/SARS_SN24_Yvanez.pdf",
+      "author_ar": "إلسا إيفانيز",
+      "year": "2020",
+      "citation": "Yvanez, Elsa. Building textile archaeology in ancient Sudan. The example of the TexMeroe project. Sudan & Nubia 24 (printed issue year 2020), pp. 282–291. University of Copenhagen record cites 2021.",
+      "edition_note": "The article prints Sudan & Nubia 24 2020; the author’s University of Copenhagen record lists 2021. Issue year and repository citation year are retained separately; the October 2021 PDF URL is not independently treated as publication date.",
+      "edition_note_ar": "يحمل المقال عبارة Sudan & Nubia 24 2020، بينما يسجل ملف المؤلفة في جامعة كوبنهاغن سنة 2021. يُحفظ عام العدد وعام الاستشهاد في المستودع منفصلين؛ ولا يُعد تاريخ مسار الرابط دليلاً مستقلاً على النشر.",
+      "access_type": "external_article",
+      "access_label_en": "Read the publisher’s article",
+      "access_label_ar": "قراءة المقال لدى الناشر",
+      "previous_catalog_titles": [
+        "Building Textile Archaeology in Ancient Sudan: The TexMeroe Project"
+      ],
+      "previous_catalog_titles_ar": [
+        "بناء علم آثار المنسوجات في السودان القديم: مشروع تيكسميروي"
+      ]
     },
     {
       "title": "Gold Mining Concessions in Sudan's Written Laws and Practices in the Nuba Mountains",
