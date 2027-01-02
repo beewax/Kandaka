@@ -3536,3 +3536,27 @@ Both languages corrected together. Evidence: library-batch11-source-inspection.j
 The five original unresolved entries remain exactly unchanged. Acquisitions paused; no catalog-wide completion claimed.
 
 Catalog correction commit: 6d5a0021bae6eebe7fd41865da87c906223efce8
+
+
+# Kandaka Library audit — batch 12
+
+645 -> 644 records: one duplicate pair merged, three other repairs. 640 original records unchanged, including all five pre-existing unresolved flagged objects. No new sources, PDF/image archives, article work or original-file changes.
+
+Verified merge: Sudan National GMO Policy is the same15slide Sudan country presentation already cataloged under FAO Technical Consultation on GMOs in Internationally Traded Food Crops. Local normalized full-text hash for both:
+0e7bd5a834c36edda54382d4da10c33ac9ce755c706d37e307dfcb8d73b2fefe.
+Printed byline UlaAbdelazizMakkawi,FederalMinistryofAgriculture matchesFAOoriginal. Policy title is an internal slide heading, not an independent policy publication or complete statute. Historical presentation not a current-law claim.2014consultation context retained; no exactpresentationdate invented.
+https://www.fao.org/fileadmin/user_upload/agns/topics/LLP/Presentations/13_Sudan_Final.pdf
+
+Other verified repairs:
+- Reconstructing the Meroitic Elite -> LászlóTörök, Kinship and Decorum:(Re-)constructing the Meroitic Élite, MittSAG13(2002),60–84; notAllanMacGregor. Local and publisherPDF agree onbyline,issue,pages.2001HintzeLecture distinct from2002publication;2018URLupload not publicationyear.28pagePDF includes25articlepages plusjournalmatter; notwholeissue.
+https://www.sag-online.de/wp-content/uploads/2018/06/Toeroek2002_KinshipAndDecorum-MeroiticElite_60-84_MittSAG13_small.pdf
+- Imperial Extraction at Gebel elSilsila -> MariaNilsson, Quarrying for Tiberius, conferenceabstract, ARCE68thAnnualMeeting,KansasCity21–23April2017,70–71; notCatherineSaxelby. Local104pagefile is wholeabstractbooklet,not104pagepaper. Primarycover andprintedabstractbylineverified; Lundinstitutionalrecord corroboratespresenter/title. Localabstractpages70–71 inspected separately fromfrontmatter. ExistingNubianlabour/resourceclaim unsupported byabstract andremoved. Egyptiansite scope explicit.
+https://arce.org/wp-content/uploads/files-imported/documents/2017.pdf
+https://portal.research.lu.se/sv/activities/imperial-extraction-at-gebel-el-silsila-quarrying-for-tiberius/
+- Amenirdas -> JoslynArtMuseuminstitutional teachingresource,notDK. Fourpage localposter copyright2011; noindividualtextauthorcredited. Ancientsculptorunknown is not a moderntextauthorcredit. Museum'sofficiallearningresourcespagelistsAmenirdasTeachingPoster; linkedPDFretrievalfailed,so exactcurrentdownloadidentity notclaimed.2011isprintedcopyright context,notnewexcavationdate.
+https://joslyn.org/learn/school-teachers-programs/learning-resources/
+
+English and Arabic authorroles,scope,source/accesslimits correctedtogether. Local evidence in library-batch12-source-inspection.json and renderedbyline/creditpages. Before/after andoriginalfiveflags in library-batch12-audit-changes.json. Selectedfront/backmatter andNilssonabstract inspected; no fullreadingclaimed forlongabstractbooklet. Shortdocumenthashes comparetext,notrights orscholarlyvalidity.
+Romans and Nubia has no identifiedcorrespondingoriginal in the searchedfolder; noauthor guessed. Prioruncertainties remain. Fiveoriginalflags preserved exactly; acquisitions paused andcatalog-wideclearance notclaimed.
+
+Catalog correction commit: 389716f9c576ecb3b0667fcec2efe508bf00c98a
