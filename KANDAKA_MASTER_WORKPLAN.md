@@ -3512,3 +3512,27 @@ English and Arabic credits, summaries, dates and access limits corrected togethe
 Ancient Nubia and Kush is a13page classroom slideshow with no verified visible author; no CarmineGallo correction guessed yet. Additional uncertain Taha/B500/Statues sources remain as previously documented. Preserve five original identity flags and pause acquisitions. This batch does not clear the entire catalog.
 
 Catalog correction commit: 61e6646a5830f7e4941ba058cd260b9c992e7d10
+
+
+# Kandaka Library audit — batch 11
+
+646 -> 645 records. One duplicate pair merged, three other records repaired; 641 original records unchanged, including exactly the five pre-existing unresolved flagged objects. No acquisitions, new PDF/image archives, article changes or original OneDrive/Calibre edits.
+
+Queens merge: Nubian Queens (false alsemo credit) is the identical nine-page text of Carolyn Fluehr-Lobban's Nubian Queens in the Nile Valley and Afro-Asiatic Cultural History, already cataloged. Two local full-text normalized hashes match:
+7eeef66c35ed32b5862437a81e5d2f37d7fb694ddcbf062e142fad063dce92b5.
+Title/byline and conferenceheading verified. Important date limitation: heading says Ninth International Conference,Boston,20–26August1998; bibliography and text cite2002. Removed unqualified publicationyear1998 and retained event_date1998 separately. Revision date and later proceedings identity unverified. Source is explicitly a third-party copy, not an institutional original or a redistribution licence:
+https://africanhistory.yolasite.com/resources/Nubian%20Queens.pdf
+Local evidence: library-batch11-queens-evidence.json.
+
+Nile Bride repair: Ghada Abdel Hafeez, not ManfredB.Steger/RaviK.Roy. Local repository wrapper and printed byline verify2018,Dotawo5,167–191,Article1. Fairfield source corroborates. Summary now identifies feminist interpretation of two Nubian writers and distinguishes literary myth from proof of historical sacrifice; no new PDF archived.
+https://digitalcommons.fairfield.edu/djns/vol5/iss1/1/
+
+Cultivating repair: Sara Toth Stub, Archaeology71(3),May/June2018,26–31; not FredaMcManus/GillianButler. Local72page file is the full magazine issue; contents and feature byline verified visually. Actual subject Shivta/Negev in Israel, not ancient Sudan. Existing card retitled and geographic limitation made explicit as a comparative reference. No new non-Sudan source acquired. Publisher issue listing verifies topic, not full feature access.
+https://archaeology.org/issues/may-june-2018/
+
+Mammisi repair: local9page B561–B560 excerpt explicitly concerns Napata/JebelBarkal, notNaga. Remove unsupported BeatriceShorts credit; do not substitute TimothyKendall as verified author merely because PDF metadata names him. No visible byline/publicationdate verified; PDFcreation2016 is not publicationdate. Existing hosted EPUB identity remains unverified. This is an additional explicit byline limitation, not a resolved authorship claim, and is distinct from the five original identity flags.
+
+Both languages corrected together. Evidence: library-batch11-source-inspection.json, rendered local title/byline pages, library-batch11-queens-evidence.json, complete before/after and preserved flags in library-batch11-audit-changes.json. Selected pages inspected; hashing short documents is not full scholarly validation. Magazine article body extraction has font-encoding defects, so byline/scope/extent were checked visually and against publisher contents rather than claims of exhaustive reading.
+The five original unresolved entries remain exactly unchanged. Acquisitions paused; no catalog-wide completion claimed.
+
+Catalog correction commit: 6d5a0021bae6eebe7fd41865da87c906223efce8
