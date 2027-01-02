@@ -5265,16 +5265,27 @@
       "access_label_ar": "عرض تقديمي على موقع الأونكتاد"
     },
     {
-      "title": "Hydrology of the Nile",
-      "title_ar": "هيدرولوجيا النيل",
-      "author": "Zbigniew W. Kundzewicz",
+      "title": "The Hydrology of the Nile Basin — Chapter (2009)",
+      "title_ar": "هيدرولوجيا حوض النيل — فصل (2009)",
+      "author": "John V. Sutcliffe",
       "year": "2009",
       "tags": [
         "Water & Nile"
       ],
-      "desc_ar": "دراسة هيدرولوجية أكاديمية تُحلل ديناميكيات تدفق مياه النيل ودورته المائية واتجاهات تغيراتها على المدى الطويل، مُقدّمةً أُطرًا لفهم توافر المياه في ظل تغير المناخ.",
+      "desc_ar": "فصل لجون ف. ساتكليف صدر عام 2009 يستعرض روافد النيل وتصريف البحيرات وهيدرولوجيا الأراضي الرطبة. يحدد رابط سبرينغر الموجود هذا الفصل في الصفحات 335–364؛ وليس زبيغنيف كوندزيفيتش مؤلفه. أما كتاب «هيدرولوجيا النيل» المحلي لعام 1999 فهو عمل منفصل لساتكليف وإيفون باركس، ويذكر كوندزيفيتش محرراً للسلسلة. يتبع هذا المدخل الفصل المرتبط لعام 2009. شمل التحقق بيانات الناشر وملخصه، لا النص الكامل؛ وقد يلزم وصول مؤسسي.",
       "source": "https://link.springer.com/chapter/10.1007/978-1-4020-9726-3_17",
-      "desc": "Scientific study of river flow, basin hydrology, and water balance calculations."
+      "desc": "John V. Sutcliffe’s 2009 chapter surveys Nile tributaries, lake outflows and wetland hydrology. The existing Springer link identifies this chapter on pages 335–364; Zbigniew W. Kundzewicz is not its author. The local 1999 book The Hydrology of the Nile is a separate work by J. V. Sutcliffe and Y. P. Parks, with Kundzewicz named as a series editor. This entry follows the linked 2009 chapter. Verification covered publisher metadata and summary, not its complete text; institutional access may be required.",
+      "author_ar": "جون ف. ساتكليف",
+      "citation": "Sutcliffe,J.V.2009. The Hydrology of the Nile Basin. In H.J.Dumont(ed.),The Nile. Monographiae Biologicae89,335–364. Springer,Dordrecht. DOI:10.1007/978-1-4020-9726-3_17.",
+      "access_type": "external_article",
+      "access_label_en": "View chapter metadata and summary (access conditional)",
+      "access_label_ar": "عرض بيانات الفصل وملخصه (الإتاحة مشروطة)",
+      "previous_catalog_titles": [
+        "Hydrology of the Nile"
+      ],
+      "previous_catalog_titles_ar": [
+        "هيدرولوجيا النيل"
+      ]
     },
     {
       "title": "A Brief Overview of the Continuity along the Nile Valley",
@@ -7803,15 +7814,28 @@
       "year": "1947"
     },
     {
-      "title": "The Sudan of the Three Niles: The Funj Chronicle",
-      "title_ar": "سودان الأنهار الثلاثة: وقائع الفونج",
-      "author": "Abdalla Ahmed Abdalla",
+      "title": "Review of The Sudan of the Three Niles: The Funj Chronicle",
+      "title_ar": "مراجعة كتاب «سودان الأنهار الثلاثة: وقائع الفونج»",
+      "author": "Heather J. Sharkey (reviewer)",
       "tags": [
         "History"
       ],
-      "desc": "Translation and analysis of the Funj Chronicle the primary historical source on the Funj Sultanate and Sudanese medieval kingdoms.",
-      "desc_ar": "ترجمة وتحليل وقائع الفونج المصدر التاريخي الأساسي عن سلطنة الفونج والممالك السودانية في العصور الوسطى.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/the-sudan-of-the-three-niles-the-funj-chronicle.epub"
+      "desc": "Heather J. Sharkey reviews P. M. Holt’s annotated English translation of the Funj Chronicle, discussing its manuscript history, editorial choices and value for studying the Funj and subsequent Turco-Egyptian period. The local four-page repository file is this 2000 review, not Holt’s complete 1999 book or the chronicle itself. Sharkey is the reviewer; Holt is the translator-editor of the reviewed book. Local metadata gives journal pages 288–290. Direct online retrieval was unavailable during this audit.",
+      "desc_ar": "تراجع هيذر ج. شاركي ترجمة بيتر م. هولت الإنجليزية المشروحة لوقائع الفونج، وتناقش تاريخ مخطوطاتها والاختيارات التحريرية وقيمتها لدراسة عهد الفونج والعهد التركي المصري اللاحق. الملف المحلي ذو الصفحات الأربع هو مراجعة عام 2000، وليس كتاب هولت الكامل الصادر عام 1999 أو الوقائع نفسها. شاركي كاتبة المراجعة، وهولت مترجم الكتاب ومحققه. تحدد بيانات النسخة المحلية الصفحات 288–290؛ وتعذر جلب النص مباشرة عبر الإنترنت أثناء التدقيق.",
+      "source": "https://doi.org/10.1017/S0020743800002361",
+      "author_ar": "هيذر ج. شاركي (كاتبة المراجعة)",
+      "year": "2000",
+      "publication_date": "2000-05",
+      "citation": "Sharkey,Heather J.2000. Review of P.M.Holt,The Sudan of the Three Niles:The Funj Chronicle,910–1288/1504–1871. International Journal of Middle East Studies32(2),288–290. DOI:10.1017/S0020743800002361.",
+      "access_type": "external_article",
+      "access_label_en": "View publisher review record (access conditional)",
+      "access_label_ar": "عرض سجل المراجعة لدى الناشر (الإتاحة مشروطة)",
+      "previous_catalog_titles": [
+        "The Sudan of the Three Niles: The Funj Chronicle"
+      ],
+      "previous_catalog_titles_ar": [
+        "سودان الأنهار الثلاثة: وقائع الفونج"
+      ]
     },
     {
       "title": "Fire and Sword in the Sudan",
@@ -8607,16 +8631,25 @@
       "year": "2018"
     },
     {
-      "title": "Sudan: Ancient Civilization at the National Museum of Munich",
-      "title_ar": "السودان: الحضارة القديمة في المتحف الوطني بميونيخ",
-      "author": "Donna Kornhaber",
+      "title": "Sudan Ancient Civilization at the National Museum of Munich — Event Report",
+      "title_ar": "تقرير عن عرض آثار السودان في المتحف المصري بميونيخ",
+      "author": "Individual author unverified; PDF metadata: Khalid Muas",
       "tags": [
         "Archaeology & Heritage",
         "Arts & Culture"
       ],
-      "desc": "Exhibition catalogue of Sudanese antiquities held at Munich's State Museum of Ethnology.",
-      "desc_ar": "كتالوج معرض القطع الأثرية السودانية في متحف ميونيخ الحكومي للأعراق.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/sudan-ancient-civilization-at-the-national-museum-of-munich.epub"
+      "desc": "A four-page illustrated report about a Munich display of Sudanese antiquities and speeches by Khalid Musa and Dietrich Wildung. It concerns Egyptian art museums and Sudan–Germany archaeological cooperation, not an exhibition catalogue from an ethnology museum. The former Donna Kornhaber credit is unsupported. No visible author byline or publication date was verified; PDF metadata alone does not prove authorship. The existing hosted EPUB has not been independently matched to the local report, so its identity and access remain uncertain.",
+      "desc_ar": "تقرير مصور من أربع صفحات عن عرض آثار سودانية في ميونيخ وكلمتين لخالد موسى وديتريش فيلدونغ. يتعلق بمتاحف الفن المصري والتعاون الأثري السوداني الألماني، وليس كتالوج معرض في متحف للأعراق. لا يوجد سند للنسبة السابقة إلى دونا كورنهابر. لم يُوثق اسم مؤلف ظاهر أو تاريخ نشر؛ ولا تثبت بيانات PDF التأليف بمفردها. لم يُطابق ملف EPUB المستضاف الموجود بصورة مستقلة مع التقرير المحلي؛ لذا تظل هويته وإتاحته غير مؤكّدتين.",
+      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/sudan-ancient-civilization-at-the-national-museum-of-munich.epub",
+      "author_ar": "المؤلف الفردي غير موثق؛ بيانات PDF: Khalid Muas",
+      "metadata_status": "identified_event_report_author_unverified",
+      "citation": "Sudan Ancient Civilization at the National Museum of Munich. Undated four-page local event report. No visible author byline verified; PDF metadata names Khalid Muas. File creation date is not a verified publication date.",
+      "previous_catalog_titles": [
+        "Sudan: Ancient Civilization at the National Museum of Munich"
+      ],
+      "previous_catalog_titles_ar": [
+        "السودان: الحضارة القديمة في المتحف الوطني بميونيخ"
+      ]
     },
     {
       "title": "Sudanese and Nubian Archaeology: Scholarship Past and Present",
@@ -10114,16 +10147,28 @@
       "title_full": "Constitution of the Republic of Sudan"
     },
     {
-      "title": "Crops and Wildlife in Sudan",
-      "title_ar": "المحاصيل والحياة البرية في السودان",
-      "author": "Alan Pearce",
+      "title": "Sudan National Biodiversity Strategy and Action Plan — Part II (pp.13–35)",
+      "title_ar": "الاستراتيجية وخطة العمل الوطنية للتنوع الحيوي في السودان — الجزء الثاني (ص 13–35)",
+      "author": "Government of Sudan / Higher Council for Environment and Natural Resources (institutional source)",
       "tags": [
         "Agriculture",
         "Environment & Climate"
       ],
-      "desc": "Survey of Sudan's agricultural crops and wildlife species, examining the intersection of farming and natural ecosystems.",
-      "desc_ar": "مسح للمحاصيل الزراعية والأنواع البرية في السودان يفحص تقاطع الزراعة والنظم البيئية الطبيعية.",
-      "source": "https://pub-a5e3b47fe87749f491660d68e2029284.r2.dev/crops-and-wildlife-in-sudan.epub"
+      "desc": "The CBD-hosted Part II of Sudan’s first biodiversity strategy matches the local 23-page crop and wildlife file. It is a government report extract, not a separately authored work by Alan Pearce. The file begins at printed page 13 and ends mid-discussion on page 35; it is not the complete plan. Its species and agricultural descriptions concern historical Sudan before the 2011 separation. Keep it distinct from the later revised strategy already cataloged, and do not treat it as current biodiversity monitoring.",
+      "desc_ar": "يتطابق الجزء الثاني المنشور لدى اتفاقية التنوع البيولوجي من استراتيجية السودان الأولى مع الملف المحلي للمحاصيل والحياة البرية ذي الصفحات الـ23. وهو مقتطف من تقرير حكومي، لا عملاً مستقلاً لآلان بيرس. يبدأ بالصفحة المطبوعة 13 وينتهي أثناء المناقشة في الصفحة 35، وليس الخطة كاملة. تتعلق أوصاف الأنواع والزراعة بالسودان التاريخي قبل انفصال 2011. يُحفظ منفصلاً عن الاستراتيجية المنقحة اللاحقة الموجودة في الفهرس، ولا يُعد رصداً راهناً للتنوع الحيوي.",
+      "source": "https://www.cbd.int/doc/world/sd/sd-nbsap-01-p2-en.pdf",
+      "author_ar": "حكومة السودان / المجلس الأعلى للبيئة والموارد الطبيعية (المصدر المؤسسي)",
+      "year": "2000",
+      "citation": "Government of Sudan / HCENR.2000. National Biodiversity Strategy and Action Plan. Part II,English version,printed pp.13–35. Historical first-plan extract hosted by the Convention on Biological Diversity; no individual chapter byline verified.",
+      "access_type": "external_article",
+      "access_label_en": "Read the CBD-hosted Part II extract",
+      "access_label_ar": "قراءة مقتطف الجزء الثاني لدى اتفاقية التنوع البيولوجي",
+      "previous_catalog_titles": [
+        "Crops and Wildlife in Sudan"
+      ],
+      "previous_catalog_titles_ar": [
+        "المحاصيل والحياة البرية في السودان"
+      ]
     },
     {
       "title": "Mahmoud Mohammed Taha: Islamic Reformer",
