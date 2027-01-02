@@ -3562,3 +3562,11 @@ Romans and Nubia has no identified corresponding original in the searchedfolder;
 Production verification passed: deploy 6b384d02f53f3c3e589be0d1 ready. Public English and Arabic each show 644 cards. All nine expected changed/flagged cards passed title, author, summary and applicable source-link checks; removed duplicate absent. Repository matches catalog commit 389716f9c576ecb3b0667fcec2efe508bf00c98a, with five original flags exactly preserved and 640 original records unchanged. Receipt: library-batch12-audit-live-receipt.json.
 
 Catalog correction commit: 389716f9c576ecb3b0667fcec2efe508bf00c98a
+
+## 2 January 2027 — Suakin editorial queue approval
+
+The owner approved the Suakin article for the Kandaka editorial queue, after Atbara and before Bayuda, with at least 24 hours between these releases. The owner directed a Codex source check and a separate Muse check, correction of any findings, and presentation of a cover for specific owner approval. Publish the approved article and cover together in both languages in the confirmed slot, then verify both editions on production. Use the January 2 entry in `SHARED-WORK.md` to identify the approved manuscript and confirm the queue, and calculate spacing from the actual Atbara production release.
+
+**Status:** Owner approved the article for this queue, subject to the stated checks and cover approval. The January 2 coordination entry and exact manuscript were not available in this workspace at intake. Review, cover approval and the release time remain pending. Two existing Suakin features, `suakin-craftsmen` and `from-suakin-to-the-archive`, are already live and do not establish the identity of this queue entry.
+
+**العربية:** اعتمد صاحب الموقع إدراج مقال سواكن بعد عطبرة وقبل صحراء بيوضة، بفاصل لا يقل عن ٢٤ ساعة بين الإصدارات. يُراجع النص ومصادره بصورة مستقلة، وتُصحّح الملاحظات، ثم يُعرض الغلاف للاعتماد قبل نشر النسختين. يُحدّد النص المعتمد بالرجوع إلى قيد ٢ يناير في سجل العمل المشترك.
