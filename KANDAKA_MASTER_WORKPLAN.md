@@ -3482,3 +3482,33 @@ English and Arabic corrected together. Audit evidence: library-batch9-source-ins
 The five original unresolved entries remain exactly unchanged; B500's separately documented byline uncertainty remains. Other Taha/Statues cards lack identified originals and were not guessed from subject similarity. Acquisitions remain paused; catalog-wide clearance is not claimed.
 
 Catalog correction commit: 794c9335d3d7727efe6419f43b5cc26bf2be6675
+
+
+# Kandaka Library audit — batch 10
+
+647 -> 646 entries. One duplicate pair merged; six other records repaired. 639 original records unchanged, including all five pre-existing unresolved flagged objects. No new acquisitions, files archived, article edits or original OneDrive/Calibre changes.
+
+Verified duplicate: merge Kerma et Méroé: Cinq siècles de civilisation soudanaise (false Mark Twain credit) into existing Kerma et Méroé: Five Lectures on Sudanese Archaeology. Local 55-page PDF and mission-hosted original agree on actual French title Cinq conférences d’archéologie soudanaise, five authors, contents and January2006 colophon/legal deposit2005. False five-centuries title retained as prior catalog history, not a valid alternate publication title. Existing canonical credits and rights retained.
+https://kerma.ch/documents/Publications_PDF/Cinq_conferences.pdf
+
+Other repairs:
+- Gold investment slide deck: printed Dr.M.AbuFatima, GRAS/Ministry of Minerals, not ElinaChow. Local28slide copies have matching normalized text; they do not create two catalog records. The existing2017 context is retained, exact presentation date unverified. Historical promotional statistics and legal statements are not current investment advice. Embassy source indexed but direct web retrieval failed.
+https://www.sudanembassybj.com/PDF/Sudan%20Mineral%20Potential%20%20%20%20-Mar15_2017.pdf
+- Formation of the Sudanese Mahdist State: actually HeatherJ.Sharkey's2012 book review of KimSearcy, Review of Middle East Studies46(1),143–145; not a whole book by MarshaCollier or Searcy. Local5page repository PDF includes2wrapper pages and parts of neighbouring reviews; Sharkey's printed signature confirmed at beginning of145. Publisher2016online date preserved separately from2012issue. Summary now reflects the review's qualifications rather than endorsing every claim of the reviewed book. No separate Searcy book acquired.
+https://doi.org/10.1017/S2151348100003311
+- The Nubian Exodus: HassanDafalla,1975,C.Hurst with Scandinavian Institute of African Studies. Printed title/copyright and contents verified; JamesW.Sire removed. Insider administrative perspective stated; catalog link not promised fulltext.
+https://www.africabib.org/rec.php?RID=750196777
+- Mahdist bibliography: AhmedIbrahimAbuShouk,1999,SudanicAfrica10,133–168; not Mark/MaryWillenbrink. AfricaBib and journalissue contents corroborate. Fullarticle not retrieved; summary limited to bibliographic abstract and metadata. OriginalJSTORstable25653329 retained as original_source.
+https://www.africabib.org/rec.php?RID=21237219X
+
+Near-title pair deliberately retained:
+- The Anglo-Egyptian Sudan -> Gleichen-edited1905 compendium,Vol.I only. Local EPUB OPF identifies Gutenberg74584 and correctbooktitle/editor; Gutenberg title/imprint confirms1905. Ebookrelease15October2024 is not originalpublicationdate. Colonial officer-authoredcompilation, not BeatriceShorts.
+https://www.gutenberg.org/ebooks/74584
+- Anglo-Egyptian Sudan -> ForeignOfficeHistoricalSection handbook98,1920,HMSO; G.W.Prothero generaleditor. Local183page title/editorialnote andLibraryCongressscan identify differentwork. Neither book can be a retrospective history through1956. No merge inferred from similar titles. Previously hostedEPUB byteidentity not established; source links replaced with identified institutional originals.
+https://www.loc.gov/resource/gdc.a22000955/?st=gallery
+
+English and Arabic credits, summaries, dates and access limits corrected together. No unverified expansion of initials or personal names. Local PDF evidence in library-batch10-source-inspection.json, EPUB metadata in library-batch10-epub-evidence.json, before/after and five preserved flags in library-batch10-audit-changes.json. Long documents inspected through stated selected front/back matter, not full reading. Short-document text hashing is not full scholarly verification.
+
+Ancient Nubia and Kush is a13page classroom slideshow with no verified visible author; no CarmineGallo correction guessed yet. Additional uncertain Taha/B500/Statues sources remain as previously documented. Preserve five original identity flags and pause acquisitions. This batch does not clear the entire catalog.
+
+Catalog correction commit: 61e6646a5830f7e4941ba058cd260b9c992e7d10
