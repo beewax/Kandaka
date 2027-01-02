@@ -3570,3 +3570,31 @@ The owner approved the Suakin article for the Kandaka editorial queue, after Atb
 **Status:** Owner approved the article for this queue, subject to the stated checks and cover approval. The January 2 coordination entry and exact manuscript were not available in this workspace at intake. Review, cover approval and the release time remain pending. Two existing Suakin features, `suakin-craftsmen` and `from-suakin-to-the-archive`, are already live and do not establish the identity of this queue entry.
 
 **العربية:** اعتمد صاحب الموقع إدراج مقال سواكن بعد عطبرة وقبل صحراء بيوضة، بفاصل لا يقل عن ٢٤ ساعة بين الإصدارات. يُراجع النص ومصادره بصورة مستقلة، وتُصحّح الملاحظات، ثم يُعرض الغلاف للاعتماد قبل نشر النسختين. يُحدّد النص المعتمد بالرجوع إلى قيد ٢ يناير في سجل العمل المشترك.
+
+
+# Kandaka Library audit — batch 13
+
+644 records before and after this batch. Four existing records repaired; no duplicate merge verified. 640 original records unchanged, including all five pre-existing unresolved flagged objects. No new sources, Library PDF/image archives, article changes or edits to original OneDrive/Calibre files.
+
+1. The Sudan of the Three Niles was identified as Heather J. Sharkey's May 2000 book review, not a translation by Abdalla Ahmed Abdalla. The local four-page Penn repository file prints her byline and citation: International Journal of Middle East Studies 32(2), 288–290, DOI 10.1017/S0020743800002361. P. M. Holt is translator-editor of the reviewed 1999 book, not the author of this review. The chronicle itself is a different work again. Publisher issue contents and repository search indexing corroborate; direct DOI/Penn retrieval failed in this audit, so free full-text availability is not promised.
+https://doi.org/10.1017/S0020743800002361
+https://repository.upenn.edu/bitstreams/4c5f7bb3-a6f5-4060-a922-232d7acc421f/download
+
+2. Crops and Wildlife in Sudan matches CBD's first-plan Part II, not a separately authored work by Alan Pearce. The institutional source is Government of Sudan / HCENR; no individual chapter byline verified. Local and CBD files have 23 pages, printed 13–35, with matching opening and closing text; the file begins and ends within discussions. Parent Part I title page gives May 2000 and institutional credits. PDF creation in 2005 is not the plan's publication year. Historical Sudan includes territories later in South Sudan; this is explicitly explained. Keep separate from the later revised NBSAP already cataloged at sd-nbsap-v2-en.pdf. No merge and no claim to have the complete first plan in this file.
+https://www.cbd.int/doc/world/sd/sd-nbsap-01-p2-en.pdf
+https://www.cbd.int/doc/world/sd/sd-nbsap-01-p1-en.pdf
+
+3. Hydrology of the Nile: existing Springer link is the 2009 chapter The Hydrology of the Nile Basin, by John V. Sutcliffe, in Henri J. Dumont (ed.), The Nile, Monographiae Biologicae 89, 335–364; DOI 10.1007/978-1-4020-9726-3_17. Corrected this linked record, not reidentified it as the different local 1999 book. The 192-page local book The Hydrology of the Nile is by J. V. Sutcliffe and Y. P. Parks, IAHS Special Publication 5, February 1999; Kundzewicz appears as a series editor, not author. Both local title/imprint and publisher chapter metadata verified. Chapter full text not reviewed; summary limited to publisher metadata/summary and access remains conditional. No new record for the 1999 book and no merge.
+https://link.springer.com/chapter/10.1007/978-1-4020-9726-3_17
+Local comparison: library-batch13-hydrology-evidence.json.
+
+4. Munich report: local file is a four-page event report about Sudanese antiquities, Egyptian art museums and Sudan–Germany archaeological cooperation, not an ethnology-museum exhibition catalogue. No visible author byline or publication date verified. Removed unsupported Donna Kornhaber credit and qualified authorship: PDF metadata names Khalid Muas, while Khalid Musa is named in the narrative as a speaker; neither alone establishes the report's writer. PDF creation in 2012 is not a verified publication date. Existing hosted EPUB identity remains unverified. This added explicit authorship limitation is separate from the five original identity flags.
+
+Checks without mutation:
+- David N. Edwards's printed byline on The Archaeology of Sudan and Nubia is genuine: Annual Review of Anthropology 36 (2007), 211–228, first online 6 June 2007. Left attribution unchanged.
+- Nubia: Lost Kingdoms of the Nile is a 36-page slide deck with kbrannon in PDF metadata; no verified visible author identified. Do not infer personal authorship from a username or substitute an unrelated book.
+- No title/author similarity alone was used to merge records.
+
+Both languages corrected together. Evidence: library-batch13-source-inspection.json, library-batch13-hydrology-evidence.json and rendered title/byline pages; full before/after and five preserved flags in library-batch13-audit-changes.json. Long documents inspected through stated selected pages, not full reading. Five original flags remain exactly unchanged; prior uncertainties remain unresolved. Acquisitions paused and wider audit remains open.
+
+Catalog correction commit: 56e04974deff3af3670f566f359a59cfa53a0ae4
