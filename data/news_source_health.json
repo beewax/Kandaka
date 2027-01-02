@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:36:49.669849+00:00",
+  "updated": "2027-01-02T18:04:17.535499+00:00",
   "sources": [
     {
       "id": "dabanga-en",
@@ -34,7 +34,7 @@
       "language": "en",
       "status": "ok",
       "items": 25,
-      "accepted": 1
+      "accepted": 0
     },
     {
       "id": "guardian-world",
@@ -60,9 +60,9 @@
     {
       "id": "un-news-en",
       "language": "en",
-      "status": "invalid_feed",
-      "items": 0,
-      "accepted": 0
+      "status": "ok",
+      "items": 30,
+      "accepted": 6
     },
     {
       "id": "dabanga-ar",
@@ -75,14 +75,14 @@
       "id": "bbc-ar",
       "language": "ar",
       "status": "ok",
-      "items": 23,
+      "items": 24,
       "accepted": 2
     },
     {
       "id": "france24-ar",
       "language": "ar",
-      "status": "ok",
-      "items": 24,
+      "status": "fetch_failed",
+      "items": 0,
       "accepted": 0
     },
     {
@@ -90,7 +90,7 @@
       "language": "ar",
       "status": "ok",
       "items": 140,
-      "accepted": 5
+      "accepted": 6
     },
     {
       "id": "un-news-ar",
@@ -123,9 +123,9 @@
     {
       "id": "sudanile-ar",
       "language": "ar",
-      "status": "ok",
-      "items": 40,
-      "accepted": 20
+      "status": "fetch_failed",
+      "items": 0,
+      "accepted": 0
     },
     {
       "id": "beam-ar",
