@@ -3598,3 +3598,6 @@ Checks without mutation:
 Both languages corrected together. Evidence: library-batch13-source-inspection.json, library-batch13-hydrology-evidence.json and rendered title/byline pages; full before/after and five preserved flags in library-batch13-audit-changes.json. Long documents inspected through stated selected pages, not full reading. Five original flags remain exactly unchanged; prior uncertainties remain unresolved. Acquisitions paused and wider audit remains open.
 
 Catalog correction commit: 56e04974deff3af3670f566f359a59cfa53a0ae4
+
+
+Batch 13 production verification: Production verification passed: deploy 6b393f0323a88dceb45ed6dd ready. Public English and Arabic each show 644 cards. All nine expected changed/flagged cards passed title, author, summary and applicable source-link checks. No duplicate merged in this batch. Repository matches catalog commit 56e04974deff3af3670f566f359a59cfa53a0ae4; five original flagged objects exactly preserved and 640 original records unchanged. Receipt: library-batch13-audit-live-receipt.json.
