@@ -3451,3 +3451,28 @@ English and Arabic summaries, author credits and access limitations corrected to
 Tarikh variants inspected but not merged: edition/scan reconciliation remains pending. No speculative author edits to these records. The five original unresolved flags remain unchanged; B500's separately documented byline limitation also remains unresolved. Wider audit continues; acquisitions paused.
 
 Catalog correction commit: 3a5005c2a27d91c9cb8e1cb1986fb41a92fac538
+
+
+# Kandaka Library audit — batch 9
+
+648 -> 647 entries: one duplicate anthology record consolidated, three other records repaired. 643 original records unchanged, including exactly the five pre-existing unresolved flagged objects. No acquisitions, article work, PDF/image uploads or original OneDrive/Calibre edits.
+
+Housing consolidation: The Politics and Architecture of Housing in Postcolonial Sudan local file is the full 110-page 2014 ARC PEACE anthology Architecture and Planning under Different Political Systems, not a separately bylined Sudan monograph by Abdalla Ahmed Abdalla. Its printed contents, titlepage and imprint match the work already cataloged; the other local/official website version is 120 pages with different layout/pagination and additional website production credits. Consolidated at work level, not claimed byte-identical or exhaustively text-equivalent. Full-text vocabulary overlap was 0.974642, a supporting similarity check only. Book editor Dick Urban Vestbro; website editor Oscar Margenet Nadal. Peter A. Makachia wrote the African-city housing chapter, Osman M. Elkheir the Omdurman/Khartoum chapter. Canonical year corrected from2015 to printed2014. Page-layout distinction retained.
+Source: https://arcpeaceinternational.org/wp-content/uploads/2019/04/Architecture_and_planning_under_different_political_systems.pdf
+Local evidence: library-batch9-housing-evidence.json and rendered title/colophon pages.
+
+TexMeroe repair: author Elsa Yvanez, not Zander Brumbaugh. Publisher fulltext is ten pages, Sudan & Nubia24,282–291. Printed issue year2020 preserved, while the University of Copenhagen author record cites2021; neither difference nor upload URL is silently treated as an exact publication date. Summary now distinguishes selected project cases/elite-biased material from universal claims about Meroitic dress.
+Sources: https://www.sudarchrs.org.uk/wp-content/uploads/2021/10/SARS_SN24_Yvanez.pdf
+https://researchprofiles.ku.dk/en/publications/building-textile-archaeology-in-ancient-sudan-the-example-of-the-/
+
+Tarikh records remain separate manifestations:
+- Existing SIIASI link identifies selected English chapters translated by Muhammad Shareef of Abd al-Rahman al-Sa'di's chronicle. Translator role added; the page does not prove a separately announced complete translation is available.
+- Existing miscredited Arabic record corrected to al-Sa'di; Arabic text edited by O. Houdas with Edm. Benoist, Paris Ernest Leroux1898. Visually verified local titlepages and CCFr record corroborate. Clarkson Potter removed. Scan lengths337/339/331 differ; no completeness claim, no scan merge, no wholesale reading claim.
+Both summaries explicitly identify West Africa (Mali/Songhay/Timbuktu/Djenne), not a history of the modern Republic of Sudan or the Nile. Retained as existing contextual references; not newly acquired Sudan sources. Arabic edition bibliographic link distinguished from partial-English fulltext links.
+Sources: https://siiasi.org/digital-archive/shaykh-muhammad-shareef/tarikh-as-sudan/
+https://ccfr.bnf.fr/portailccfr/ark:/16871/0019461487
+
+English and Arabic corrected together. Audit evidence: library-batch9-source-inspection.json (selected front/back matter only), library-batch9-housing-evidence.json and library-batch9-audit-changes.json. Expected production cards and subsequent bilingual receipt saved separately.
+The five original unresolved entries remain exactly unchanged; B500's separately documented byline uncertainty remains. Other Taha/Statues cards lack identified originals and were not guessed from subject similarity. Acquisitions remain paused; catalog-wide clearance is not claimed.
+
+Catalog correction commit: 794c9335d3d7727efe6419f43b5cc26bf2be6675
